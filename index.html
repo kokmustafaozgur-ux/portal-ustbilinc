@@ -76,8 +76,8 @@ footer.closing.footer--dark .btn--primary,
 #yazilar .yazilar-photo img,
 #muzik .muzik-stage img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #muzik .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
-#muzik .rows li[data-active="true"] { border-color: color-mix(in oklab, var(--ink) 45%, transparent); }
-#muzik .rows li[data-active="true"] .rows__name { font-weight: 600; }
+#muzik .rows li[data-active="true"] { border-bottom-color: #34d399; }
+#muzik .rows li[data-active="true"] .rows__name { color: #34d399; font-weight: 600; }
 #muzik .muzik-actions { margin-top: var(--s-5); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
 #muzik .muzik-stage { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 16 / 9; background: var(--surface); position: relative; }
 #muzik .muzik-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
@@ -89,12 +89,11 @@ footer.closing.footer--dark .btn--primary,
   #muzik .muzik-stage { aspect-ratio: auto; height: 300px; margin-top: var(--s-4); }
 }
 @media (max-width: 639px) {
-  #muzik.section { padding-block: var(--s-5); }
   #muzik .section-head { margin-bottom: var(--s-2); }
   #muzik .rows > li { padding-block: 4px; gap: 2px var(--s-3); }
-  #muzik .rows > li > p { line-height: 20px; }
-  #muzik .muzik-actions { margin-top: var(--s-3); gap: var(--s-3); }
-  #muzik .muzik-stage { aspect-ratio: auto; height: 215px; margin-top: var(--s-4); }
+  #muzik .rows > li > p { line-height: 19px; }
+  #muzik .muzik-actions { margin-top: var(--s-2); gap: var(--s-2) var(--s-3); }
+  #muzik .muzik-stage { aspect-ratio: auto; height: 204px; margin-top: var(--s-4); }
 }
 .nav__link[aria-current="location"]::after {
   content: ""; position: absolute; left: var(--s-3); right: var(--s-3); bottom: -2px; height: 2px; border-radius: 2px; background: currentColor;
@@ -102,8 +101,36 @@ footer.closing.footer--dark .btn--primary,
 @media (min-width: 1024px) and (max-width: 1279px) {
   .nav__link[aria-current="location"]::after { left: var(--s-2); right: var(--s-2); }
 }
-#vizyon .mo-wh__text { font-size: clamp(26px, 2.2vw + 14px, 38px); line-height: 1.28; max-width: 34ch; }
-#vizyon .vizyon__note { margin-top: var(--s-7); font-size: var(--t-lead); color: var(--ink); max-width: 52ch; }
+#vizyon .mo-wh__text { font-size: clamp(24px, 2vw + 13px, 34px); line-height: 1.26; max-width: 36ch; }
+#vizyon .vizyon__note { margin-top: var(--s-4); font-size: var(--t-lead); color: var(--ink); max-width: 52ch; }
+.soru-card {
+  margin-top: var(--s-4); padding: var(--s-4); max-width: 58ch;
+  background: var(--surface); border-left: 3px solid var(--accent); border-radius: var(--r-md);
+}
+.soru-card__eyebrow {
+  margin: 0 0 var(--s-1); font-size: var(--t-small); font-weight: 600;
+  color: color-mix(in oklab, var(--accent) 82%, var(--ink));
+}
+.soru-card__text { margin: 0; font-family: var(--font-display); font-size: clamp(18px, 0.8vw + 14px, 21px); line-height: 1.3; color: var(--ink); }
+.soru-card__bar { margin-top: var(--s-3); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-5); }
+.link-btn {
+  background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-size: var(--t-small); font-weight: 500;
+  color: var(--ink); text-decoration: underline; text-underline-offset: 4px;
+  text-decoration-color: color-mix(in oklab, var(--ink) 40%, transparent);
+  min-height: 36px; display: inline-flex; align-items: center;
+}
+.link-btn:hover { text-decoration-color: currentColor; }
+.soru-card__status { font-size: var(--t-small); color: color-mix(in oklab, var(--accent) 82%, var(--ink)); }
+.nav__actions { display: flex; align-items: center; gap: var(--s-2); }
+@media (max-width: 1023px) { .nav__ambient { display: none; } }
+@media (max-width: 639px) {
+  #vizyon.section { padding-block: var(--s-6); }
+  #vizyon .mo-wh__text { font-size: 22px; line-height: 1.24; }
+  #vizyon .vizyon__note { margin-top: var(--s-4); font-size: 16px; line-height: 1.45; }
+  .soru-card { margin-top: var(--s-4); padding: var(--s-3) var(--s-4); }
+  .soru-card__text { font-size: 18px; line-height: 1.3; }
+  .soru-card__bar { margin-top: var(--s-2); gap: var(--s-4); }
+}
 @media (min-width: 1280px) {
   #mecralar .tile--wide { --tile-ratio: 4 / 3; }
 }
@@ -114,6 +141,7 @@ footer.closing.footer--dark .btn--primary,
   #mecralar a.tile:hover .tile__cta svg { transform: translateX(3px); }
 }
 #katmanlar .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
+#katmanlar .rows__value { color: color-mix(in oklab, var(--accent) 82%, var(--ink)); font-weight: 600; }
 #katmanlar .katman-next { margin-top: var(--s-4); }
 #katmanlar .katman-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(540px, var(--ly-fit)); background: var(--surface); }
 #katmanlar .katman-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -141,8 +169,9 @@ footer.closing.footer--dark .btn--primary,
 }
 #yazilar .yazilar-top { margin-bottom: var(--s-4); align-items: start; }
 #yazilar .yazilar-top .section-head { margin-bottom: 0; }
-#yazilar .yazilar-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: 295px; background: var(--surface); }
+#yazilar .yazilar-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: 260px; background: var(--surface); }
 #yazilar .yazilar-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#yazilar .yazilar-col-head { margin: 0 0 var(--s-2); font-size: var(--t-small); font-weight: 600; color: color-mix(in oklab, var(--accent) 82%, var(--ink)); }
 #yazilar .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
 #yazilar .rows em { font-style: normal; font-weight: 500; }
 #yazilar .rows__value { white-space: nowrap; max-width: none; }
@@ -158,9 +187,8 @@ footer.closing.footer--dark .btn--primary,
   #yazilar .rows > li { padding-block: var(--s-3); }
 }
 @media (max-width: 639px) {
-  #yazilar.section { padding-block: var(--s-5); }
-  #yazilar .yazilar-top { margin-bottom: var(--s-3); row-gap: var(--s-7); }
-  #yazilar .yazilar-photo { height: 424px; }
+  #yazilar .yazilar-top { margin-bottom: var(--s-3); row-gap: var(--s-6); }
+  #yazilar .yazilar-photo { height: 340px; }
   #yazilar .rows > li { padding-block: 5px; gap: 2px var(--s-3); }
   #yazilar .rows > li > p { line-height: 20px; }
   #yazilar .rows + .rows > li:first-child { padding-top: 5px; border-top: 1px solid var(--line); }
@@ -197,6 +225,33 @@ footer.closing.footer--dark .btn--primary,
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Mustafa Özgür Kök Portal",
+      "url": "https://portal.ustbilinc.com/",
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "Person",
+      "name": "Mustafa Özgür Kök",
+      "url": "https://portal.ustbilinc.com/",
+      "jobTitle": "Yazar ve Müzisyen",
+      "sameAs": [
+        "https://www.ustbilinc.com/",
+        "https://yazi-atlasi.ozgurkok.chatgpt.site/",
+        "https://www.youtube.com/@mustafaozgurkok",
+        "https://www.youtube.com/@ozgurruhmuzik",
+        "https://www.instagram.com/mozgurkok/",
+        "https://www.facebook.com/kuantumenerjiantalya"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <!-- type: service
@@ -215,6 +270,7 @@ footer.closing.footer--dark .btn--primary,
       <div class="nav__item"><a class="nav__link" href="#yazilar">Yazılar</a></div>
     </nav>
     <div class="nav__actions">
+      <button type="button" class="btn btn--secondary nav__ambient" id="ambient-toggle" aria-pressed="false">Fon müziğini aç</button>
       <a class="btn btn--primary" href="#mecralar">Mecraları gör</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
@@ -243,8 +299,8 @@ footer.closing.footer--dark .btn--primary,
         </div>
         <div class="hero__media span-6 start-7">
           <picture>
-            <source type="image/webp" srcset="assets/img/mustafa-ozgur-kok-portrait-500.webp 500w, assets/img/mustafa-ozgur-kok-portrait.webp 1024w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px">
-            <img src="assets/img/mustafa-ozgur-kok-portrait.jpg" srcset="assets/img/mustafa-ozgur-kok-portrait-500.jpg 500w, assets/img/mustafa-ozgur-kok-portrait.jpg 1024w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px" width="1024" height="1024" alt="Yazar ve müzisyen Mustafa Özgür Kök portresi" style="--ly-pos: 50% 22%" fetchpriority="high" data-source="client" data-subject="Mustafa Özgür Kök portresi">
+            <source type="image/webp" srcset="assets/img/author-hero-500.webp 500w, assets/img/author-hero.webp 682w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px">
+            <img src="assets/img/author-hero.jpg" srcset="assets/img/author-hero-500.jpg 500w, assets/img/author-hero.jpg 682w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px" width="682" height="1024" alt="Gün batımı ışığında beyaz keten gömleğiyle Mustafa Özgür Kök portresi" style="--ly-pos: 50% 18%; --ly-pos-phone: 50% 20%" fetchpriority="high" data-source="client" data-subject="Mustafa Özgür Kök portresi">
           </picture>
         </div>
       </div>
@@ -258,6 +314,15 @@ footer.closing.footer--dark .btn--primary,
       </div>
       <p class="mo-wh__text">Düşüncelerimizi izleyerek yeni pencereler açmak; önce vizyonumuzu, sonra <strong>farkındalığımızı</strong>, en son olarak da hayatımızın kontrolünü elimize almayı sağlamak için yazıları, sesli tefekkürleri ve müziği sizlerle aynı kapıda buluşturuyoruz.</p>
       <p class="vizyon__note">“İnsanın kendine açtığı her yeni pencere, hayatın gürültüsünden sıyrılıp kendi öz sesini duymasıyla başlar.”</p>
+      <div class="soru-card">
+        <p class="soru-card__eyebrow">Günün sorusu · Kendine sor</p>
+        <p class="soru-card__text" id="soru-text">Direndiğin şey senin savaşın mı, yoksa sırtına yüklenmiş alışkanlıkların mı?</p>
+        <div class="soru-card__bar">
+          <button type="button" class="link-btn" id="soru-next">Başka soru getir</button>
+          <button type="button" class="link-btn" id="soru-copy">Soruyu kopyala</button>
+          <span class="soru-card__status" id="soru-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -271,8 +336,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f187085122-320.webp 320w, assets/img/photo-f187085122-500.webp 500w, assets/img/photo-f187085122-960.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f187085122-960.jpg" srcset="assets/img/photo-f187085122-320.jpg 320w, assets/img/photo-f187085122-500.jpg 500w, assets/img/photo-f187085122-960.jpg 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="960" height="1438" alt="Ahşap çalışma masasında açık bir kitabın üzerinde kahve fincanı" loading="lazy" decoding="async" data-source="stand-in" data-subject="Üstbilinç düşünce merkezi">
+                <source type="image/webp" srcset="assets/img/author-ustbilinc-320.webp 320w, assets/img/author-ustbilinc-500.webp 500w, assets/img/author-ustbilinc-960.webp 960w, assets/img/author-ustbilinc.webp 1024w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/author-ustbilinc.jpg" srcset="assets/img/author-ustbilinc-320.jpg 320w, assets/img/author-ustbilinc-500.jpg 500w, assets/img/author-ustbilinc-960.jpg 960w, assets/img/author-ustbilinc.jpg 1024w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1024" height="681" alt="Kütüphanesinde masa lambası ışığında not yazan Mustafa Özgür Kök" style="object-position: 50% 25%" loading="lazy" decoding="async" data-source="client" data-subject="Üstbilinç düşünce merkezi">
               </picture>
             </div>
             <span class="tile__meta">Amiral gemisi · ustbilinc.com</span>
@@ -284,8 +349,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f196010770-320.webp 320w, assets/img/photo-f196010770-500.webp 500w, assets/img/photo-f196010770-960.webp 960w, assets/img/photo-f196010770.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f196010770.jpg" srcset="assets/img/photo-f196010770-320.jpg 320w, assets/img/photo-f196010770-500.jpg 500w, assets/img/photo-f196010770-960.jpg 960w, assets/img/photo-f196010770.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="853" alt="Gün ışığı alan çalışma masasında açık kitap ve not defterleri" loading="lazy" decoding="async" data-source="stand-in" data-subject="Yazı Atlası edebiyat arşivi">
+                <source type="image/webp" srcset="assets/img/author-yaziatlasi-320.webp 320w, assets/img/author-yaziatlasi-500.webp 500w, assets/img/author-yaziatlasi.webp 578w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/author-yaziatlasi.jpg" srcset="assets/img/author-yaziatlasi-320.jpg 320w, assets/img/author-yaziatlasi-500.jpg 500w, assets/img/author-yaziatlasi.jpg 578w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="578" height="1024" alt="Gün ışığı alan atölyede Mustafa Özgür Kök portresi" style="object-position: 50% 18%" loading="lazy" decoding="async" data-source="client" data-subject="Yazı Atlası edebiyat arşivi">
               </picture>
             </div>
             <span class="tile__meta">Edebiyat &amp; arşiv</span>
@@ -297,8 +362,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f38890061-500.webp 500w, assets/img/photo-f38890061-960.webp 960w, assets/img/photo-f38890061.webp 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f38890061.jpg" srcset="assets/img/photo-f38890061-500.jpg 500w, assets/img/photo-f38890061-960.jpg 960w, assets/img/photo-f38890061.jpg 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="853" alt="Karanlık stüdyoda piyano tuşlarının yakın plan çekimi" loading="lazy" decoding="async" data-source="stand-in" data-subject="Özgür Ruh Müzik enstrümantal kayıtlar">
+                <source type="image/webp" srcset="assets/img/art-music-500.webp 500w, assets/img/art-music-720.webp 720w, assets/img/art-music-960.webp 960w, assets/img/art-music.webp 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/art-music.jpg" srcset="assets/img/art-music-500.jpg 500w, assets/img/art-music-720.jpg 720w, assets/img/art-music-960.jpg 960w, assets/img/art-music.jpg 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="955" alt="Altın saat ışığında ahşap piyano tuşları ve akustik gitar sapı" loading="lazy" decoding="async" data-source="client" data-subject="Özgür Ruh Müzik enstrümantal kayıtlar">
               </picture>
             </div>
             <span class="tile__meta">Enstrümantal · YouTube</span>
@@ -314,8 +379,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://www.youtube.com/@mustafaozgurkok" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f165972938-320.webp 320w, assets/img/photo-f165972938-500.webp 500w, assets/img/photo-f165972938-960.webp 960w, assets/img/photo-f165972938.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f165972938.jpg" srcset="assets/img/photo-f165972938-320.jpg 320w, assets/img/photo-f165972938-500.jpg 500w, assets/img/photo-f165972938-960.jpg 960w, assets/img/photo-f165972938.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="719" alt="Sabah gün doğumunda sisli göl ve sakin ağaç silüetleri" loading="lazy" decoding="async" data-source="stand-in" data-subject="Hayat ve Düşünce video serisi">
+                <source type="image/webp" srcset="assets/img/author-youtube-320.webp 320w, assets/img/author-youtube-500.webp 500w, assets/img/author-youtube.webp 578w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/author-youtube.jpg" srcset="assets/img/author-youtube-320.jpg 320w, assets/img/author-youtube-500.jpg 500w, assets/img/author-youtube.jpg 578w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="578" height="1024" alt="Sıcak ışıklar eşliğinde stüdyo duvarı önünde Mustafa Özgür Kök" style="object-position: 50% 18%" loading="lazy" decoding="async" data-source="client" data-subject="Hayat ve Düşünce video serisi">
               </picture>
             </div>
             <span class="tile__meta">4.500+ abone · YouTube</span>
@@ -327,8 +392,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f112973356-320.webp 320w, assets/img/photo-f112973356-500.webp 500w, assets/img/photo-f112973356-960.webp 960w, assets/img/photo-f112973356.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f112973356.jpg" srcset="assets/img/photo-f112973356-320.jpg 320w, assets/img/photo-f112973356-500.jpg 500w, assets/img/photo-f112973356-960.jpg 960w, assets/img/photo-f112973356.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="962" alt="Taş duvarlar ve yeşil ağaç kemerleri arasından gün ışığına açılan patika" loading="lazy" decoding="async" data-source="stand-in" data-subject="Instagram günlük notlar">
+                <source type="image/webp" srcset="assets/img/author-instagram-320.webp 320w, assets/img/author-instagram-500.webp 500w, assets/img/author-instagram.webp 571w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/author-instagram.jpg" srcset="assets/img/author-instagram-320.jpg 320w, assets/img/author-instagram-500.jpg 500w, assets/img/author-instagram.jpg 571w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="571" height="1024" alt="Güller ve zeytin ağaçları arasındaki taş bahçede Mustafa Özgür Kök" style="object-position: 50% 18%" loading="lazy" decoding="async" data-source="client" data-subject="Instagram günlük notlar">
               </picture>
             </div>
             <span class="tile__meta">Günlük notlar · @mozgurkok</span>
@@ -340,8 +405,8 @@ footer.closing.footer--dark .btn--primary,
           <a class="tile tile--wide span-4" href="https://www.facebook.com/kuantumenerjiantalya" target="_blank" rel="noopener noreferrer">
             <div class="tile__media">
               <picture>
-                <source type="image/webp" srcset="assets/img/photo-f193786234-500.webp 500w, assets/img/photo-f193786234-960.webp 960w, assets/img/photo-f193786234.webp 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
-                <img src="assets/img/photo-f193786234.jpg" srcset="assets/img/photo-f193786234-500.jpg 500w, assets/img/photo-f193786234-960.jpg 960w, assets/img/photo-f193786234.jpg 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="962" alt="İki koltuğun ve pencereden süzülen gün ışığının bulunduğu sakin sohbet odası" loading="lazy" decoding="async" data-source="stand-in" data-subject="Facebook topluluk sayfası">
+                <source type="image/webp" srcset="assets/img/author-antalya-500.webp 500w, assets/img/author-antalya.webp 571w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/author-antalya.jpg" srcset="assets/img/author-antalya-500.jpg 500w, assets/img/author-antalya.jpg 571w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="571" height="1024" alt="Gün batımında deniz iskelesinde iki köpekle samimi bir an" style="object-position: 50% 30%" loading="lazy" decoding="async" data-source="client" data-subject="Facebook topluluk sayfası">
               </picture>
             </div>
             <span class="tile__meta">Topluluk · Facebook</span>
@@ -382,8 +447,8 @@ footer.closing.footer--dark .btn--primary,
       <div class="span-6 start-7">
         <figure class="katman-photo">
           <picture>
-            <source type="image/webp" srcset="assets/img/photo-d88-500.webp 500w, assets/img/photo-d88-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw">
-            <img src="assets/img/photo-d88-960.jpg" srcset="assets/img/photo-d88-500.jpg 500w, assets/img/photo-d88-960.jpg 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="1315" alt="Taş duvar üzerine uzun gölgeler düşüren akşam güneşinde krem seramik masa lambası" loading="lazy" decoding="async" data-source="library-057" data-subject="Çalışma masasında akşam ışığı">
+            <source type="image/webp" srcset="assets/img/art-layers-500.webp 500w, assets/img/art-layers-720.webp 720w, assets/img/art-layers-960.webp 960w, assets/img/art-layers.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw">
+            <img src="assets/img/art-layers.jpg" srcset="assets/img/art-layers-500.jpg 500w, assets/img/art-layers-720.jpg 720w, assets/img/art-layers-960.jpg 960w, assets/img/art-layers.jpg 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="955" alt="Traverten duvarlı sakin çalışma köşesinde açık defter, zeytin dalı ve seramik lamba" loading="lazy" decoding="async" data-source="client" data-subject="Çalışma masasında akşam ışığı">
           </picture>
         </figure>
       </div>
@@ -415,6 +480,7 @@ footer.closing.footer--dark .btn--primary,
         </ul>
         <div class="muzik-actions">
           <button type="button" class="btn btn--primary" id="muzik-play-btn" data-yt="4-_QCLS5v1M" data-title="Hayatında Neyi Biriktiriyorsun? | Yüzlerin Hesabı">Seçili kaydı çal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          <button type="button" class="btn btn--secondary" id="ambient-toggle-inline" aria-pressed="false">Fon müziği</button>
           <a class="link" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">Tüm kayıtlar (197)</a>
         </div>
       </div>
@@ -433,52 +499,60 @@ footer.closing.footer--dark .btn--primary,
     <div class="wrap">
       <div class="grid yazilar-top">
         <div class="section-head span-6">
-          <h2 id="yazilar-h">Yazılar ve düşünce notları. <span class="muted">Üstbilinç ve Yazı Atlası seçkisinden altı deneme.</span></h2>
+          <h2 id="yazilar-h">Yazılar ve yeni eklenenler. <span class="muted">Üstbilinç'ten son yayınlar ve seçki denemeleri.</span></h2>
         </div>
         <figure class="yazilar-photo span-6 start-7">
           <picture>
-            <source type="image/webp" srcset="assets/img/photo-f203082133-500.webp 500w, assets/img/photo-f203082133-720.webp 720w, assets/img/photo-f203082133-960.webp 960w, assets/img/photo-f203082133.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw">
-            <img src="assets/img/photo-f203082133.jpg" srcset="assets/img/photo-f203082133-500.jpg 500w, assets/img/photo-f203082133-720.jpg 720w, assets/img/photo-f203082133-960.jpg 960w, assets/img/photo-f203082133.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Yeşil boyalı duvar üzerine pencereden düşen sıcak akşam ışığı ve gölgeler" loading="lazy" decoding="async" data-source="stand-in" data-subject="Sessiz okuma köşesinde ışık ve gölge">
+            <source type="image/webp" srcset="assets/img/art-writing-500.webp 500w, assets/img/art-writing-720.webp 720w, assets/img/art-writing-960.webp 960w, assets/img/art-writing.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw">
+            <img src="assets/img/art-writing.jpg" srcset="assets/img/art-writing-500.jpg 500w, assets/img/art-writing-720.jpg 720w, assets/img/art-writing-960.jpg 960w, assets/img/art-writing.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw" width="1280" height="714" alt="Sabah güneşinde ahşap çalışma masasında açık defter, pirinç dolma kalem ve kahve fincanı" loading="lazy" decoding="async" data-source="client" data-subject="Yazılar ve yeni eklenenler çalışma masası">
           </picture>
         </figure>
       </div>
 
       <div class="grid">
-        <ul class="rows span-6">
+        <div class="span-6">
+          <p class="yazilar-col-head">Yeni eklenenler · Üstbilinç akışı</p>
+          <ul class="rows" id="latest-posts-list">
+          <!-- LATEST_POSTS_START -->
           <li>
-            <span class="rows__name">01 · Rüzgâra Direnmek<small>Yaşam ve felsefe · 5 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
-            <p>Güç, fırtınayla inatlaşmak değil yelkeni ayarlamaktır. <em>Kendine sor:</em> Direndiğin şey senin savaşın mı, bir yük mü?</p>
+            <span class="rows__name">01 · Düzen<small>Yaşam ve Felsefe · 28 Kasım 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/post/duzen" target="_blank" rel="noopener noreferrer">Yazıyı oku</a></span>
+            <p>Mustafa Özgür Kök’ün Düzen denemesi, alıştığımız çarpıklıkları nasıl savunduğumuzu ve sorgulamakla değiştirmek…</p>
           </li>
           <li>
-            <span class="rows__name">02 · İmzanı Koymadığın Hayat<small>Özdeğer · 6 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
-            <p>Kararlarını üstlenmeyen gölgede yaşar; imza atmak yolunu sahiplenmektir. <em>Kendine sor:</em> Ne kadarı öz tercihin?</p>
+            <span class="rows__name">02 · İçin Huzur Bulmadıkça<small>Basit Yazılar · 27 Kasım 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/post/icin-huzur-bulmadikca" target="_blank" rel="noopener noreferrer">Yazıyı oku</a></span>
+            <p>Mustafa Özgür Kök’ün iç huzur üzerine şiiri. İçte kopan fırtına, söylenemeyen sözler, uzaklaşan umut ve açılmayı…</p>
           </li>
           <li>
-            <span class="rows__name">03 · Dar Bir Dünyam Var<small>Sorumluluk ve yükler · 4 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
-            <p>Bilinçli sadelik enerjini anlamlı olana odaklama özgürlüğüdür. <em>Kendine sor:</em> Hangi gürültüyü dışarıda bırakırsın?</p>
+            <span class="rows__name">03 · Parçalanmışlık<small>Basit Yazılar · 25 Kasım 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/post/parcalanmislik" target="_blank" rel="noopener noreferrer">Yazıyı oku</a></span>
+            <p>Bir zamanlar kendimizi koruyan roller, yıllar sonra hâlâ bizim yerimize konuşabilir. Dört senaryo üzerinden korunmak…</p>
           </li>
-        </ul>
+          <!-- LATEST_POSTS_END -->
+          </ul>
+        </div>
 
-        <ul class="rows span-6 start-7">
-          <li>
-            <span class="rows__name">04 · Çocuk Senin Devamın Değil<small>İlişkiler ve sınırlar · 6 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
-            <p>Sınırlar sevgiyi azaltmaz, karşındakinin özgürlüğünü korur. <em>Kendine sor:</em> İlgin özgürlüğe mi, kontrole mi çalışıyor?</p>
-          </li>
-          <li>
-            <span class="rows__name">05 · İç Ses ve Dış Ses<small>Özdeğer · 5 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
-            <p>Dış sesler gür çıkar; iç sesi duymak zihni yavaşlatmayı gerektirir. <em>Kendine sor:</em> İç sesini ne zaman dinledin?</p>
-          </li>
-          <li>
-            <span class="rows__name">06 · Utanmazların Utancıyla<small>Yaşam ve felsefe · 4 dk</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
-            <p>İnceliği korurken başkasının karanlığını sırtında taşımamaktır. <em>Kendine sor:</em> Bu yükü ne zaman bırakacaksın?</p>
-          </li>
-        </ul>
+        <div class="span-6 start-7">
+          <p class="yazilar-col-head">Seçki · Yazı Atlası &amp; Üstbilinç</p>
+          <ul class="rows">
+            <li>
+              <span class="rows__name">04 · Rüzgâra Direnmek<small>Yaşam ve felsefe · 5 dk</small></span>
+              <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
+              <p>Güç, fırtınayla inatlaşmak değil yelkeni ayarlamaktır. <em>Kendine sor:</em> Direndiğin şey senin savaşın mı?</p>
+            </li>
+            <li>
+              <span class="rows__name">05 · İmzanı Koymadığın Hayat<small>Özdeğer · 6 dk</small></span>
+              <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
+              <p>Kararlarını üstlenmeyen gölgede yaşar; imza atmak yolunu sahiplenmektir. <em>Kendine sor:</em> Ne kadarı öz tercihin?</p>
+            </li>
+            <li>
+              <span class="rows__name">06 · İç Ses ve Dış Ses<small>Özdeğer · 5 dk</small></span>
+              <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
+              <p>Dış sesler gür çıkar; iç sesi duymak zihni yavaşlatmayı gerektirir. <em>Kendine sor:</em> İç sesini ne zaman dinledin?</p>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -546,8 +620,8 @@ footer.closing.footer--dark .btn--primary,
       </div>
       <div class="close__media">
         <picture>
-          <source type="image/webp" srcset="assets/img/photo-f91129281-500.webp 500w, assets/img/photo-f91129281-720.webp 720w, assets/img/photo-f91129281-960.webp 960w, assets/img/photo-f91129281.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px">
-          <img src="assets/img/photo-f91129281.jpg" srcset="assets/img/photo-f91129281-500.jpg 500w, assets/img/photo-f91129281-720.jpg 720w, assets/img/photo-f91129281-960.jpg 960w, assets/img/photo-f91129281.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px" width="1280" height="853" alt="Sabah sisinin örttüğü sakin Abant Gölü ve dağ silüeti" loading="lazy" decoding="async" data-source="stand-in" data-subject="Abant Gölü sabah sisi">
+          <source type="image/webp" srcset="assets/img/art-antalya-close-500.webp 500w, assets/img/art-antalya-close-720.webp 720w, assets/img/art-antalya-close-960.webp 960w, assets/img/art-antalya-close.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px">
+          <img src="assets/img/art-antalya-close.jpg" srcset="assets/img/art-antalya-close-500.jpg 500w, assets/img/art-antalya-close-720.jpg 720w, assets/img/art-antalya-close-960.jpg 960w, assets/img/art-antalya-close.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px" width="1280" height="714" alt="Gün batımında Antalya sahili ve sisli Toros Dağları manzarası" loading="lazy" decoding="async" data-source="client" data-subject="Antalya kıyısı gün batımı">
         </picture>
       </div>
     </div>
@@ -604,11 +678,12 @@ footer.closing.footer--dark .btn--primary,
             <svg class="ic ic-svg ic-24" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
           </a>
         </div>
-        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>
 </footer>
+
+<div id="ambient-host" aria-hidden="true" style="position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;"></div>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
@@ -617,27 +692,97 @@ footer.closing.footer--dark .btn--primary,
 (() => {
   const links = [...document.querySelectorAll('.nav__links .nav__link[href^="#"]')];
   const entries = links.map((a) => ({ id: a.getAttribute('href').slice(1), a, el: document.getElementById(a.getAttribute('href').slice(1)) })).filter((x) => x.el);
-  if (!entries.length) return;
-  let raf = 0;
-  const update = () => {
-    raf = 0;
-    const mid = window.innerHeight * 0.35;
-    let current = entries[0].id;
-    for (const item of entries) {
-      if (item.el.getBoundingClientRect().top <= mid) current = item.id;
-    }
-    for (const item of entries) {
-      if (item.id === current) item.a.setAttribute('aria-current', 'location');
-      else item.a.removeAttribute('aria-current');
+  if (entries.length) {
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const mid = window.innerHeight * 0.35;
+      let current = entries[0].id;
+      for (const item of entries) {
+        if (item.el.getBoundingClientRect().top <= mid) current = item.id;
+      }
+      for (const item of entries) {
+        if (item.id === current) item.a.setAttribute('aria-current', 'location');
+        else item.a.removeAttribute('aria-current');
+      }
+    };
+    window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  }
+
+  const sorular = [
+    'Direndiğin şey senin savaşın mı, yoksa sırtına yüklenmiş alışkanlıkların mı?',
+    'Kararlarının ne kadarı öz tercihin, ne kadarı başkasının beklentisi?',
+    'Hangi gürültüyü hayatının dışında bırakırsan kendi iç sesini duyarsın?',
+    'İlgin ve emeğin özgürlüğe mi, yoksa kontrol etmeye mi çalışıyor?',
+    'Alıştığın ama seni küçülten düzeni bugün neyi değiştirerek sorgulayabilirsin?',
+    'İnceliği korurken başkasının yükünü sırtında taşımayı ne zaman bırakacaksın?',
+    'Günü dolduran işlerin hangisi gerçekten senin yoluna hizmet ediyor?',
+    'Kendi sözünün altına adını korkusuzca yazabildiğin an hangisi?'
+  ];
+  let soruIdx = 0;
+  const soruText = document.getElementById('soru-text');
+  const soruNext = document.getElementById('soru-next');
+  const soruCopy = document.getElementById('soru-copy');
+  const soruStatus = document.getElementById('soru-status');
+  if (soruNext && soruText) {
+    soruNext.addEventListener('click', () => {
+      soruIdx = (soruIdx + 1) % sorular.length;
+      soruText.textContent = sorular[soruIdx];
+      if (soruStatus) soruStatus.textContent = '';
+    });
+  }
+  if (soruCopy && soruText) {
+    soruCopy.addEventListener('click', async () => {
+      const text = `${soruText.textContent} — Mustafa Özgür Kök (portal.ustbilinc.com)`;
+      try {
+        await navigator.clipboard.writeText(text);
+        if (soruStatus) soruStatus.textContent = 'Kopyalandı.';
+      } catch {
+        if (soruStatus) soruStatus.textContent = 'Metni seçip kopyalayabilirsiniz.';
+      }
+    });
+  }
+
+  const ambientHost = document.getElementById('ambient-host');
+  const ambientBtns = [document.getElementById('ambient-toggle'), document.getElementById('ambient-toggle-inline')].filter(Boolean);
+  let ambientOn = false;
+  const syncAmbientLabels = () => {
+    for (const b of ambientBtns) {
+      b.setAttribute('aria-pressed', ambientOn ? 'true' : 'false');
+      if (b.id === 'ambient-toggle') b.textContent = ambientOn ? 'Fon müziğini durdur' : 'Fon müziğini aç';
+      else b.textContent = ambientOn ? 'Durdur' : 'Fon müziği';
     }
   };
-  window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  const stopAmbient = () => {
+    ambientOn = false;
+    if (ambientHost) ambientHost.innerHTML = '';
+    syncAmbientLabels();
+  };
+  const startAmbient = () => {
+    if (!ambientHost) return;
+    ambientOn = true;
+    ambientHost.innerHTML = '';
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/4-_QCLS5v1M?autoplay=1&loop=1&playlist=4-_QCLS5v1M,I039GzG2osQ,oYo5MFrIs_U&enablejsapi=1&playsinline=1';
+    f.title = 'Özgür Ruh Müzik Arka Plan Çalar';
+    f.allow = 'autoplay; encrypted-media';
+    const setSoft = () => {
+      try { f.contentWindow?.postMessage(JSON.stringify({ event: 'command', func: 'setVolume', args: [22] }), '*'); } catch {}
+    };
+    f.addEventListener('load', () => { setSoft(); setTimeout(setSoft, 800); setTimeout(setSoft, 2200); });
+    ambientHost.appendChild(f);
+    syncAmbientLabels();
+  };
+  for (const b of ambientBtns) {
+    b.addEventListener('click', () => (ambientOn ? stopAmbient() : startAmbient()));
+  }
 
   const stage = document.getElementById('muzik-stage');
   const playBtn = document.getElementById('muzik-play-btn');
   const rows = [...document.querySelectorAll('#muzik-list > li')];
   const playTrack = (id, title, row) => {
     if (!stage || !id) return;
+    stopAmbient();
     rows.forEach((li) => li.removeAttribute('data-active'));
     if (row) row.setAttribute('data-active', 'true');
     if (playBtn) { playBtn.dataset.yt = id; playBtn.dataset.title = title; }
@@ -660,6 +805,39 @@ footer.closing.footer--dark .btn--primary,
       const active = document.querySelector('#muzik-list > li[data-active="true"]');
       playTrack(playBtn.dataset.yt, playBtn.dataset.title, active || rows[0]);
     });
+  }
+
+  const latestList = document.getElementById('latest-posts-list');
+  if (latestList && window.location.protocol !== 'file:') {
+    fetch('assets/data/latest.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        latestList.textContent = '';
+        data.items.slice(0, 3).forEach((item, idx) => {
+          const li = document.createElement('li');
+          const name = document.createElement('span');
+          name.className = 'rows__name';
+          name.textContent = `${String(idx + 1).padStart(2, '0')} · ${item.title}`;
+          const small = document.createElement('small');
+          small.textContent = [item.category, item.dateTr].filter(Boolean).join(' · ');
+          name.appendChild(small);
+          const val = document.createElement('span');
+          val.className = 'rows__value';
+          const link = document.createElement('a');
+          link.className = 'link';
+          link.href = item.link;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = 'Yazıyı oku';
+          val.appendChild(link);
+          const p = document.createElement('p');
+          p.textContent = item.summary;
+          li.append(name, val, p);
+          latestList.appendChild(li);
+        });
+      })
+      .catch(() => {});
   }
 })();
 </script>
