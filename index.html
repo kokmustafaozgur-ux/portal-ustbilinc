@@ -165,6 +165,32 @@ footer.closing.footer--dark .btn--primary,
   #yazilar .rows > li > p { line-height: 20px; }
   #yazilar .rows + .rows > li:first-child { padding-top: 5px; border-top: 1px solid var(--line); }
 }
+#contact { background: var(--surface); }
+#contact .contact-meta { margin-top: var(--s-5); display: flex; flex-direction: column; gap: var(--s-2); font-size: var(--t-small); color: var(--muted); }
+#contact .contact-mail { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 500; text-decoration: none; width: fit-content; }
+#contact .contact-mail:hover { text-decoration: underline; text-underline-offset: 4px; }
+#contact .contact-mail svg { width: 24px; height: 24px; flex: 0 0 auto; color: var(--accent); }
+#contact .contact-note { margin-top: 0; font-size: var(--t-small); color: var(--muted); }
+@media (min-width: 1280px) {
+  #contact .form { gap: var(--s-5); }
+  #contact .field textarea { min-height: 184px; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #contact .form { gap: var(--s-3); }
+  #contact .field textarea { min-height: 96px; }
+}
+@media (max-width: 1023px) {
+  #contact .form { margin-top: var(--s-5); }
+}
+@media (max-width: 639px) {
+  #contact.section { padding-block: var(--s-5); }
+  #contact .section-head { margin-bottom: var(--s-2); }
+  #contact .contact-meta { margin-top: var(--s-3); gap: var(--s-2); }
+  #contact .form { margin-top: var(--s-4); gap: var(--s-3); }
+  #contact .field { gap: 4px; }
+  #contact .field textarea { min-height: 88px; }
+  .closing__cta > .close__media { flex: 0 0 360px; min-height: 360px; }
+}
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -456,9 +482,59 @@ footer.closing.footer--dark .btn--primary,
       </div>
     </div>
   </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="contact-h">İletişim ve mesaj portalı. <span class="muted">Yazılar, müzik çalışmaları ve iş birlikleri için doğrudan yazın.</span></h2>
+        </div>
+        <p>Sorularınızı, çalışma önerilerinizi veya okur notlarınızı yandaki formdan doğrudan iletebilirsiniz.</p>
+        <div class="contact-meta">
+          <a class="contact-mail" href="mailto:kokmustafaozgur@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            kokmustafaozgur@gmail.com
+          </a>
+          <span>Mesajlar doğrudan bu e-posta adresine düşer.</span>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <form class="form" id="contact-form" action="https://formsubmit.co/kokmustafaozgur@gmail.com" method="POST" data-endpoint="https://formsubmit.co/ajax/kokmustafaozgur@gmail.com" data-sending="Gönderiliyor…" data-sent="Mesajınız gönderildi. En kısa sürede dönüş yapılacaktır." data-failed="Gönderilemedi: bağlantı kurulamadı. Yazdıklarınız burada duruyor, lütfen tekrar deneyin." data-fix="Lütfen {n} alanı düzeltin.">
+          <input type="hidden" name="_subject" value="Portal İletişim Formu — portal.ustbilinc.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <div class="field">
+            <label for="c-name">Ad soyad</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-err">
+            <p class="field__error" id="c-name-err" hidden>Lütfen adınızı ve soyadınızı yazın.</p>
+          </div>
+          <div class="field">
+            <label for="c-email">E-posta</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="c-email-err">
+            <p class="field__error" id="c-email-err" hidden>Lütfen @ içeren geçerli bir e-posta adresi yazın.</p>
+          </div>
+          <div class="field field--full">
+            <label for="c-subject">Konu</label>
+            <input id="c-subject" name="topic" type="text" autocomplete="off" required aria-describedby="c-subject-err">
+            <p class="field__error" id="c-subject-err" hidden>Lütfen mesaj konusunu yazın.</p>
+          </div>
+          <div class="field field--full">
+            <label for="c-message">Mesajınız</label>
+            <textarea id="c-message" name="message" rows="4" required aria-describedby="c-message-err"></textarea>
+            <p class="field__error" id="c-message-err" hidden>Lütfen iletmek istediğiniz mesajı yazın.</p>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn btn--primary">Mesajı gönder<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          </div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="contact-note">Yanıtlar genellikle 1–2 iş günü içinde paylaşılır.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+<footer class="footer closing footer--dark ground-inverse" id="footer" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--photo">
       <div class="section-head--split">
@@ -485,11 +561,10 @@ footer.closing.footer--dark .btn--primary,
         <div class="span-2 footer__col">
           <h3>Sayfa</h3>
           <ul>
-            <li><a href="#vizyon">Vizyon</a></li>
             <li><a href="#mecralar">Mecralar</a></li>
-            <li><a href="#katmanlar">Katmanlar</a></li>
             <li><a href="#muzik">Müzik</a></li>
             <li><a href="#yazilar">Yazılar</a></li>
+            <li><a href="#contact">İletişim</a></li>
           </ul>
         </div>
         <div class="span-2 footer__col">
@@ -511,7 +586,7 @@ footer.closing.footer--dark .btn--primary,
           <ul>
             <li><a href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li><a href="https://www.facebook.com/kuantumenerjiantalya" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?sayfa=contact" target="_blank" rel="noopener noreferrer">İletişim</a></li>
+            <li><a href="mailto:kokmustafaozgur@gmail.com">E-posta yaz</a></li>
           </ul>
         </div>
       </div>
