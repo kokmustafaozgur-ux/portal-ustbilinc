@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="tr" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mustafa Özgür Kök: felsefi denemeler, düşünce yayınları ve müzik portalı</title>
+<meta name="description" content="Mustafa Özgür Kök'ün Üstbilinç, Yazı Atlası, Hayat ve Düşünce, Özgür Ruh Müzik ve tüm sosyal kanallarını tek yerde toplayan resmi portal sayfası.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mustafa Özgür Kök: felsefi denemeler, düşünce yayınları ve müzik portalı">
+<meta property="og:description" content="Üstbilinç, Yazı Atlası, YouTube söyleşileri, enstrümantal kayıtlar ve sosyal kanallar tek portalda.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ebe5e3">
+<!-- <link rel="canonical" href="https://ustbilinc.com/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #ebe5e3; --p-surface: #e1dad7; --p-ink: #2b2622; --p-muted: #655c58;
+  --p-accent: #0f7d45; --p-accent-ink: #ffffff; --p-action: #0f7d45; --p-action-ink: #ffffff;
+  --p-inv-bg: #2b2622; --p-inv-surface: #36312d; --p-inv-ink: #ebe5e3; --p-inv-muted: #a29c99;
+  --p-inv-accent: #ebe5e3; --p-inv-accent-ink: #2b2622; --p-inv-action: #ebe5e3; --p-inv-action-ink: #2b2622;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-text: "Libre Franklin", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+html[data-buttons="tonal"] .btn--secondary {
+  background: color-mix(in oklab, var(--ink) 16%, var(--bg));
+  border-color: transparent;
+}
+html[data-buttons="tonal"] .btn--secondary:hover {
+  background: color-mix(in oklab, var(--ink) 22%, var(--bg));
+  border-color: transparent;
+}
+footer.closing.footer--dark .btn--primary,
+#muzik .btn--primary {
+  --action: var(--p-action);
+  --action-ink: var(--p-action-ink);
+}
+.tile__media > picture,
+#katmanlar .katman-photo > picture,
+#yazilar .yazilar-photo > picture,
+#muzik .muzik-stage > picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero__media > picture,
+.close__media > picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 1023px) {
+  .hero__media > picture > img { object-position: var(--ly-pos-phone, var(--ly-pos, 50% 50%)); }
+}
+.tile__media > picture > img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  a.tile:hover .tile__media > picture > img { transform: scale(1.03); }
+}
+.close__media > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--pos, 50% 50%); }
+#katmanlar .katman-photo img,
+#yazilar .yazilar-photo img,
+#muzik .muzik-stage img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#muzik .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
+#muzik .rows li[data-active="true"] { border-color: color-mix(in oklab, var(--ink) 45%, transparent); }
+#muzik .rows li[data-active="true"] .rows__name { font-weight: 600; }
+#muzik .muzik-actions { margin-top: var(--s-5); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
+#muzik .muzik-stage { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 16 / 9; background: var(--surface); position: relative; }
+#muzik .muzik-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #muzik .rows > li { padding-block: var(--s-2); }
+  #muzik .muzik-actions { margin-top: var(--s-3); }
+}
+@media (max-width: 1023px) {
+  #muzik .muzik-stage { aspect-ratio: auto; height: 300px; margin-top: var(--s-4); }
+}
+@media (max-width: 639px) {
+  #muzik.section { padding-block: var(--s-5); }
+  #muzik .section-head { margin-bottom: var(--s-2); }
+  #muzik .rows > li { padding-block: 4px; gap: 2px var(--s-3); }
+  #muzik .rows > li > p { line-height: 20px; }
+  #muzik .muzik-actions { margin-top: var(--s-3); gap: var(--s-3); }
+  #muzik .muzik-stage { aspect-ratio: auto; height: 215px; margin-top: var(--s-4); }
+}
+.nav__link[aria-current="location"]::after {
+  content: ""; position: absolute; left: var(--s-3); right: var(--s-3); bottom: -2px; height: 2px; border-radius: 2px; background: currentColor;
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav__link[aria-current="location"]::after { left: var(--s-2); right: var(--s-2); }
+}
+#vizyon .mo-wh__text { font-size: clamp(26px, 2.2vw + 14px, 38px); line-height: 1.28; max-width: 34ch; }
+#vizyon .vizyon__note { margin-top: var(--s-7); font-size: var(--t-lead); color: var(--ink); max-width: 52ch; }
+@media (min-width: 1280px) {
+  #mecralar .tile--wide { --tile-ratio: 4 / 3; }
+}
+#mecralar .tile__meta { font-size: var(--t-label); color: var(--muted); }
+#mecralar .tile__cta { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-small); font-weight: 500; color: var(--ink); margin-top: auto; padding-top: var(--s-2); }
+#mecralar .tile__cta svg { width: 14px; height: 14px; transition: transform var(--dur) var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  #mecralar a.tile:hover .tile__cta svg { transform: translateX(3px); }
+}
+#katmanlar .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
+#katmanlar .katman-next { margin-top: var(--s-4); }
+#katmanlar .katman-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(540px, var(--ly-fit)); background: var(--surface); }
+#katmanlar .katman-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #katmanlar .rows > li { padding-block: var(--s-2); }
+  #katmanlar .katman-next { margin-top: var(--s-2); }
+  #katmanlar .katman-photo { height: 400px; }
+}
+@media (max-width: 1023px) {
+  #mecralar .grid > .tile.span-4 { grid-column: auto / span 4; }
+  #katmanlar .katman-photo { height: 220px; margin-top: var(--s-4); }
+}
+@media (max-width: 639px) {
+  #mecralar .grid > .tile.span-4 { grid-column: auto / span 6; }
+  #mecralar .grid > .tile.span-4:nth-child(odd of .tile):nth-last-child(1 of .tile) { grid-column: 1 / -1; }
+  #mecralar .grid > .tile.span-4:nth-child(odd of .tile):nth-last-child(1 of .tile) .tile__media { aspect-ratio: 21 / 9; }
+  #mecralar .tile { gap: 6px; }
+  #mecralar .group + .group { margin-top: var(--s-6); }
+  #katmanlar.section { padding-block: var(--s-6); }
+  #katmanlar .section-head { margin-bottom: var(--s-2); }
+  #katmanlar .rows > li { padding-block: 4px; gap: 2px var(--s-3); }
+  #katmanlar .rows > li > p { line-height: 20px; }
+  #katmanlar .katman-next { margin-top: 4px; }
+  #katmanlar .katman-photo { height: 215px; margin-top: var(--s-6); }
+}
+#yazilar .yazilar-top { margin-bottom: var(--s-4); align-items: start; }
+#yazilar .yazilar-top .section-head { margin-bottom: 0; }
+#yazilar .yazilar-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: 295px; background: var(--surface); }
+#yazilar .yazilar-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#yazilar .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
+#yazilar .rows em { font-style: normal; font-weight: 500; }
+#yazilar .rows__value { white-space: nowrap; max-width: none; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #yazilar .yazilar-top { margin-bottom: var(--s-3); }
+  #yazilar .yazilar-photo { height: 220px; }
+  #yazilar .rows > li { padding-block: var(--s-2); }
+  #yazilar .rows > li > p { line-height: 22px; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #yazilar { --h: 2; }
+  #yazilar .yazilar-photo { height: 420px; margin-top: var(--s-4); }
+  #yazilar .rows > li { padding-block: var(--s-3); }
+}
+@media (max-width: 639px) {
+  #yazilar.section { padding-block: var(--s-5); }
+  #yazilar .yazilar-top { margin-bottom: var(--s-3); row-gap: var(--s-7); }
+  #yazilar .yazilar-photo { height: 424px; }
+  #yazilar .rows > li { padding-block: 5px; gap: 2px var(--s-3); }
+  #yazilar .rows > li > p { line-height: 20px; }
+  #yazilar .rows + .rows > li:first-child { padding-top: 5px; border-top: 1px solid var(--line); }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: hero split, nav nav-centre, close close-photo, footer footer-dark, rhythm dark-band, buttons tonal, mark stack
+     moments: word-highlight (#vizyon) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Özgür Kök</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="#vizyon">Vizyon</a></div>
+      <div class="nav__item"><a class="nav__link" href="#mecralar">Mecralar</a></div>
+      <div class="nav__item"><a class="nav__link" href="#katmanlar">Katmanlar</a></div>
+      <div class="nav__item"><a class="nav__link" href="#muzik">Müzik</a></div>
+      <div class="nav__item"><a class="nav__link" href="#yazilar">Yazılar</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#mecralar">Mecraları gör</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-5">
+          <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>6 mecra · 4.500+ YouTube abonesi</p>
+          <h1 id="hero-h">Mustafa Özgür Kök: yayınlar ve çalışmalar</h1>
+          <p class="hero__lead">Üstbilinç ve Yazı Atlası merkezinde felsefi denemeler, Hayat ve Düşünce söyleşileri, Özgür Ruh Müzik kayıtları ve tüm sosyal kanallar tek portalda.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#mecralar">Mecraları gör<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#yazilar">Denemeleri oku</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Yayınlar</dt><dd>Üstbilinç &amp; Yazı Atlası</dd></div>
+            <div><dt>Video</dt><dd>4.500+ abone</dd></div>
+            <div><dt>Müzik</dt><dd>Özgür Ruh Müzik</dd></div>
+          </dl>
+        </div>
+        <div class="hero__media span-6 start-7">
+          <picture>
+            <source type="image/webp" srcset="assets/img/mustafa-ozgur-kok-portrait-500.webp 500w, assets/img/mustafa-ozgur-kok-portrait.webp 1024w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px">
+            <img src="assets/img/mustafa-ozgur-kok-portrait.jpg" srcset="assets/img/mustafa-ozgur-kok-portrait-500.jpg 500w, assets/img/mustafa-ozgur-kok-portrait.jpg 1024w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 94vw, 628px" width="1024" height="1024" alt="Yazar ve müzisyen Mustafa Özgür Kök portresi" style="--ly-pos: 50% 22%" fetchpriority="high" data-source="client" data-subject="Mustafa Özgür Kök portresi">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="vizyon" data-moment="word-highlight" aria-labelledby="vizyon-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="vizyon-h">Vizyon ve düşünce yolculuğu</h2>
+      </div>
+      <p class="mo-wh__text">Düşüncelerimizi izleyerek yeni pencereler açmak; önce vizyonumuzu, sonra <strong>farkındalığımızı</strong>, en son olarak da hayatımızın kontrolünü elimize almayı sağlamak için yazıları, sesli tefekkürleri ve müziği sizlerle aynı kapıda buluşturuyoruz.</p>
+      <p class="vizyon__note">“İnsanın kendine açtığı her yeni pencere, hayatın gürültüsünden sıyrılıp kendi öz sesini duymasıyla başlar.”</p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse g2" id="mecralar" aria-labelledby="mecralar-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="mecralar-h">Mecralar ve yayınlar. <span class="muted">Yazılar, video anlatılar, enstrümantal kayıtlar ve sosyal kanallar.</span></h2>
+        </div>
+        <div class="grid">
+          <a class="tile tile--wide span-4" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f187085122-320.webp 320w, assets/img/photo-f187085122-500.webp 500w, assets/img/photo-f187085122-960.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f187085122-960.jpg" srcset="assets/img/photo-f187085122-320.jpg 320w, assets/img/photo-f187085122-500.jpg 500w, assets/img/photo-f187085122-960.jpg 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="960" height="1438" alt="Ahşap çalışma masasında açık bir kitabın üzerinde kahve fincanı" loading="lazy" decoding="async" data-source="stand-in" data-subject="Üstbilinç düşünce merkezi">
+              </picture>
+            </div>
+            <span class="tile__meta">Amiral gemisi · ustbilinc.com</span>
+            <div class="tile__head"><h3>Üstbilinç düşünce merkezi</h3></div>
+            <p>Özdeğer, sınırlar ve zihinsel berraklık için kurulmuş ana düşünce merkezi.</p>
+            <span class="tile__cta">Üstbilinç'i aç <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+
+          <a class="tile tile--wide span-4" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f196010770-320.webp 320w, assets/img/photo-f196010770-500.webp 500w, assets/img/photo-f196010770-960.webp 960w, assets/img/photo-f196010770.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f196010770.jpg" srcset="assets/img/photo-f196010770-320.jpg 320w, assets/img/photo-f196010770-500.jpg 500w, assets/img/photo-f196010770-960.jpg 960w, assets/img/photo-f196010770.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="853" alt="Gün ışığı alan çalışma masasında açık kitap ve not defterleri" loading="lazy" decoding="async" data-source="stand-in" data-subject="Yazı Atlası edebiyat arşivi">
+              </picture>
+            </div>
+            <span class="tile__meta">Edebiyat &amp; arşiv</span>
+            <div class="tile__head"><h3>Yazı Atlası arşivi</h3></div>
+            <p>Yaşamın karmaşasını felsefi ve edebi bir süzgeçten geçiren makale arşivi.</p>
+            <span class="tile__cta">Yazı Atlası'nı aç <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+
+          <a class="tile tile--wide span-4" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f38890061-500.webp 500w, assets/img/photo-f38890061-960.webp 960w, assets/img/photo-f38890061.webp 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f38890061.jpg" srcset="assets/img/photo-f38890061-500.jpg 500w, assets/img/photo-f38890061-960.jpg 960w, assets/img/photo-f38890061.jpg 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="853" alt="Karanlık stüdyoda piyano tuşlarının yakın plan çekimi" loading="lazy" decoding="async" data-source="stand-in" data-subject="Özgür Ruh Müzik enstrümantal kayıtlar">
+              </picture>
+            </div>
+            <span class="tile__meta">Enstrümantal · YouTube</span>
+            <div class="tile__head"><h3>Özgür Ruh Müzik kayıtları</h3></div>
+            <p>Okuma, içe dönüş ve odaklanma anlarına eşlik eden dingin enstrümantal ezgiler.</p>
+            <span class="tile__cta">Ezgileri dinle <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="grid">
+          <a class="tile tile--wide span-4" href="https://www.youtube.com/@mustafaozgurkok" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f165972938-320.webp 320w, assets/img/photo-f165972938-500.webp 500w, assets/img/photo-f165972938-960.webp 960w, assets/img/photo-f165972938.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f165972938.jpg" srcset="assets/img/photo-f165972938-320.jpg 320w, assets/img/photo-f165972938-500.jpg 500w, assets/img/photo-f165972938-960.jpg 960w, assets/img/photo-f165972938.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="719" alt="Sabah gün doğumunda sisli göl ve sakin ağaç silüetleri" loading="lazy" decoding="async" data-source="stand-in" data-subject="Hayat ve Düşünce video serisi">
+              </picture>
+            </div>
+            <span class="tile__meta">4.500+ abone · YouTube</span>
+            <div class="tile__head"><h3>Hayat ve Düşünce videoları</h3></div>
+            <p>İlişkiler, sorumluluk ve iç ses üzerine görüntülü ve sesli tefekkürler.</p>
+            <span class="tile__cta">Kanalı izle <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+
+          <a class="tile tile--wide span-4" href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f112973356-320.webp 320w, assets/img/photo-f112973356-500.webp 500w, assets/img/photo-f112973356-960.webp 960w, assets/img/photo-f112973356.webp 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f112973356.jpg" srcset="assets/img/photo-f112973356-320.jpg 320w, assets/img/photo-f112973356-500.jpg 500w, assets/img/photo-f112973356-960.jpg 960w, assets/img/photo-f112973356.jpg 1280w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="962" alt="Taş duvarlar ve yeşil ağaç kemerleri arasından gün ışığına açılan patika" loading="lazy" decoding="async" data-source="stand-in" data-subject="Instagram günlük notlar">
+              </picture>
+            </div>
+            <span class="tile__meta">Günlük notlar · @mozgurkok</span>
+            <div class="tile__head"><h3>Instagram günlük yayınları</h3></div>
+            <p>Hayatın ritmini yakalayan kısa düşünce durakları ve çalışma duyuruları.</p>
+            <span class="tile__cta">Instagram'ı aç <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+
+          <a class="tile tile--wide span-4" href="https://www.facebook.com/kuantumenerjiantalya" target="_blank" rel="noopener noreferrer">
+            <div class="tile__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/photo-f193786234-500.webp 500w, assets/img/photo-f193786234-960.webp 960w, assets/img/photo-f193786234.webp 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw">
+                <img src="assets/img/photo-f193786234.jpg" srcset="assets/img/photo-f193786234-500.jpg 500w, assets/img/photo-f193786234-960.jpg 960w, assets/img/photo-f193786234.jpg 1280w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 50vw, 33vw" width="1280" height="962" alt="İki koltuğun ve pencereden süzülen gün ışığının bulunduğu sakin sohbet odası" loading="lazy" decoding="async" data-source="stand-in" data-subject="Facebook topluluk sayfası">
+              </picture>
+            </div>
+            <span class="tile__meta">Topluluk · Facebook</span>
+            <div class="tile__head"><h3>Antalya farkındalık portalı</h3></div>
+            <p>Farkındalık sohbetleri ve topluluk paylaşımları için Facebook sayfası.</p>
+            <span class="tile__cta">Facebook'u aç <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="katmanlar" aria-labelledby="katmanlar-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="katmanlar-h">Katmanlar: gözlemden iradeye. <span class="muted">Düşünceden eyleme uzanan çalışma hattı.</span></h2>
+        </div>
+        <ul class="rows">
+          <li>
+            <span class="rows__name">Vizyon: Düşünceyi İzlemek<small>Zihnin otomatik pilotundan çıkış</small></span>
+            <span class="rows__value">01</span>
+            <p>Düşüncelere dışarıdan dingin bir gözlemci gibi bakabilmek.</p>
+          </li>
+          <li>
+            <span class="rows__name">Farkındalık: İç Sesi Duymak<small>Özdeğer ve duygusal netlik</small></span>
+            <span class="rows__value">02</span>
+            <p>Hangi yükün bize ait olduğunu ayırt edip sınır koymak.</p>
+          </li>
+          <li>
+            <span class="rows__name">İrade: Hayatı Sahiplenmek<small>Bilinçli seçim ve yaşam ustalığı</small></span>
+            <span class="rows__value">03</span>
+            <p>Edebiyat, müzik ve felsefe ışığında kendi yolunu kurmak.</p>
+          </li>
+        </ul>
+        <p class="katman-next"><a class="link" href="#muzik">Seçkin müzik kayıtlarına geç</a></p>
+      </div>
+      <div class="span-6 start-7">
+        <figure class="katman-photo">
+          <picture>
+            <source type="image/webp" srcset="assets/img/photo-d88-500.webp 500w, assets/img/photo-d88-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw">
+            <img src="assets/img/photo-d88-960.jpg" srcset="assets/img/photo-d88-500.jpg 500w, assets/img/photo-d88-960.jpg 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="1315" alt="Taş duvar üzerine uzun gölgeler düşüren akşam güneşinde krem seramik masa lambası" loading="lazy" decoding="async" data-source="library-057" data-subject="Çalışma masasında akşam ışığı">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="muzik" aria-labelledby="muzik-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="muzik-h">Özgür Ruh Müzik: seçkin kayıtlar. <span class="muted">Okuma ve içe dönüş anları için üç enstrümantal beste.</span></h2>
+        </div>
+        <ul class="rows" id="muzik-list">
+          <li data-active="true">
+            <span class="rows__name">01 · Hayatında Neyi Biriktiriyorsun?<small>Yüzlerin Hesabı · 3:41</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=4-_QCLS5v1M" target="_blank" rel="noopener noreferrer" data-yt="4-_QCLS5v1M" data-title="Hayatında Neyi Biriktiriyorsun? | Yüzlerin Hesabı">Dinle</a></span>
+            <p>Yaşam muhasebesine eşlik eden sakin enstrümantal anlatı.</p>
+          </li>
+          <li>
+            <span class="rows__name">02 · Tavşanlar, Tilkiler, Kuşlar<small>Çılgın Fikirler · 4:10</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=I039GzG2osQ" target="_blank" rel="noopener noreferrer" data-yt="I039GzG2osQ" data-title="Tavşanlar, Tilkiler, Kuşlar | Çılgın Fikirler Nasıl Hikâyeye Dönüşür?">Dinle</a></span>
+            <p>Düşünce ve yazım sürecini besleyen melodik akış.</p>
+          </li>
+          <li>
+            <span class="rows__name">03 · Kutsal Ateş<small>Özgür Ruh Müzik · 3:36</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=oYo5MFrIs_U" target="_blank" rel="noopener noreferrer" data-yt="oYo5MFrIs_U" data-title="Kutsal Ateş">Dinle</a></span>
+            <p>İçsel odaklanma ve derin nefes için ritmik parça.</p>
+          </li>
+        </ul>
+        <div class="muzik-actions">
+          <button type="button" class="btn btn--primary" id="muzik-play-btn" data-yt="4-_QCLS5v1M" data-title="Hayatında Neyi Biriktiriyorsun? | Yüzlerin Hesabı">Seçili kaydı çal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          <a class="link" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">Tüm kayıtlar (197)</a>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <figure class="muzik-stage" id="muzik-stage">
+          <picture>
+            <source type="image/webp" srcset="assets/img/muzik-preview-500.webp 500w, assets/img/muzik-preview-720.webp 720w, assets/img/muzik-preview-960.webp 960w, assets/img/muzik-preview.webp 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw">
+            <img src="assets/img/muzik-preview.jpg" srcset="assets/img/muzik-preview-500.jpg 500w, assets/img/muzik-preview-720.jpg 720w, assets/img/muzik-preview-960.jpg 960w, assets/img/muzik-preview.jpg 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw" width="1280" height="720" alt="Yüzlerin Hesabı müzik kaydı için illüstrasyon kapak görseli" loading="lazy" decoding="async" data-source="client" data-subject="Özgür Ruh Müzik kapak görseli">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="yazilar" style="--hm: 2" aria-labelledby="yazilar-h">
+    <div class="wrap">
+      <div class="grid yazilar-top">
+        <div class="section-head span-6">
+          <h2 id="yazilar-h">Yazılar ve düşünce notları. <span class="muted">Üstbilinç ve Yazı Atlası seçkisinden altı deneme.</span></h2>
+        </div>
+        <figure class="yazilar-photo span-6 start-7">
+          <picture>
+            <source type="image/webp" srcset="assets/img/photo-f203082133-500.webp 500w, assets/img/photo-f203082133-720.webp 720w, assets/img/photo-f203082133-960.webp 960w, assets/img/photo-f203082133.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw">
+            <img src="assets/img/photo-f203082133.jpg" srcset="assets/img/photo-f203082133-500.jpg 500w, assets/img/photo-f203082133-720.jpg 720w, assets/img/photo-f203082133-960.jpg 960w, assets/img/photo-f203082133.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Yeşil boyalı duvar üzerine pencereden düşen sıcak akşam ışığı ve gölgeler" loading="lazy" decoding="async" data-source="stand-in" data-subject="Sessiz okuma köşesinde ışık ve gölge">
+          </picture>
+        </figure>
+      </div>
+
+      <div class="grid">
+        <ul class="rows span-6">
+          <li>
+            <span class="rows__name">01 · Rüzgâra Direnmek<small>Yaşam ve felsefe · 5 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
+            <p>Güç, fırtınayla inatlaşmak değil yelkeni ayarlamaktır. <em>Kendine sor:</em> Direndiğin şey senin savaşın mı, bir yük mü?</p>
+          </li>
+          <li>
+            <span class="rows__name">02 · İmzanı Koymadığın Hayat<small>Özdeğer · 6 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
+            <p>Kararlarını üstlenmeyen gölgede yaşar; imza atmak yolunu sahiplenmektir. <em>Kendine sor:</em> Ne kadarı öz tercihin?</p>
+          </li>
+          <li>
+            <span class="rows__name">03 · Dar Bir Dünyam Var<small>Sorumluluk ve yükler · 4 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
+            <p>Bilinçli sadelik enerjini anlamlı olana odaklama özgürlüğüdür. <em>Kendine sor:</em> Hangi gürültüyü dışarıda bırakırsın?</p>
+          </li>
+        </ul>
+
+        <ul class="rows span-6 start-7">
+          <li>
+            <span class="rows__name">04 · Çocuk Senin Devamın Değil<small>İlişkiler ve sınırlar · 6 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç'i aç</a></span>
+            <p>Sınırlar sevgiyi azaltmaz, karşındakinin özgürlüğünü korur. <em>Kendine sor:</em> İlgin özgürlüğe mi, kontrole mi çalışıyor?</p>
+          </li>
+          <li>
+            <span class="rows__name">05 · İç Ses ve Dış Ses<small>Özdeğer · 5 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
+            <p>Dış sesler gür çıkar; iç sesi duymak zihni yavaşlatmayı gerektirir. <em>Kendine sor:</em> İç sesini ne zaman dinledin?</p>
+          </li>
+          <li>
+            <span class="rows__name">06 · Utanmazların Utancıyla<small>Yaşam ve felsefe · 4 dk</small></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası'nı aç</a></span>
+            <p>İnceliği korurken başkasının karanlığını sırtında taşımamaktır. <em>Kendine sor:</em> Bu yükü ne zaman bırakacaksın?</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Tüm çalışmaları tek yerden izleyin</h2>
+          <p class="t-lead">Denemeler, görüntülü anlatılar, enstrümantal kayıtlar ve sosyal paylaşımlar tek kapıda.</p>
+        </div>
+        <a class="btn btn--primary" href="#mecralar">Mecraları gör<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media">
+        <picture>
+          <source type="image/webp" srcset="assets/img/photo-f91129281-500.webp 500w, assets/img/photo-f91129281-720.webp 720w, assets/img/photo-f91129281-960.webp 960w, assets/img/photo-f91129281.webp 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px">
+          <img src="assets/img/photo-f91129281.jpg" srcset="assets/img/photo-f91129281-500.jpg 500w, assets/img/photo-f91129281-720.jpg 720w, assets/img/photo-f91129281-960.jpg 960w, assets/img/photo-f91129281.jpg 1280w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px" width="1280" height="853" alt="Sabah sisinin örttüğü sakin Abant Gölü ve dağ silüeti" loading="lazy" decoding="async" data-source="stand-in" data-subject="Abant Gölü sabah sisi">
+        </picture>
+      </div>
+    </div>
+
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="footer__mark" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Mustafa Özgür Kök</a>
+          <p class="footer__lede">Bilinç, edebiyat, video ve müzik çalışmaları portalı.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Sayfa</h3>
+          <ul>
+            <li><a href="#vizyon">Vizyon</a></li>
+            <li><a href="#mecralar">Mecralar</a></li>
+            <li><a href="#katmanlar">Katmanlar</a></li>
+            <li><a href="#muzik">Müzik</a></li>
+            <li><a href="#yazilar">Yazılar</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Yayınlar</h3>
+          <ul>
+            <li><a href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç</a></li>
+            <li><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Kanallar</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/@mustafaozgurkok" target="_blank" rel="noopener noreferrer">Hayat ve Düşünce</a></li>
+            <li><a href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">Özgür Ruh Müzik</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Sosyal</h3>
+          <ul>
+            <li><a href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.facebook.com/kuantumenerjiantalya" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?sayfa=contact" target="_blank" rel="noopener noreferrer">İletişim</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <span>&copy; 2026 Mustafa Özgür Kök. Tüm hakları saklıdır.</span>
+        <div class="socials">
+          <a href="https://www.youtube.com/@mustafaozgurkok" target="_blank" rel="noopener noreferrer" aria-label="YouTube Hayat ve Düşünce">
+            <svg class="ic ic-svg ic-24 ic-land" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-0.48 3.065 24.96 17.87" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @mozgurkok">
+            <svg class="ic ic-svg ic-24" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+          </a>
+          <a href="https://www.facebook.com/kuantumenerjiantalya" target="_blank" rel="noopener noreferrer" aria-label="Facebook Kuantum Enerji Antalya">
+            <svg class="ic ic-svg ic-24" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+          </a>
+        </div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.nav__links .nav__link[href^="#"]')];
+  const entries = links.map((a) => ({ id: a.getAttribute('href').slice(1), a, el: document.getElementById(a.getAttribute('href').slice(1)) })).filter((x) => x.el);
+  if (!entries.length) return;
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const mid = window.innerHeight * 0.35;
+    let current = entries[0].id;
+    for (const item of entries) {
+      if (item.el.getBoundingClientRect().top <= mid) current = item.id;
+    }
+    for (const item of entries) {
+      if (item.id === current) item.a.setAttribute('aria-current', 'location');
+      else item.a.removeAttribute('aria-current');
+    }
+  };
+  window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+
+  const stage = document.getElementById('muzik-stage');
+  const playBtn = document.getElementById('muzik-play-btn');
+  const rows = [...document.querySelectorAll('#muzik-list > li')];
+  const playTrack = (id, title, row) => {
+    if (!stage || !id) return;
+    rows.forEach((li) => li.removeAttribute('data-active'));
+    if (row) row.setAttribute('data-active', 'true');
+    if (playBtn) { playBtn.dataset.yt = id; playBtn.dataset.title = title; }
+    stage.innerHTML = '';
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+    frame.title = title || 'Özgür Ruh Müzik';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    frame.allowFullscreen = true;
+    stage.appendChild(frame);
+  };
+  document.querySelectorAll('#muzik-list a[data-yt]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      playTrack(a.dataset.yt, a.dataset.title, a.closest('li'));
+    });
+  });
+  if (playBtn) {
+    playBtn.addEventListener('click', () => {
+      const active = document.querySelector('#muzik-list > li[data-active="true"]');
+      playTrack(playBtn.dataset.yt, playBtn.dataset.title, active || rows[0]);
+    });
+  }
+})();
+</script>
+</body>
+</html>
