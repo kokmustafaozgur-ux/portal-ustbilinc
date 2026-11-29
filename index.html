@@ -44,7 +44,8 @@ html[data-buttons="tonal"] .btn--secondary:hover {
   border-color: transparent;
 }
 footer.closing.footer--dark .btn--primary,
-#muzik .btn--primary {
+#muzik .btn--primary,
+#aforizmalar .btn--primary {
   --action: var(--p-action);
   --action-ink: var(--p-action-ink);
 }
@@ -192,6 +193,46 @@ footer.closing.footer--dark .btn--primary,
   #yazilar .rows > li { padding-block: 5px; gap: 2px var(--s-3); }
   #yazilar .rows > li > p { line-height: 20px; }
   #yazilar .rows + .rows > li:first-child { padding-top: 5px; border-top: 1px solid var(--line); }
+}
+.aforizma-box {
+  margin-top: var(--s-4); padding: var(--s-4); background: var(--surface);
+  border-left: 3px solid #34d399; border-radius: var(--r-md);
+}
+.aforizma-box__eyebrow { margin: 0 0 var(--s-1); font-size: var(--t-small); font-weight: 600; color: #6ee7b7; }
+.aforizma-box__quote { margin: 0; font-family: var(--font-display); font-size: clamp(20px, 1vw + 15px, 24px); line-height: 1.3; color: var(--ink); }
+.aforizma-box__meta { margin: var(--s-2) 0 0; font-size: var(--t-small); color: var(--muted); }
+.aforizma-box__bar { margin-top: var(--s-3); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
+.aforizma-box__status { font-size: var(--t-small); color: #6ee7b7; }
+.ig-spotlight { margin-top: var(--s-5); }
+.ig-spotlight__p { margin: 0 0 var(--s-4); font-size: var(--t-body); color: var(--ink); max-width: 48ch; }
+.ig-spotlight__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
+.aforizma-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3); }
+.aforizma-card {
+  display: block; margin: 0; border-radius: var(--r-md); overflow: hidden; aspect-ratio: 9 / 16;
+  background: var(--surface); border: 1px solid color-mix(in oklab, var(--ink) 14%, transparent);
+  transition: transform var(--dur) var(--ease);
+}
+@media (hover: hover) and (pointer: fine) { a.aforizma-card:hover { transform: translateY(-3px); } }
+.aforizma-card > picture { display: block; width: 100%; height: 100%; }
+.aforizma-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #aforizmalar .aforizma-box { margin-top: var(--s-3); padding: var(--s-3); }
+  #aforizmalar .ig-spotlight { margin-top: var(--s-3); }
+}
+@media (max-width: 1023px) {
+  #aforizmalar .aforizma-strip { margin-top: var(--s-5); max-width: 560px; }
+}
+@media (max-width: 639px) {
+  #aforizmalar .section-head { margin-bottom: var(--s-2); }
+  #aforizmalar .aforizma-box { margin-top: var(--s-2); padding: var(--s-3); }
+  #aforizmalar .aforizma-box__quote { font-size: 18px; }
+  #aforizmalar .aforizma-box__bar { margin-top: var(--s-2); gap: var(--s-3); }
+  #aforizmalar .ig-spotlight { margin-top: var(--s-3); }
+  #aforizmalar .ig-spotlight__p { margin-bottom: var(--s-3); font-size: 16px; line-height: 1.4; }
+  #aforizmalar .ig-spotlight__actions { gap: var(--s-3); }
+  #aforizmalar .aforizma-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--s-4); gap: var(--s-2); }
+  #aforizmalar .aforizma-card { aspect-ratio: auto; height: 255px; }
+  #aforizmalar .aforizma-card:nth-child(3) { display: none; }
 }
 #contact { background: var(--surface); }
 #contact .contact-meta { margin-top: var(--s-5); display: flex; flex-direction: column; gap: var(--s-2); font-size: var(--t-small); color: var(--muted); }
@@ -557,6 +598,56 @@ footer.closing.footer--dark .btn--primary,
     </div>
   </section>
 
+  <section class="section ground-inverse" id="aforizmalar" aria-labelledby="aforizmalar-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="aforizmalar-h">Günün aforizması ve Instagram portalı. <span class="muted">Yazı Atlası'ndan görsel söz kartları ve @mozgurkok akışı.</span></h2>
+        </div>
+        <div class="aforizma-box">
+          <p class="aforizma-box__eyebrow">Günün aforizması · Yazı Atlası</p>
+          <p class="aforizma-box__quote" id="aforizma-quote">“Bir çarpıklık, yeterince tekrarlandığında evin düzeni olur.”</p>
+          <p class="aforizma-box__meta" id="aforizma-meta">Kaynak: Düzen · Yazı Atlası Aforizmalar</p>
+          <div class="aforizma-box__bar">
+            <button type="button" class="link-btn" id="aforizma-next">Başka aforizma getir</button>
+            <button type="button" class="link-btn" id="aforizma-copy">Sözü kopyala</button>
+            <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
+            <span class="aforizma-box__status" id="aforizma-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="ig-spotlight">
+          <p class="ig-spotlight__p">Yazı Atlası'ndaki onlarca aforizmanın görsel söz kartları, kısa düşünce videoları ve günlük farkındalık notları düzenli olarak <strong>@mozgurkok</strong> Instagram hesabında paylaşılıyor.</p>
+          <div class="ig-spotlight__actions">
+            <a class="btn btn--primary" href="https://www.instagram.com/mozgurkok/" target="_blank" rel="noopener noreferrer">Instagram'da takip et<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Yazı Atlası aforizmaları</a>
+          </div>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <div class="aforizma-strip">
+          <a class="aforizma-card" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">
+            <picture>
+              <source type="image/webp" srcset="assets/img/aforizma-1-220.webp 220w, assets/img/aforizma-1-320.webp 320w, assets/img/aforizma-1.webp 500w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 180px, 200px">
+              <img src="assets/img/aforizma-1.jpg" srcset="assets/img/aforizma-1-220.jpg 220w, assets/img/aforizma-1-320.jpg 320w, assets/img/aforizma-1.jpg 500w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 180px, 200px" width="500" height="889" alt="Düzen yazısından Bir çarpıklık yeterince tekrarlandığında evin düzeni olur aforizma kartı" loading="lazy" decoding="async" data-source="client" data-subject="Düzen görsel aforizma kartı">
+            </picture>
+          </a>
+          <a class="aforizma-card" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">
+            <picture>
+              <source type="image/webp" srcset="assets/img/aforizma-2-220.webp 220w, assets/img/aforizma-2-320.webp 320w, assets/img/aforizma-2.webp 500w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 180px, 200px">
+              <img src="assets/img/aforizma-2.jpg" srcset="assets/img/aforizma-2-220.jpg 220w, assets/img/aforizma-2-320.jpg 320w, assets/img/aforizma-2.jpg 500w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 180px, 200px" width="500" height="889" alt="Parçalanmışlık yazısından İnsan bazen hangi yanını sakladığını unutur aforizma kartı" loading="lazy" decoding="async" data-source="client" data-subject="Parçalanmışlık görsel aforizma kartı">
+            </picture>
+          </a>
+          <a class="aforizma-card" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sozun-altindaki-isim&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">
+            <picture>
+              <source type="image/webp" srcset="assets/img/aforizma-3-220.webp 220w, assets/img/aforizma-3-320.webp 320w, assets/img/aforizma-3.webp 500w" sizes="(max-width: 639px) 110px, (max-width: 1023px) 180px, 200px">
+              <img src="assets/img/aforizma-3.jpg" srcset="assets/img/aforizma-3-220.jpg 220w, assets/img/aforizma-3-320.jpg 320w, assets/img/aforizma-3.jpg 500w" sizes="(max-width: 639px) 110px, (max-width: 1023px) 180px, 200px" width="500" height="889" alt="Sözün Altındaki İsim yazısından görsel aforizma kartı" loading="lazy" decoding="async" data-source="client" data-subject="Sözün Altındaki İsim aforizma kartı">
+            </picture>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="contact" aria-labelledby="contact-h">
     <div class="wrap grid grid--top">
       <div class="span-5">
@@ -646,6 +737,7 @@ footer.closing.footer--dark .btn--primary,
           <ul>
             <li><a href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">Üstbilinç</a></li>
             <li><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yazı Atlası</a></li>
+            <li><a href="#aforizmalar">Aforizmalar</a></li>
           </ul>
         </div>
         <div class="span-2 footer__col">
@@ -838,6 +930,54 @@ footer.closing.footer--dark .btn--primary,
         });
       })
       .catch(() => {});
+  }
+
+  const aforizmalar = [
+    { quote: 'Bir çarpıklık, yeterince tekrarlandığında evin düzeni olur.', article: 'Düzen', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&bolum=aphorisms' },
+    { quote: 'Taşa dokununca kimin neyi düzen saydığı belli olur.', article: 'Düzen', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&bolum=aphorisms' },
+    { quote: 'Derli toplu bir zulüm, yine zulümdür.', article: 'Düzen', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&bolum=aphorisms' },
+    { quote: 'İnsan bazen hangi yanını sakladığını unutur. Hangi yanını göstereceğini unutmaz.', article: 'Parçalanmışlık', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&bolum=aphorisms' },
+    { quote: 'Kabul görmek için öğrendiğin rol, bir gün kendini tarif ettiğin sözlere dönüşebilir.', article: 'Parçalanmışlık', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&bolum=aphorisms' },
+    { quote: 'Tehlikenin geçtiğini bilirsin. Yine de nöbet yerinde durabilirsin.', article: 'Parçalanmışlık', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&bolum=aphorisms' },
+    { quote: 'İnsan kendi içinde kopan fırtınanın da altında kalır.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' },
+    { quote: 'Söylenmeyi bekleyen sözün içinde bir şimşek birikir.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' },
+    { quote: 'Sis çöktüğünde umut olduğundan daha uzak görünür.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' },
+    { quote: 'Kalp kendi hâline üzülürken fırtınanın sesi de değişir.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' },
+    { quote: 'Bir çiçeğin açmayışında bütün bir kış duyulur.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' },
+    { quote: 'Tomurcuğun da kendi havası vardır.', article: 'İçin Huzur Bulmadıkça', url: 'https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&bolum=aphorisms' }
+  ];
+  let afIdx = (new Date().getDate() - 1) % aforizmalar.length;
+  const afQuote = document.getElementById('aforizma-quote');
+  const afMeta = document.getElementById('aforizma-meta');
+  const afLink = document.getElementById('aforizma-src-link');
+  const afNext = document.getElementById('aforizma-next');
+  const afCopy = document.getElementById('aforizma-copy');
+  const afStatus = document.getElementById('aforizma-status');
+  const renderAf = () => {
+    const item = aforizmalar[afIdx];
+    if (afQuote) afQuote.textContent = `“${item.quote}”`;
+    if (afMeta) afMeta.textContent = `Kaynak: ${item.article} · Yazı Atlası Aforizmalar`;
+    if (afLink) afLink.href = item.url;
+  };
+  if (afQuote) renderAf();
+  if (afNext) {
+    afNext.addEventListener('click', () => {
+      afIdx = (afIdx + 1) % aforizmalar.length;
+      renderAf();
+      if (afStatus) afStatus.textContent = '';
+    });
+  }
+  if (afCopy && afQuote) {
+    afCopy.addEventListener('click', async () => {
+      const item = aforizmalar[afIdx];
+      const txt = `“${item.quote}” — Mustafa Özgür Kök (@mozgurkok · portal.ustbilinc.com)`;
+      try {
+        await navigator.clipboard.writeText(txt);
+        if (afStatus) afStatus.textContent = 'Kopyalandı.';
+      } catch {
+        if (afStatus) afStatus.textContent = 'Metni seçip kopyalayabilirsiniz.';
+      }
+    });
   }
 })();
 </script>
