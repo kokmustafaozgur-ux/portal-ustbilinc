@@ -1,4 +1,4 @@
-name: Sync Üstbilinç & Yazı Atlası
+name: Sync Üstbilinç, Yazı Atlası & YouTube
 
 on:
   schedule:
@@ -17,16 +17,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch Üstbilinç RSS and Yazı Atlası catalog & aphorisms
+      - name: Fetch Üstbilinç, Yazı Atlası and YouTube feeds
         run: node scripts/sync-feed.mjs
-      - name: Commit updated posts and aphorisms if changed
+      - name: Commit updated content if changed
         id: commit
         run: |
-          if [ -n "$(git status --porcelain assets/data/latest.json assets/data/aphorisms.json index.html)" ]; then
+          if [ -n "$(git status --porcelain assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json index.html)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/data/latest.json assets/data/aphorisms.json index.html
-            git commit -m "Otomatik 2 gunluk senkronizasyon: Ustbilinc ve Yazi Atlasi"
+            git add assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json index.html
+            git commit -m "Otomatik 2 gunluk senkronizasyon: Ustbilinc, Yazi Atlasi ve YouTube"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else

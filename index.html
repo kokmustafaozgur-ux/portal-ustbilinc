@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ebe5e3">
-<!-- <link rel="canonical" href="https://ustbilinc.com/"> -->
+<!-- Google Search Console & GoatCounter: onay kodlarınız gelince buraya eklenecek -->
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,12 +76,20 @@ footer.closing.footer--dark .btn--primary,
 #katmanlar .katman-photo img,
 #yazilar .yazilar-photo img,
 #muzik .muzik-stage img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#muzik .rows > li { padding-block: var(--s-2); }
 #muzik .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
 #muzik .rows li[data-active="true"] { border-bottom-color: #34d399; }
 #muzik .rows li[data-active="true"] .rows__name { color: #34d399; font-weight: 600; }
-#muzik .muzik-actions { margin-top: var(--s-5); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
+#muzik .muzik-actions { margin-top: var(--s-3); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); }
 #muzik .muzik-stage { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 16 / 9; background: var(--surface); position: relative; }
 #muzik .muzik-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+#muzik .yt-latest-bar {
+  margin-top: var(--s-2); padding: 10px var(--s-3); border-radius: var(--r-md);
+  background: var(--surface); border-left: 3px solid #34d399;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2);
+}
+#muzik .yt-latest-bar__kicker { display: block; font-size: var(--t-small); font-weight: 600; color: #6ee7b7; margin-bottom: 2px; }
+#muzik .yt-latest-bar__title { display: block; font-size: var(--t-body); font-weight: 500; color: var(--ink); }
 @media (min-width: 1024px) and (max-width: 1279px) {
   #muzik .rows > li { padding-block: var(--s-2); }
   #muzik .muzik-actions { margin-top: var(--s-3); }
@@ -503,26 +511,28 @@ footer.closing.footer--dark .btn--primary,
           <h2 id="muzik-h">Özgür Ruh Müzik: seçkin kayıtlar. <span class="muted">Okuma ve içe dönüş anları için üç enstrümantal beste.</span></h2>
         </div>
         <ul class="rows" id="muzik-list">
+          <!-- MUZIK_POSTS_START -->
           <li data-active="true">
-            <span class="rows__name">01 · Hayatında Neyi Biriktiriyorsun?<small>Yüzlerin Hesabı · 3:41</small></span>
-            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=4-_QCLS5v1M" target="_blank" rel="noopener noreferrer" data-yt="4-_QCLS5v1M" data-title="Hayatında Neyi Biriktiriyorsun? | Yüzlerin Hesabı">Dinle</a></span>
-            <p>Yaşam muhasebesine eşlik eden sakin enstrümantal anlatı.</p>
+            <span class="rows__name">01 · İçin Huzur Bulmadıkça<small>Özgür Ruh Müzik · 27 Kasım 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=SoBcFBIcp6U" target="_blank" rel="noopener noreferrer" data-yt="SoBcFBIcp6U" data-title="İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök">Dinle</a></span>
+            <p>İçin Huzur Bulmadıkça Fırtınalar kopuyor belki içinde. Birikiyor yağmur bulutları başında. Çakmak…</p>
           </li>
           <li>
-            <span class="rows__name">02 · Tavşanlar, Tilkiler, Kuşlar<small>Çılgın Fikirler · 4:10</small></span>
-            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=I039GzG2osQ" target="_blank" rel="noopener noreferrer" data-yt="I039GzG2osQ" data-title="Tavşanlar, Tilkiler, Kuşlar | Çılgın Fikirler Nasıl Hikâyeye Dönüşür?">Dinle</a></span>
-            <p>Düşünce ve yazım sürecini besleyen melodik akış.</p>
+            <span class="rows__name">02 · Acziyet Gösteren Kalabalıklar #kişise…<small>Özgür Ruh Müzik · 13 Ekim 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=C1Aoj1028OE" target="_blank" rel="noopener noreferrer" data-yt="C1Aoj1028OE" data-title="Acziyet Gösteren Kalabalıklar #kişiselgelişim">Dinle</a></span>
+            <p>Çiçekleri severiz ama koparırız. Hayvanları severiz ama terk edebiliriz. Doğayı severiz, insanları…</p>
           </li>
           <li>
-            <span class="rows__name">03 · Kutsal Ateş<small>Özgür Ruh Müzik · 3:36</small></span>
-            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=oYo5MFrIs_U" target="_blank" rel="noopener noreferrer" data-yt="oYo5MFrIs_U" data-title="Kutsal Ateş">Dinle</a></span>
-            <p>İçsel odaklanma ve derin nefes için ritmik parça.</p>
+            <span class="rows__name">03 · İç Dünyanı Korumak Mümkün mü?<small>Özgür Ruh Müzik · 19 Eylül 2026</small></span>
+            <span class="rows__value"><a class="link" href="https://www.youtube.com/watch?v=-7FkZhqTMmM" target="_blank" rel="noopener noreferrer" data-yt="-7FkZhqTMmM" data-title="İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var">Dinle</a></span>
+            <p>Dar bir dünyam var. Ben ve dünyamdan oluşan. Dünyamın içine koyduklarım kadar bir alanda yaşıyorum…</p>
           </li>
+          <!-- MUZIK_POSTS_END -->
         </ul>
         <div class="muzik-actions">
-          <button type="button" class="btn btn--primary" id="muzik-play-btn" data-yt="4-_QCLS5v1M" data-title="Hayatında Neyi Biriktiriyorsun? | Yüzlerin Hesabı">Seçili kaydı çal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          <button type="button" class="btn btn--primary" id="muzik-play-btn" data-yt="SoBcFBIcp6U" data-title="İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök">Seçili kaydı çal<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
           <button type="button" class="btn btn--secondary" id="ambient-toggle-inline" aria-pressed="false">Fon müziği</button>
-          <a class="link" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">Tüm kayıtlar (197)</a>
+          <a class="link" href="https://www.youtube.com/@ozgurruhmuzik" target="_blank" rel="noopener noreferrer">Tüm kayıtlar</a>
         </div>
       </div>
       <div class="span-6 start-7">
@@ -532,6 +542,15 @@ footer.closing.footer--dark .btn--primary,
             <img src="assets/img/muzik-preview.jpg" srcset="assets/img/muzik-preview-500.jpg 500w, assets/img/muzik-preview-720.jpg 720w, assets/img/muzik-preview-960.jpg 960w, assets/img/muzik-preview.jpg 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw" width="1280" height="720" alt="Yüzlerin Hesabı müzik kaydı için illüstrasyon kapak görseli" loading="lazy" decoding="async" data-source="client" data-subject="Özgür Ruh Müzik kapak görseli">
           </picture>
         </figure>
+        <div class="yt-latest-bar" id="yt-main-latest">
+          <!-- YT_MAIN_LATEST_START -->
+          <div>
+            <span class="yt-latest-bar__kicker">Hayat ve Düşünce · Son yayın · 30 Kasım 2026</span>
+            <span class="yt-latest-bar__title">Yer İtimi — İplerin Şehrinde Bir Masa…</span>
+          </div>
+          <a class="link" href="https://www.youtube.com/watch?v=BMoGeFlV6zw" target="_blank" rel="noopener noreferrer" data-yt="BMoGeFlV6zw" data-title="Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı &amp; Hikâye)">İzle</a>
+          <!-- YT_MAIN_LATEST_END -->
+        </div>
       </div>
     </div>
   </section>
@@ -613,6 +632,7 @@ footer.closing.footer--dark .btn--primary,
           <div class="aforizma-box__bar">
             <button type="button" class="link-btn" id="aforizma-next">Başka aforizma getir</button>
             <button type="button" class="link-btn" id="aforizma-copy">Sözü kopyala</button>
+            <button type="button" class="link-btn" id="aforizma-download">Hikâye kartı indir</button>
             <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
             <span class="aforizma-box__status" id="aforizma-status" role="status" aria-live="polite"></span>
           </div>
@@ -837,6 +857,13 @@ footer.closing.footer--dark .btn--primary,
     });
   }
 
+  const trackEvent = (path, title) => {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path, title, event: true });
+    }
+  };
+
+  let ambientIds = ['4-_QCLS5v1M', 'I039GzG2osQ', 'oYo5MFrIs_U'];
   const ambientHost = document.getElementById('ambient-host');
   const ambientBtns = [document.getElementById('ambient-toggle'), document.getElementById('ambient-toggle-inline')].filter(Boolean);
   let ambientOn = false;
@@ -853,11 +880,11 @@ footer.closing.footer--dark .btn--primary,
     syncAmbientLabels();
   };
   const startAmbient = () => {
-    if (!ambientHost) return;
+    if (!ambientHost || !ambientIds.length) return;
     ambientOn = true;
     ambientHost.innerHTML = '';
     const f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/4-_QCLS5v1M?autoplay=1&loop=1&playlist=4-_QCLS5v1M,I039GzG2osQ,oYo5MFrIs_U&enablejsapi=1&playsinline=1';
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(ambientIds[0])}?autoplay=1&loop=1&playlist=${ambientIds.map(encodeURIComponent).join(',')}&enablejsapi=1&playsinline=1`;
     f.title = 'Özgür Ruh Müzik Arka Plan Çalar';
     f.allow = 'autoplay; encrypted-media';
     const setSoft = () => {
@@ -866,6 +893,7 @@ footer.closing.footer--dark .btn--primary,
     f.addEventListener('load', () => { setSoft(); setTimeout(setSoft, 800); setTimeout(setSoft, 2200); });
     ambientHost.appendChild(f);
     syncAmbientLabels();
+    trackEvent('fon-muzigi-ac', 'Fon müziği açıldı');
   };
   for (const b of ambientBtns) {
     b.addEventListener('click', () => (ambientOn ? stopAmbient() : startAmbient()));
@@ -873,11 +901,12 @@ footer.closing.footer--dark .btn--primary,
 
   const stage = document.getElementById('muzik-stage');
   const playBtn = document.getElementById('muzik-play-btn');
-  const rows = [...document.querySelectorAll('#muzik-list > li')];
+  const muzikList = document.getElementById('muzik-list');
+  const ytMainLatest = document.getElementById('yt-main-latest');
   const playTrack = (id, title, row) => {
     if (!stage || !id) return;
     stopAmbient();
-    rows.forEach((li) => li.removeAttribute('data-active'));
+    document.querySelectorAll('#muzik-list > li').forEach((li) => li.removeAttribute('data-active'));
     if (row) row.setAttribute('data-active', 'true');
     if (playBtn) { playBtn.dataset.yt = id; playBtn.dataset.title = title; }
     stage.innerHTML = '';
@@ -887,18 +916,93 @@ footer.closing.footer--dark .btn--primary,
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     frame.allowFullscreen = true;
     stage.appendChild(frame);
+    trackEvent(`muzik-oynat-${id}`, title || 'YouTube kaydı');
   };
-  document.querySelectorAll('#muzik-list a[data-yt]').forEach((a) => {
-    a.addEventListener('click', (e) => {
+  if (muzikList) {
+    muzikList.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-yt]');
+      if (!a) return;
       e.preventDefault();
       playTrack(a.dataset.yt, a.dataset.title, a.closest('li'));
     });
-  });
+  }
+  if (ytMainLatest) {
+    ytMainLatest.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-yt]');
+      if (!a) return;
+      e.preventDefault();
+      playTrack(a.dataset.yt, a.dataset.title, null);
+    });
+  }
   if (playBtn) {
     playBtn.addEventListener('click', () => {
       const active = document.querySelector('#muzik-list > li[data-active="true"]');
-      playTrack(playBtn.dataset.yt, playBtn.dataset.title, active || rows[0]);
+      const firstRow = document.querySelector('#muzik-list > li');
+      playTrack(playBtn.dataset.yt, playBtn.dataset.title, active || firstRow);
     });
+  }
+
+  if (window.location.protocol !== 'file:') {
+    fetch('assets/data/youtube.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data) return;
+        if (muzikList && Array.isArray(data.music) && data.music.length) {
+          ambientIds = data.music.slice(0, 3).map((x) => x.id).filter(Boolean);
+          muzikList.textContent = '';
+          data.music.slice(0, 3).forEach((item, idx) => {
+            const li = document.createElement('li');
+            if (idx === 0) li.setAttribute('data-active', 'true');
+            const name = document.createElement('span');
+            name.className = 'rows__name';
+            name.textContent = `${String(idx + 1).padStart(2, '0')} · ${item.shortTitle || item.title}`;
+            const small = document.createElement('small');
+            small.textContent = ['Özgür Ruh Müzik', item.dateTr].filter(Boolean).join(' · ');
+            name.appendChild(small);
+            const val = document.createElement('span');
+            val.className = 'rows__value';
+            const link = document.createElement('a');
+            link.className = 'link';
+            link.href = item.link;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.dataset.yt = item.id;
+            link.dataset.title = item.title;
+            link.textContent = 'Dinle';
+            val.appendChild(link);
+            const p = document.createElement('p');
+            p.textContent = item.summary;
+            li.append(name, val, p);
+            muzikList.appendChild(li);
+          });
+          if (playBtn) {
+            playBtn.dataset.yt = data.music[0].id;
+            playBtn.dataset.title = data.music[0].title;
+          }
+        }
+        if (ytMainLatest && Array.isArray(data.main) && data.main.length) {
+          const latest = data.main[0];
+          ytMainLatest.textContent = '';
+          const wrap = document.createElement('div');
+          const kicker = document.createElement('span');
+          kicker.className = 'yt-latest-bar__kicker';
+          kicker.textContent = ['Hayat ve Düşünce · Son yayın', latest.dateTr].filter(Boolean).join(' · ');
+          const ttl = document.createElement('span');
+          ttl.className = 'yt-latest-bar__title';
+          ttl.textContent = latest.shortTitle || latest.title;
+          wrap.append(kicker, ttl);
+          const link = document.createElement('a');
+          link.className = 'link';
+          link.href = latest.link;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.dataset.yt = latest.id;
+          link.dataset.title = latest.title;
+          link.textContent = 'İzle';
+          ytMainLatest.append(wrap, link);
+        }
+      })
+      .catch(() => {});
   }
 
   const renderRowsInto = (ul, list, offset, ctaLabel) => {
@@ -961,6 +1065,7 @@ footer.closing.footer--dark .btn--primary,
   const afLink = document.getElementById('aforizma-src-link');
   const afNext = document.getElementById('aforizma-next');
   const afCopy = document.getElementById('aforizma-copy');
+  const afDownload = document.getElementById('aforizma-download');
   const afStatus = document.getElementById('aforizma-status');
   const renderAf = () => {
     const item = aforizmalar[afIdx];
@@ -1001,6 +1106,123 @@ footer.closing.footer--dark .btn--primary,
       }
     });
   }
+  if (afDownload && afQuote) {
+    afDownload.addEventListener('click', async () => {
+      const item = aforizmalar[afIdx];
+      if (afStatus) afStatus.textContent = 'Kart hazırlanıyor…';
+      try { await document.fonts?.ready; } catch {}
+      const w = 1080, h = 1920;
+      const cv = document.createElement('canvas');
+      cv.width = w; cv.height = h;
+      const ctx = cv.getContext('2d');
+      const bg = ctx.createLinearGradient(0, 0, w, h);
+      bg.addColorStop(0, '#181d19');
+      bg.addColorStop(0.55, '#12241b');
+      bg.addColorStop(1, '#0d1511');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const glow = ctx.createRadialGradient(w * 0.5, h * 0.42, 40, w * 0.5, h * 0.42, 620);
+      glow.addColorStop(0, 'rgba(15, 125, 69, 0.24)');
+      glow.addColorStop(1, 'rgba(15, 125, 69, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, w, h);
+
+      ctx.strokeStyle = 'rgba(235, 229, 227, 0.16)';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(72, 190, w - 144, h - 380);
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#6ee7b7';
+      ctx.font = '600 28px "Libre Franklin", system-ui, sans-serif';
+      ctx.fillText('GÜNÜN AFORİZMASI · YAZI ATLASI', w / 2, 340);
+
+      ctx.fillStyle = 'rgba(52, 211, 153, 0.38)';
+      ctx.font = '600 132px "Source Serif 4", Georgia, serif';
+      ctx.fillText('“', w / 2, 520);
+
+      const quoteText = `“${item.quote}”`;
+      const fontSize = quoteText.length > 125 ? 46 : quoteText.length > 85 ? 52 : 60;
+      const lineH = Math.round(fontSize * 1.38);
+      ctx.font = `500 ${fontSize}px "Source Serif 4", Georgia, serif`;
+      ctx.fillStyle = '#ffffff';
+      const words = quoteText.split(/\s+/);
+      const lines = [];
+      let line = '';
+      for (const word of words) {
+        const test = line ? `${line} ${word}` : word;
+        if (ctx.measureText(test).width > 800 && line) {
+          lines.push(line);
+          line = word;
+        } else line = test;
+      }
+      if (line) lines.push(line);
+      const blockH = lines.length * lineH;
+      let y = Math.max(600, Math.round(h * 0.46 - blockH / 2));
+      for (const ln of lines) {
+        ctx.fillText(ln, w / 2, y);
+        y += lineH;
+      }
+
+      const divY = Math.min(h - 460, y + 48);
+      ctx.fillStyle = '#34d399';
+      ctx.fillRect(w / 2 - 60, divY, 120, 4);
+
+      ctx.fillStyle = '#e1dad7';
+      ctx.font = '500 30px "Libre Franklin", system-ui, sans-serif';
+      ctx.fillText(`Kaynak: ${item.article}`, w / 2, divY + 78);
+      ctx.fillStyle = '#a7a09c';
+      ctx.font = '400 28px "Libre Franklin", system-ui, sans-serif';
+      ctx.fillText('Mustafa Özgür Kök', w / 2, divY + 128);
+
+      const pillW = 540, pillH = 74, pillX = (w - pillW) / 2, pillY = h - 330;
+      ctx.fillStyle = '#0f7d45';
+      ctx.beginPath();
+      ctx.roundRect(pillX, pillY, pillW, pillH, 37);
+      ctx.fill();
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '600 29px "Libre Franklin", system-ui, sans-serif';
+      ctx.fillText('portal.ustbilinc.com · @mozgurkok', w / 2, pillY + 47);
+
+      cv.toBlob(async (blob) => {
+        if (!blob) {
+          if (afStatus) afStatus.textContent = 'Kart oluşturulamadı.';
+          return;
+        }
+        const safeSlug = String(item.slug || 'aforizma').replace(/[^a-z0-9-_]/gi, '-');
+        const fileName = `aforizma-${safeSlug}.png`;
+        const file = new File([blob], fileName, { type: 'image/png' });
+        trackEvent('hikaye-karti-indir', item.article || 'Aforizma');
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({
+              files: [file],
+              title: `${item.article} — Mustafa Özgür Kök`,
+              text: `“${item.quote}” — portal.ustbilinc.com`,
+            });
+            if (afStatus) afStatus.textContent = 'Paylaşım ekranı açıldı.';
+            return;
+          } catch {}
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        if (afStatus) afStatus.textContent = 'Hikâye kartı indirildi (1080×1920).';
+      }, 'image/png');
+    });
+  }
+
+  document.querySelectorAll('#mecralar a[href], #aforizmalar a[href]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const label = (a.textContent || a.href).trim().slice(0, 48);
+      trackEvent(`dis-baglanti-${label}`, a.href);
+    });
+  });
 })();
 </script>
 </body>

@@ -5,8 +5,11 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const FEED_URL = 'https://www.ustbilinc.com/blog-feed.xml';
 const ATLAS_URL = 'https://yazi-atlasi.ozgurkok.chatgpt.site/';
+const YT_MUSIC_CHANNEL = 'UCAtbXM3EoV5FvA06Y3TrHdQ';
+const YT_MAIN_CHANNEL = 'UCwO3S4qUQTkqRu7siFxqSlw';
 const DATA_PATH = join(ROOT, 'assets/data/latest.json');
 const APHORISMS_PATH = join(ROOT, 'assets/data/aphorisms.json');
+const YOUTUBE_PATH = join(ROOT, 'assets/data/youtube.json');
 const HTML_PATH = join(ROOT, 'index.html');
 
 const MONTHS_TR = [
@@ -49,7 +52,25 @@ const clipSummary = (text, max = 118) => {
   if (!clean || clean.length <= max) return clean;
   const cut = clean.slice(0, max - 1);
   const lastSpace = cut.lastIndexOf(' ');
-  return `${(lastSpace > 60 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:!?-]+$/, '')}…`;
+  return `${(lastSpace > 45 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:!?-]+$/, '')}…`;
+};
+
+const shortTitle = (text, max = 56) => {
+  const clean = String(text || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const primary = clean.split('|')[0].trim();
+  if (primary.length >= 12 && primary.length <= max) return primary;
+  return clipSummary(primary || clean, max);
+};
+
+const cleanYtDescription = (raw, fallback) => {
+  const cleaned = decodeXml(raw)
+    .replace(/https?:\/\/\S+/gi, ' ')
+    .replace(/#[\p{L}\p{N}_-]+/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!cleaned || cleaned.length < 24) return fallback;
+  return clipSummary(cleaned, 104);
 };
 
 const escapeHtml = (s = '') => String(s)
@@ -94,7 +115,7 @@ const extractBalancedBracket = (str, openIdx, openChar = '[', closeChar = ']') =
 };
 
 async function fetchUstbilinc() {
-  const res = await fetch(FEED_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.1' } });
+  const res = await fetch(FEED_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
   if (!res.ok) throw new Error(`Üstbilinç RSS fetch failed: ${res.status}`);
   const xml = await res.text();
   const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 4).map((m) => {
@@ -116,7 +137,7 @@ async function fetchUstbilinc() {
 }
 
 async function fetchYaziAtlasi() {
-  const res = await fetch(ATLAS_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.1' } });
+  const res = await fetch(ATLAS_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
   if (!res.ok) throw new Error(`Yazı Atlası fetch failed: ${res.status}`);
   const html = await res.text();
   const catMatch = html.match(/<script id="atlasCatalog" type="application\/json">([\s\S]*?)<\/script>/);
@@ -159,12 +180,11 @@ async function fetchYaziAtlasi() {
     });
   };
 
-  // Load reader view of newest entry to extract embedded "aphorisms" arrays across articles
   try {
     const newestSlug = sorted[0].slug;
     const readerRes = await fetch(
       `${ATLAS_URL}?yazi=${encodeURIComponent(newestSlug)}&bolum=aphorisms`,
-      { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.1' } },
+      { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } },
     );
     if (readerRes.ok) {
       const readerHtml = await readerRes.text();
@@ -210,7 +230,6 @@ async function fetchYaziAtlasi() {
     console.warn('Yazı Atlası reader aphorisms fetch warning:', err.message);
   }
 
-  // Fallback/supplement with catalog quotes so aphorism pool stays populated
   if (aphorisms.length < 8) {
     for (const { slug, entry } of sorted) {
       addQuote(entry.quote, entry, slug);
@@ -221,19 +240,46 @@ async function fetchYaziAtlasi() {
   return { atlasItems, aphorisms };
 }
 
+async function fetchYoutubeChannel(channelId, fallbackSummary, limit = 4) {
+  const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+  const res = await fetch(url, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
+  if (!res.ok) throw new Error(`YouTube RSS failed (${channelId}): ${res.status}`);
+  const xml = await res.text();
+  const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, limit).map((m) => {
+    const body = m[1];
+    const id = body.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1]?.trim() || '';
+    const fullTitle = decodeXml(body.match(/<title>([\s\S]*?)<\/title>/)?.[1] || '');
+    const published = body.match(/<published>([^<]+)<\/published>/)?.[1]?.trim() || '';
+    const rawDesc = body.match(/<media:description>([\s\S]*?)<\/media:description>/)?.[1] || '';
+    return {
+      id,
+      title: fullTitle,
+      shortTitle: shortTitle(fullTitle, 38),
+      published,
+      dateTr: formatDateTr(published),
+      link: `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`,
+      summary: cleanYtDescription(rawDesc, fallbackSummary),
+    };
+  }).filter((item) => item.id && item.title);
+  if (!entries.length) throw new Error(`No YouTube entries parsed (${channelId})`);
+  return entries;
+}
+
 const prevLatest = readJsonSafe(DATA_PATH);
 const prevAphorisms = readJsonSafe(APHORISMS_PATH);
+const prevYoutube = readJsonSafe(YOUTUBE_PATH);
 
 let ustbilincItems = prevLatest?.items || [];
 let atlasItems = prevLatest?.atlasItems || [];
 let aphorismsItems = prevAphorisms?.items || [];
+let ytMusicItems = prevYoutube?.music || [];
+let ytMainItems = prevYoutube?.main || [];
 
-let ustbilincOk = false;
-let atlasOk = false;
+let anyOk = false;
 
 try {
   ustbilincItems = await fetchUstbilinc();
-  ustbilincOk = true;
+  anyOk = true;
 } catch (err) {
   console.warn(err.message);
 }
@@ -242,13 +288,35 @@ try {
   const atlas = await fetchYaziAtlasi();
   atlasItems = atlas.atlasItems;
   if (atlas.aphorisms.length) aphorismsItems = atlas.aphorisms;
-  atlasOk = true;
+  anyOk = true;
 } catch (err) {
   console.warn(err.message);
 }
 
-if (!ustbilincOk && !atlasOk) {
-  throw new Error('Both Üstbilinç and Yazı Atlası sync failed');
+try {
+  ytMusicItems = await fetchYoutubeChannel(
+    YT_MUSIC_CHANNEL,
+    'Özgür Ruh Müzik kanalından güncel enstrümantal ve sesli kayıt.',
+    4,
+  );
+  anyOk = true;
+} catch (err) {
+  console.warn(err.message);
+}
+
+try {
+  ytMainItems = await fetchYoutubeChannel(
+    YT_MAIN_CHANNEL,
+    'Hayat ve Düşünce kanalından güncel anlatı.',
+    4,
+  );
+  anyOk = true;
+} catch (err) {
+  console.warn(err.message);
+}
+
+if (!anyOk) {
+  throw new Error('All content sources failed');
 }
 
 const nowIso = new Date().toISOString();
@@ -267,6 +335,16 @@ if (aphorismsItems.length) {
     updatedAt: nowIso,
     source: ATLAS_URL,
     items: aphorismsItems,
+  }, null, 2)}\n`);
+}
+
+if (ytMusicItems.length || ytMainItems.length) {
+  writeFileSync(YOUTUBE_PATH, `${JSON.stringify({
+    updatedAt: nowIso,
+    musicChannel: YT_MUSIC_CHANNEL,
+    mainChannel: YT_MAIN_CHANNEL,
+    music: ytMusicItems,
+    main: ytMainItems,
   }, null, 2)}\n`);
 }
 
@@ -310,8 +388,54 @@ if (atlasItems.length) {
   );
 }
 
+if (ytMusicItems.length) {
+  const muzikRendered = ytMusicItems.slice(0, 3).map((item, idx) => {
+    const num = String(idx + 1).padStart(2, '0');
+    const activeAttr = idx === 0 ? ' data-active="true"' : '';
+    const meta = ['Özgür Ruh Müzik', item.dateTr].filter(Boolean).join(' · ');
+    return [
+      `          <li${activeAttr}>`,
+      `            <span class="rows__name">${num} · ${escapeHtml(item.shortTitle)}<small>${escapeHtml(meta)}</small></span>`,
+      `            <span class="rows__value"><a class="link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" data-yt="${escapeHtml(item.id)}" data-title="${escapeHtml(item.title)}">Dinle</a></span>`,
+      `            <p>${escapeHtml(item.summary)}</p>`,
+      '          </li>',
+    ].join('\n');
+  }).join('\n');
+
+  html = replaceMarkerBlock(
+    html,
+    '<!-- MUZIK_POSTS_START -->',
+    '<!-- MUZIK_POSTS_END -->',
+    muzikRendered,
+  );
+
+  const firstMusic = ytMusicItems[0];
+  html = html.replace(
+    /id="muzik-play-btn" data-yt="[^"]*" data-title="[^"]*"/,
+    `id="muzik-play-btn" data-yt="${escapeHtml(firstMusic.id)}" data-title="${escapeHtml(firstMusic.title)}"`,
+  );
+}
+
+if (ytMainItems.length) {
+  const latestVideo = ytMainItems[0];
+  const ytLatestRendered = [
+    '          <div>',
+    `            <span class="yt-latest-bar__kicker">Hayat ve Düşünce · Son yayın${latestVideo.dateTr ? ` · ${escapeHtml(latestVideo.dateTr)}` : ''}</span>`,
+    `            <span class="yt-latest-bar__title">${escapeHtml(latestVideo.shortTitle)}</span>`,
+    '          </div>',
+    `          <a class="link" href="${escapeHtml(latestVideo.link)}" target="_blank" rel="noopener noreferrer" data-yt="${escapeHtml(latestVideo.id)}" data-title="${escapeHtml(latestVideo.title)}">İzle</a>`,
+  ].join('\n');
+
+  html = replaceMarkerBlock(
+    html,
+    '<!-- YT_MAIN_LATEST_START -->',
+    '<!-- YT_MAIN_LATEST_END -->',
+    ytLatestRendered,
+  );
+}
+
 writeFileSync(HTML_PATH, html);
 
 console.log(
-  `Synced Üstbilinç (${ustbilincItems.length}) + Yazı Atlası (${atlasItems.length}) + Aforizmalar (${aphorismsItems.length})`,
+  `Synced Üstbilinç (${ustbilincItems.length}) + Yazı Atlası (${atlasItems.length}) + Aforizmalar (${aphorismsItems.length}) + YT Müzik (${ytMusicItems.length}) + YT Ana (${ytMainItems.length})`,
 );
