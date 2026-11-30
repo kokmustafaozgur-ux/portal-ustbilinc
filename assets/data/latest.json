@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-29T16:02:20.261Z",
+  "updatedAt": "2026-11-30T15:49:45.299Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
+  "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Yer İtimi",
+      "link": "https://www.ustbilinc.com/post/yer-itimi",
+      "category": "Basit Yazılar",
+      "pubDate": "Mon, 30 Nov 2026 14:43:40 GMT",
+      "dateTr": "30 Kasım 2026",
+      "summary": "Yerin çekmediği bir dünyada Zeynep, halatların bittiği yerden sonra da yürümek ister. Bir gece rüya perisi ona…"
+    },
     {
       "title": "Düzen",
       "link": "https://www.ustbilinc.com/post/duzen",
@@ -24,15 +33,45 @@
       "category": "Basit Yazılar",
       "pubDate": "Wed, 25 Nov 2026 20:28:02 GMT",
       "dateTr": "25 Kasım 2026",
-      "summary": "Bir zamanlar kendimizi koruyan roller, yıllar sonra hâlâ bizim yerimize konuşabilir. Dört senaryo üzerinden korunmak…"
+      "summary": "Bir zamanlar kendimizi koruyan roller, yıllar sonra hâlâ bizim yerimize konuşabilir. Dört senaryo üzerinden…"
+    }
+  ],
+  "atlasItems": [
+    {
+      "slug": "duzen",
+      "title": "Düzen",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen",
+      "category": "Deneme · Felsefe ve Psikoloji",
+      "dateTr": "28 Kasım 2026",
+      "summary": "Bir evi toplamak, o evdeki düzensizliğe alışmış kişiye düzeni bozmak gibi gelebilir. Deneme, alışkanlığın kişisel…",
+      "quote": "Bozuk düzen de düzendir."
     },
     {
+      "slug": "icin-huzur-bulmadikca",
+      "title": "İçin Huzur Bulmadıkça",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca",
+      "category": "Şiir · Psikoloji",
+      "dateTr": "27 Kasım 2026",
+      "summary": "İçte kopan fırtına, söylenmek isteyen sözlerle birlikte birikir. Sis görüşe dadanır, kış insanın mevsimine dönüşür…",
+      "quote": "Umut senin uzağın."
+    },
+    {
+      "slug": "parcalanmislik",
+      "title": "Parçalanmışlık",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik",
+      "category": "Deneme · Psikoloji ve İlişkiler",
+      "dateTr": "25 Kasım 2026",
+      "summary": "İnsan, incinmeye açık yanlarını korumak için güçlü bulduğu yanlarına yaslanabilir. Tehlike geçtiğinde de bu görev…",
+      "quote": "Peki, bir gün kendine “Ben ne istiyorum?” diye sorduğunda hangi yanına kulak vereceksin?"
+    },
+    {
+      "slug": "iki-ben-arasinda",
       "title": "İki Ben Arasında",
-      "link": "https://www.ustbilinc.com/post/i%CC%87ki-ben-aras%C4%B1nda",
-      "category": "Basit Yazılar",
-      "pubDate": "Mon, 23 Nov 2026 19:11:20 GMT",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=iki-ben-arasinda",
+      "category": "Deneme",
       "dateTr": "23 Kasım 2026",
-      "summary": "İki insan birbirini dinliyor mu, yoksa kendi benliğini mi anlatıyor? Samimiyetin, görünür olmanın ve biz olabilmenin…"
+      "summary": "Benlik, samimiyet, temas ve biz olamama üzerine ironik bir sorgulama.",
+      "quote": "İnsanlar, kendilerini dinlemekten kalan zamanlarda şöyle bir başlarını kaldırıp etraflarına bakıyor..."
     }
   ]
 }
