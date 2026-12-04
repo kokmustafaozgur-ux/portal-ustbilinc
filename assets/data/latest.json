@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-02T01:07:14.691Z",
+  "updatedAt": "2026-12-04T06:37:58.881Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "300 Ispartalı",
+      "link": "https://www.ustbilinc.com/post/300-ispartali",
+      "category": "Basit Yazılar",
+      "pubDate": "Thu, 03 Dec 2026 21:19:49 GMT",
+      "dateTr": "3 Aralık 2026",
+      "summary": "Üç yüz kişiye onur, şan ve şöhret vadedilen ironik bir sahneyle açılan deneme, daha büyük bir amaca katılmanın neden…"
+    },
     {
       "title": "Yer İtimi",
       "link": "https://www.ustbilinc.com/post/yer-itimi",
@@ -26,17 +34,18 @@
       "pubDate": "Fri, 27 Nov 2026 14:14:56 GMT",
       "dateTr": "27 Kasım 2026",
       "summary": "Mustafa Özgür Kök’ün iç huzur üzerine şiiri. İçte kopan fırtına, söylenemeyen sözler, uzaklaşan umut ve açılmayı…"
-    },
-    {
-      "title": "Parçalanmışlık",
-      "link": "https://www.ustbilinc.com/post/parcalanmislik",
-      "category": "Basit Yazılar",
-      "pubDate": "Wed, 25 Nov 2026 20:28:02 GMT",
-      "dateTr": "25 Kasım 2026",
-      "summary": "Bir zamanlar kendimizi koruyan roller, yıllar sonra hâlâ bizim yerimize konuşabilir. Dört senaryo üzerinden…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "300-ispartali",
+      "title": "300 Ispartalı",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=300-ispartali",
+      "category": "Deneme · Psikoloji · Toplum",
+      "dateTr": "3 Aralık 2026",
+      "summary": "Üç yüz kişiye onur, şan ve şöhret vadedilen ironik bir sahneyle açılan deneme, daha büyük bir amaca katılmanın neden…",
+      "quote": "Mahalle bazen tek kelime etmeden cevabını değiştirir."
+    },
     {
       "slug": "duzen",
       "title": "Düzen",
@@ -63,15 +72,6 @@
       "dateTr": "25 Kasım 2026",
       "summary": "İnsan, incinmeye açık yanlarını korumak için güçlü bulduğu yanlarına yaslanabilir. Tehlike geçtiğinde de bu görev…",
       "quote": "Peki, bir gün kendine “Ben ne istiyorum?” diye sorduğunda hangi yanına kulak vereceksin?"
-    },
-    {
-      "slug": "iki-ben-arasinda",
-      "title": "İki Ben Arasında",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=iki-ben-arasinda",
-      "category": "Deneme",
-      "dateTr": "23 Kasım 2026",
-      "summary": "Benlik, samimiyet, temas ve biz olamama üzerine ironik bir sorgulama.",
-      "quote": "İnsanlar, kendilerini dinlemekten kalan zamanlarda şöyle bir başlarını kaldırıp etraflarına bakıyor..."
     }
   ]
 }

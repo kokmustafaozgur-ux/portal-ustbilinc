@@ -1,8 +1,26 @@
 {
-  "updatedAt": "2026-12-02T01:07:14.691Z",
+  "updatedAt": "2026-12-04T06:37:58.881Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "14FGXQK-An8",
+      "title": "DAHA AZ EŞYADAHA ÇOK HAYAT - LEAVE SOME ROOM",
+      "shortTitle": "DAHA AZ EŞYADAHA ÇOK HAYAT - LEAVE SO…",
+      "published": "2026-12-02T10:31:16+00:00",
+      "dateTr": "2 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=14FGXQK-An8",
+      "summary": "“Hayatı doldurmakla yaşamak aynı şey değildir. İnsan, sahip oldukları kadar içinde yer…"
+    },
+    {
+      "id": "cVC5w3pNcNw",
+      "title": "My Road, My Rules | Kendi Yolum (Türkçe Altyazılı Country Rock)",
+      "shortTitle": "My Road, My Rules",
+      "published": "2026-12-02T09:46:09+00:00",
+      "dateTr": "2 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=cVC5w3pNcNw",
+      "summary": "“Yol benim, karar benim. Bu hayatın imzası benim!” My Road, My Rules, Mustafa Özgür Kök’ün Kendi Yolum…"
+    },
     {
       "id": "SoBcFBIcp6U",
       "title": "İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök",
@@ -20,24 +38,6 @@
       "dateTr": "13 Ekim 2026",
       "link": "https://www.youtube.com/watch?v=C1Aoj1028OE",
       "summary": "Çiçekleri severiz ama koparırız. Hayvanları severiz ama terk edebiliriz. Doğayı severiz, insanları…"
-    },
-    {
-      "id": "-7FkZhqTMmM",
-      "title": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
-      "shortTitle": "İç Dünyanı Korumak Mümkün mü?",
-      "published": "2026-09-19T14:51:41+00:00",
-      "dateTr": "19 Eylül 2026",
-      "link": "https://www.youtube.com/watch?v=-7FkZhqTMmM",
-      "summary": "Dar bir dünyam var. Ben ve dünyamdan oluşan. Dünyamın içine koyduklarım kadar bir alanda yaşıyorum…"
-    },
-    {
-      "id": "cpLN4SgNsgQ",
-      "title": "Bir Tohumun Hikayesi | İnsan Ne Bırakırsa Onunla Hatırlanır",
-      "shortTitle": "Bir Tohumun Hikayesi",
-      "published": "2026-09-18T15:44:55+00:00",
-      "dateTr": "18 Eylül 2026",
-      "link": "https://www.youtube.com/watch?v=cpLN4SgNsgQ",
-      "summary": "Bir çocuğa ne verebilirsiniz ki sizi yıllar sonra bile hatırlasın? Bazen bunun için büyük hediyelere…"
     }
   ],
   "main": [
