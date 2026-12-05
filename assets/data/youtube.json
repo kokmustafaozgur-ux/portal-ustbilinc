@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-04T06:37:58.881Z",
+  "updatedAt": "2026-12-05T15:10:32.924Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "66jDqI7y3f0",
+      "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı · Özgür Ruh Müzik",
+      "shortTitle": "Ben de Öyle",
+      "published": "2026-12-04T07:45:39+00:00",
+      "dateTr": "4 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=66jDqI7y3f0",
+      "summary": "“Ben de Öyle”, Mustafa Özgür Kök’ün “300 Ispartalı” denemesinden doğan bir Türkçe şarkı. Mahalle…"
+    },
     {
       "id": "14FGXQK-An8",
       "title": "DAHA AZ EŞYADAHA ÇOK HAYAT - LEAVE SOME ROOM",
@@ -29,18 +38,18 @@
       "dateTr": "27 Kasım 2026",
       "link": "https://www.youtube.com/watch?v=SoBcFBIcp6U",
       "summary": "İçin Huzur Bulmadıkça Fırtınalar kopuyor belki içinde. Birikiyor yağmur bulutları başında. Çakmak…"
-    },
-    {
-      "id": "C1Aoj1028OE",
-      "title": "Acziyet Gösteren Kalabalıklar #kişiselgelişim",
-      "shortTitle": "Acziyet Gösteren Kalabalıklar #kişise…",
-      "published": "2026-10-13T14:19:25+00:00",
-      "dateTr": "13 Ekim 2026",
-      "link": "https://www.youtube.com/watch?v=C1Aoj1028OE",
-      "summary": "Çiçekleri severiz ama koparırız. Hayvanları severiz ama terk edebiliriz. Doğayı severiz, insanları…"
     }
   ],
   "main": [
+    {
+      "id": "VNcEWWqEIEc",
+      "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı ve Klip",
+      "shortTitle": "Ben de Öyle",
+      "published": "2026-12-04T07:41:18+00:00",
+      "dateTr": "4 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=VNcEWWqEIEc",
+      "summary": "Herkes aynı cevabı verirken sen ne diyecektin? “Ben de Öyle”, Mustafa Özgür Kök’ün “300 Ispartalı”…"
+    },
     {
       "id": "BMoGeFlV6zw",
       "title": "Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı & Hikâye)",
@@ -67,15 +76,6 @@
       "dateTr": "25 Kasım 2026",
       "link": "https://www.youtube.com/watch?v=miANpe7zrhA",
       "summary": "Parçalanmışlık, bir zamanlar bizi koruyan rollerin koşullar değiştiğinde de nasıl sürdüğünü anlatan…"
-    },
-    {
-      "id": "Vhy-HX-5ycM",
-      "title": "Herkes Konuşuyor, Peki Kim Dinliyor? | İki Ben Arasında #Shorts",
-      "shortTitle": "Herkes Konuşuyor, Peki Kim Dinliyor?",
-      "published": "2026-11-23T20:03:49+00:00",
-      "dateTr": "23 Kasım 2026",
-      "link": "https://www.youtube.com/watch?v=Vhy-HX-5ycM",
-      "summary": "İki insan karşılıklı konuşurken gerçekten birbirini mi dinler, yoksa yalnızca kendi sesinin yankısını…"
     }
   ]
 }
