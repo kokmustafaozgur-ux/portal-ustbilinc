@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-05T15:10:32.924Z",
+  "updatedAt": "2026-12-07T18:22:40.975Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Önyargı",
+      "link": "https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1",
+      "category": "Üstbilinç",
+      "pubDate": "Sun, 06 Dec 2026 08:00:27 GMT",
+      "dateTr": "6 Aralık 2026",
+      "summary": "Bir adam parmağını havada gezdiriyor. Önyargı, gördüğümüz bir harekete ne kadar çabuk anlam verdiğimizi sorgulayan…"
+    },
     {
       "title": "300 Ispartalı",
       "link": "https://www.ustbilinc.com/post/300-ispartali",
@@ -26,17 +34,18 @@
       "pubDate": "Sat, 28 Nov 2026 17:38:01 GMT",
       "dateTr": "28 Kasım 2026",
       "summary": "Mustafa Özgür Kök’ün Düzen denemesi, alıştığımız çarpıklıkları nasıl savunduğumuzu ve sorgulamakla değiştirmek…"
-    },
-    {
-      "title": "İçin Huzur Bulmadıkça",
-      "link": "https://www.ustbilinc.com/post/icin-huzur-bulmadikca",
-      "category": "Basit Yazılar",
-      "pubDate": "Fri, 27 Nov 2026 14:14:56 GMT",
-      "dateTr": "27 Kasım 2026",
-      "summary": "Mustafa Özgür Kök’ün iç huzur üzerine şiiri. İçte kopan fırtına, söylenemeyen sözler, uzaklaşan umut ve açılmayı…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "onyargi",
+      "title": "Önyargı",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi",
+      "category": "Deneme · Psikoloji",
+      "dateTr": "6 Aralık 2026",
+      "summary": "Bir adamın havada gezinen parmağı, anlatıcıya yazı yazıyormuş gibi gelir. Bu yorumla yetinmeyip adam hakkında da…",
+      "quote": "Yazı yazdığını da ben varsaydım."
+    },
     {
       "slug": "300-ispartali",
       "title": "300 Ispartalı",
@@ -63,15 +72,6 @@
       "dateTr": "27 Kasım 2026",
       "summary": "İçte kopan fırtına, söylenmek isteyen sözlerle birlikte birikir. Sis görüşe dadanır, kış insanın mevsimine dönüşür…",
       "quote": "Umut senin uzağın."
-    },
-    {
-      "slug": "parcalanmislik",
-      "title": "Parçalanmışlık",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik",
-      "category": "Deneme · Psikoloji ve İlişkiler",
-      "dateTr": "25 Kasım 2026",
-      "summary": "İnsan, incinmeye açık yanlarını korumak için güçlü bulduğu yanlarına yaslanabilir. Tehlike geçtiğinde de bu görev…",
-      "quote": "Peki, bir gün kendine “Ben ne istiyorum?” diye sorduğunda hangi yanına kulak vereceksin?"
     }
   ]
 }

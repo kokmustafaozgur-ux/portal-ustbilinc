@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-05T15:10:32.924Z",
+  "updatedAt": "2026-12-07T18:22:40.975Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "3ckIdu0kIPw",
+      "title": "Ne Gördüm, Ne Sandım? | Önyargı Üzerine Türkçe Şarkı",
+      "shortTitle": "Ne Gördüm, Ne Sandım?",
+      "published": "2026-12-06T07:53:55+00:00",
+      "dateTr": "6 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=3ckIdu0kIPw",
+      "summary": "Bu kanal, psikoloji ve kişisel gelişim konularını müzik, söz ve duygusal anlatımlarla aktaran bir…"
+    },
     {
       "id": "66jDqI7y3f0",
       "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı · Özgür Ruh Müzik",
@@ -29,15 +38,6 @@
       "dateTr": "2 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=cVC5w3pNcNw",
       "summary": "“Yol benim, karar benim. Bu hayatın imzası benim!” My Road, My Rules, Mustafa Özgür Kök’ün Kendi Yolum…"
-    },
-    {
-      "id": "SoBcFBIcp6U",
-      "title": "İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök",
-      "shortTitle": "İçin Huzur Bulmadıkça",
-      "published": "2026-11-27T14:51:09+00:00",
-      "dateTr": "27 Kasım 2026",
-      "link": "https://www.youtube.com/watch?v=SoBcFBIcp6U",
-      "summary": "İçin Huzur Bulmadıkça Fırtınalar kopuyor belki içinde. Birikiyor yağmur bulutları başında. Çakmak…"
     }
   ],
   "main": [
