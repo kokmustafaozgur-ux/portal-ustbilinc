@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-07T18:22:40.975Z",
+  "updatedAt": "2026-12-09T19:55:09.517Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "qlOTl4w487M",
+      "title": "Bu Utanç Benim Değil",
+      "shortTitle": "Bu Utanç Benim Değil",
+      "published": "2026-12-08T10:48:35+00:00",
+      "dateTr": "8 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=qlOTl4w487M",
+      "summary": "Başkalarının yükünü ya da utancını ne zaman kendi omzunuzdan indirdiniz? — her satır üzerine birlikte…"
+    },
     {
       "id": "3ckIdu0kIPw",
       "title": "Ne Gördüm, Ne Sandım? | Önyargı Üzerine Türkçe Şarkı",
@@ -29,15 +38,6 @@
       "dateTr": "2 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=14FGXQK-An8",
       "summary": "“Hayatı doldurmakla yaşamak aynı şey değildir. İnsan, sahip oldukları kadar içinde yer…"
-    },
-    {
-      "id": "cVC5w3pNcNw",
-      "title": "My Road, My Rules | Kendi Yolum (Türkçe Altyazılı Country Rock)",
-      "shortTitle": "My Road, My Rules",
-      "published": "2026-12-02T09:46:09+00:00",
-      "dateTr": "2 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=cVC5w3pNcNw",
-      "summary": "“Yol benim, karar benim. Bu hayatın imzası benim!” My Road, My Rules, Mustafa Özgür Kök’ün Kendi Yolum…"
     }
   ],
   "main": [
