@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:55:09.517Z",
+  "updatedAt": "2026-12-11T22:50:07.050Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
@@ -42,6 +42,15 @@
   ],
   "main": [
     {
+      "id": "v8gD9-A-r-E",
+      "title": "Hayatı Kazanmak mı, Yaşamak mı? | Henüz Yapım Aşamasındayım",
+      "shortTitle": "Hayatı Kazanmak mı, Yaşamak mı?",
+      "published": "2026-12-11T19:20:48+00:00",
+      "dateTr": "11 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=v8gD9-A-r-E",
+      "summary": "Biz hayatı kazanmaya mı çalışıyoruz, yoksa hayatı yaşamaya mı? Bir konuşmayı “hı, hı…” diyerek…"
+    },
+    {
       "id": "VNcEWWqEIEc",
       "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı ve Klip",
       "shortTitle": "Ben de Öyle",
@@ -67,15 +76,6 @@
       "dateTr": "28 Kasım 2026",
       "link": "https://www.youtube.com/watch?v=uSgyl_zKqSA",
       "summary": "Bir evi topluyorsunuz. Biri dönüp “Düzenimi bozma!” diyor. Peki biz kendi hayatımızda, zararını…"
-    },
-    {
-      "id": "miANpe7zrhA",
-      "title": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
-      "shortTitle": "Parçalanmışlık",
-      "published": "2026-11-25T20:49:06+00:00",
-      "dateTr": "25 Kasım 2026",
-      "link": "https://www.youtube.com/watch?v=miANpe7zrhA",
-      "summary": "Parçalanmışlık, bir zamanlar bizi koruyan rollerin koşullar değiştiğinde de nasıl sürdüğünü anlatan…"
     }
   ]
 }

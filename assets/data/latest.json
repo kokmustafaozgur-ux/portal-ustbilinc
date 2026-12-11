@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:55:09.517Z",
+  "updatedAt": "2026-12-11T22:50:07.050Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Henüz Yapım Aşamasındayım",
+      "link": "https://www.ustbilinc.com/post/hen%C3%BCz-yap%C4%B1m-a%C5%9Famas%C4%B1nday%C4%B1m",
+      "category": "Basit Yazılar",
+      "pubDate": "Fri, 11 Dec 2026 19:08:13 GMT",
+      "dateTr": "11 Aralık 2026",
+      "summary": "Sustuklarımız, kâğıttan kuleler ve yarım kalan işler üzerinden bir soru: Hayatı kazanmaya mı çalışıyoruz, yaşamaya mı?"
+    },
     {
       "title": "Önyargı",
       "link": "https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1",
@@ -26,14 +34,6 @@
       "pubDate": "Mon, 30 Nov 2026 14:43:40 GMT",
       "dateTr": "30 Kasım 2026",
       "summary": "Yerin çekmediği bir dünyada Zeynep, halatların bittiği yerden sonra da yürümek ister. Bir gece rüya perisi ona…"
-    },
-    {
-      "title": "Düzen",
-      "link": "https://www.ustbilinc.com/post/duzen",
-      "category": "Yaşam ve Felsefe",
-      "pubDate": "Sat, 28 Nov 2026 17:38:01 GMT",
-      "dateTr": "28 Kasım 2026",
-      "summary": "Mustafa Özgür Kök’ün Düzen denemesi, alıştığımız çarpıklıkları nasıl savunduğumuzu ve sorgulamakla değiştirmek…"
     }
   ],
   "atlasItems": [
