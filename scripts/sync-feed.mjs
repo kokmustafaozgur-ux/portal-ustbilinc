@@ -141,8 +141,15 @@ async function fetchYaziAtlasi() {
   if (!res.ok) throw new Error(`Yazı Atlası fetch failed: ${res.status}`);
   const html = await res.text();
   const catMatch = html.match(/<script id="atlasCatalog" type="application\/json">([\s\S]*?)<\/script>/);
-  if (!catMatch) throw new Error('atlasCatalog JSON not found');
-  const catalog = JSON.parse(catMatch[1]);
+  let catalog;
+  if(catMatch) catalog=JSON.parse(catMatch[1]);
+  else {
+    const data=await fetch(new URL('/catalog.js',ATLAS_URL));
+    if(!data.ok) throw Error('Atlas catalog unavailable');
+    const match=(await data.text()).match(/^window\.atlasCards=([\s\S]+);$/);
+    if(!match) throw Error('Unexpected Atlas catalog');
+    catalog=JSON.parse(match[1]);
+  }
 
   const sorted = Object.entries(catalog)
     .map(([slug, entry], idx) => ({
@@ -154,7 +161,7 @@ async function fetchYaziAtlasi() {
     .filter((x) => x.entry?.title)
     .sort((a, b) => (b.ts - a.ts) || (a.idx - b.idx));
 
-  const atlasItems = sorted.slice(0, 4).map(({ slug, entry }) => ({
+  const atlasItems = sorted.map(({ slug, entry }) => ({
     slug,
     title: entry.title,
     link: `${ATLAS_URL}?yazi=${encodeURIComponent(slug)}`,
@@ -434,6 +441,24 @@ if (ytMainItems.length) {
   );
 }
 
+function updateDirectory(html,items){
+ return html.replace(/(<details[^>]*id="yayin-dizini"[^>]*>[\s\S]*?<ul>)([\s\S]*?)(<\/ul>)/,(_,head,rows,end)=>{
+  const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^a-z0-9]/g,'');
+  for(const item of items){
+   if(!item.slug||!item.title)continue;
+   const href=escapeHtml(ATLAS_URL+'?yazi='+encodeURIComponent(item.slug));
+   if(rows.includes('href="'+href+'"'))continue;
+   const title=escapeHtml(item.title);
+   const links='<a href="'+href+'">Atlas</a><a href="'+href+'&amp;bolum=map">Harita</a>';
+   const found=Array.from(rows.matchAll(/<li><strong>(.*?)<\/strong><span>(.*?)<\/span><\/li>/g)).filter(m=>norm(m[1])===norm(title));
+   if(found.length===1&&!found[0][2].includes('?yazi='))rows=rows.replace(found[0][0],()=>found[0][0].replace('</span>',links+'</span>'));
+   else rows='<li><strong>'+title+'</strong><span>'+links+'</span></li>\n'+rows;
+  }
+  const n=(rows.match(/<li>/g)||[]).length,m=(rows.match(/>Harita<\/a>/g)||[]).length;
+  return head.replace(/\d+ yazı ve \d+ düşünce haritası/,n+' yazı ve '+m+' düşünce haritası').replace(/id="eser-sayi">\d+ yazı/,'id="eser-sayi">'+n+' yazı')+rows+end;
+ });
+}
+html=updateDirectory(html,atlasItems);
 writeFileSync(HTML_PATH, html);
 
 console.log(
