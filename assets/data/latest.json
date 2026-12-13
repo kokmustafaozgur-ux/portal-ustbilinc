@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-11T22:50:07.050Z",
+  "updatedAt": "2026-12-13T20:53:02.641Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Anlatılanların Sorgusu",
+      "link": "https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu",
+      "category": "Üstbilinç",
+      "pubDate": "Sun, 13 Dec 2026 08:03:47 GMT",
+      "dateTr": "13 Aralık 2026",
+      "summary": "Söyleyenin samimiyeti, söylediğinin doğruluğunu ne kadar gösterir? Delil, deneyim ve ilk kabuller üzerine bir deneme."
+    },
     {
       "title": "Henüz Yapım Aşamasındayım",
       "link": "https://www.ustbilinc.com/post/hen%C3%BCz-yap%C4%B1m-a%C5%9Famas%C4%B1nday%C4%B1m",
@@ -26,17 +34,18 @@
       "pubDate": "Thu, 03 Dec 2026 21:19:49 GMT",
       "dateTr": "3 Aralık 2026",
       "summary": "Üç yüz kişiye onur, şan ve şöhret vadedilen ironik bir sahneyle açılan deneme, daha büyük bir amaca katılmanın neden…"
-    },
-    {
-      "title": "Yer İtimi",
-      "link": "https://www.ustbilinc.com/post/yer-itimi",
-      "category": "Basit Yazılar",
-      "pubDate": "Mon, 30 Nov 2026 14:43:40 GMT",
-      "dateTr": "30 Kasım 2026",
-      "summary": "Yerin çekmediği bir dünyada Zeynep, halatların bittiği yerden sonra da yürümek ister. Bir gece rüya perisi ona…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "anlatilanlarin-sorgusu",
+      "title": "Anlatılanların Sorgusu",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu",
+      "category": "Deneme · Felsefe · Psikoloji",
+      "dateTr": "13 Aralık 2026",
+      "summary": "Anlatıcı, iddialı bir söz duyduğunda sözü söyleyenin kendi hayatına bakıyor. İkna sürecindeyse ilk sırayı delillere…",
+      "quote": "İnanmak zordur."
+    },
     {
       "slug": "henuz-yapim-asamasindayim",
       "title": "Henüz Yapım Aşamasındayım",
@@ -370,6 +379,5 @@
       "summary": "Yerin çekmediği bir dünyada insanlar iplerle yürür, mıknatıslı yolları izler, evde bile eşyalarını bir yere bağlar…",
       "quote": "Keşke özgür olsaydım ve yerde kalabilseydim."
     }
-  ],
-  "atlasUpdatedAt": "2026-12-12T14:58:51.218593+00:00"
+  ]
 }
