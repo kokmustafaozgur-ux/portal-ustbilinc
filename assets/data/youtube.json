@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-13T20:53:02.641Z",
+  "updatedAt": "2026-12-16T01:52:33.238Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "B-Rl3wT6ikQ",
+      "title": "Çocuğunuzu Seviyor musunuz, Sevildiğini Hissediyor mu?",
+      "shortTitle": "Çocuğunuzu Seviyor musunuz, Sevildiği…",
+      "published": "2026-12-14T14:37:27+00:00",
+      "dateTr": "14 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=B-Rl3wT6ikQ",
+      "summary": "Mustafa Özgür Kök’ün Kucakla denemesi, sevgi, aidiyet ve örnek alma arasındaki bağı sorguluyor…"
+    },
     {
       "id": "MTqaAgibGSg",
       "title": "Anlatılanların Sorgusu | Kendi Söylediğimiz Yalana İnanır mıyız? • Podcast",
@@ -29,15 +38,6 @@
       "dateTr": "6 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=3ckIdu0kIPw",
       "summary": "Bu kanal, psikoloji ve kişisel gelişim konularını müzik, söz ve duygusal anlatımlarla aktaran bir…"
-    },
-    {
-      "id": "66jDqI7y3f0",
-      "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı · Özgür Ruh Müzik",
-      "shortTitle": "Ben de Öyle",
-      "published": "2026-12-04T07:45:39+00:00",
-      "dateTr": "4 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=66jDqI7y3f0",
-      "summary": "“Ben de Öyle”, Mustafa Özgür Kök’ün “300 Ispartalı” denemesinden doğan bir Türkçe şarkı. Mahalle…"
     }
   ],
   "main": [

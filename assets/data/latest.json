@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-13T20:53:02.641Z",
+  "updatedAt": "2026-12-16T01:52:33.238Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Kucakla",
+      "link": "https://www.ustbilinc.com/post/kucakla",
+      "category": "Üstbilinç",
+      "pubDate": "Mon, 14 Dec 2026 14:43:26 GMT",
+      "dateTr": "14 Aralık 2026",
+      "summary": "Çocuklarımıza sarılmak neden önemli? Sarılmadığımız bir çocuk kendini itilmiş hissedebilir, sanırım. Çünkü sarılmak…"
+    },
     {
       "title": "Anlatılanların Sorgusu",
       "link": "https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu",
@@ -26,17 +34,18 @@
       "pubDate": "Sun, 06 Dec 2026 08:00:27 GMT",
       "dateTr": "6 Aralık 2026",
       "summary": "Bir adam parmağını havada gezdiriyor. Önyargı, gördüğümüz bir harekete ne kadar çabuk anlam verdiğimizi sorgulayan…"
-    },
-    {
-      "title": "300 Ispartalı",
-      "link": "https://www.ustbilinc.com/post/300-ispartali",
-      "category": "Basit Yazılar",
-      "pubDate": "Thu, 03 Dec 2026 21:19:49 GMT",
-      "dateTr": "3 Aralık 2026",
-      "summary": "Üç yüz kişiye onur, şan ve şöhret vadedilen ironik bir sahneyle açılan deneme, daha büyük bir amaca katılmanın neden…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "kucakla",
+      "title": "Kucakla",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla",
+      "category": "Deneme · Psikoloji · Aile İlişkileri",
+      "dateTr": "14 Aralık 2026",
+      "summary": "Sarılmayı sevgi ve kabulün hissedilmesi üzerinden ele alan deneme, erken duygusal birikimin aidiyet ve rol model…",
+      "quote": "Çocuklarımızın kime benzediğini sorgulamadan önce, kimin yanında kendileri olabildiklerini sorgulamak gerekmez mi?"
+    },
     {
       "slug": "anlatilanlarin-sorgusu",
       "title": "Anlatılanların Sorgusu",
