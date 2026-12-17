@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-16T01:52:33.238Z",
+  "updatedAt": "2026-12-17T12:19:20.570Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Saç Telimde Kalan Ben",
+      "link": "https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben",
+      "category": "Üstbilinç",
+      "pubDate": "Wed, 16 Dec 2026 13:46:01 GMT",
+      "dateTr": "16 Aralık 2026",
+      "summary": "Havada kavisler çizerek düşen saç telindeki benler… Bende birikip o saç teliyle benden gidenler. Beslemekten…"
+    },
     {
       "title": "Kucakla",
       "link": "https://www.ustbilinc.com/post/kucakla",
@@ -26,17 +34,18 @@
       "pubDate": "Fri, 11 Dec 2026 19:08:13 GMT",
       "dateTr": "11 Aralık 2026",
       "summary": "Sustuklarımız, kâğıttan kuleler ve yarım kalan işler üzerinden bir soru: Hayatı kazanmaya mı çalışıyoruz, yaşamaya mı?"
-    },
-    {
-      "title": "Önyargı",
-      "link": "https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1",
-      "category": "Üstbilinç",
-      "pubDate": "Sun, 06 Dec 2026 08:00:27 GMT",
-      "dateTr": "6 Aralık 2026",
-      "summary": "Bir adam parmağını havada gezdiriyor. Önyargı, gördüğümüz bir harekete ne kadar çabuk anlam verdiğimizi sorgulayan…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "sac-telimde-kalan-ben",
+      "title": "Saç Telimde Kalan Ben",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben",
+      "category": "Şiir · Benlik ve zaman",
+      "dateTr": "16 Aralık 2026",
+      "summary": "Bir saç teli düşerken anlatıcı, kendisinden ayrılanları sayıyor. Beyaz tellerde unutamadıkları, gür saçlarda…",
+      "quote": "hayalimi boyarken saçıma bulaşmış mavi…"
+    },
     {
       "slug": "kucakla",
       "title": "Kucakla",

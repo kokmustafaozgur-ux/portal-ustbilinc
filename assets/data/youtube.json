@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:52:33.238Z",
+  "updatedAt": "2026-12-17T12:19:20.570Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
@@ -42,6 +42,15 @@
   ],
   "main": [
     {
+      "id": "sP7xDI3uQDI",
+      "title": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
+      "shortTitle": "Saç Telimde Kalan Ben",
+      "published": "2026-12-16T18:50:38+00:00",
+      "dateTr": "16 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=sP7xDI3uQDI",
+      "summary": "Bir saç teli düşüyor. Yıllar sonra, bir top sahasında yere düşen çocuk da o telin ucunda. Mustafa…"
+    },
+    {
       "id": "v8gD9-A-r-E",
       "title": "Hayatı Kazanmak mı, Yaşamak mı? | Henüz Yapım Aşamasındayım",
       "shortTitle": "Hayatı Kazanmak mı, Yaşamak mı?",
@@ -67,15 +76,6 @@
       "dateTr": "30 Kasım 2026",
       "link": "https://www.youtube.com/watch?v=BMoGeFlV6zw",
       "summary": "Yerin çekmediği, aksine her şeyi göğe ittiği bir dünyada insanlar hayatta kalmak için kendilerini…"
-    },
-    {
-      "id": "uSgyl_zKqSA",
-      "title": "Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?",
-      "shortTitle": "Düzen",
-      "published": "2026-11-28T17:50:49+00:00",
-      "dateTr": "28 Kasım 2026",
-      "link": "https://www.youtube.com/watch?v=uSgyl_zKqSA",
-      "summary": "Bir evi topluyorsunuz. Biri dönüp “Düzenimi bozma!” diyor. Peki biz kendi hayatımızda, zararını…"
     }
   ]
 }
