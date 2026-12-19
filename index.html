@@ -317,9 +317,106 @@ footer.closing.footer--dark .btn--primary,
 #yayin-dizini span{display:flex;gap:1rem;flex-wrap:wrap}
 #yayin-dizini a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:4px}
 #yayin-dizini :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#scroll-progress {
+  position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 90;
+  background: var(--accent); transform-origin: left center; transform: scaleX(0);
+  pointer-events: none;
+}
+#kesfet { background: var(--surface); }
+#kesfet .section-head { margin-bottom: var(--s-4); }
+.kesfet-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3);
+  margin-bottom: var(--s-3);
+}
+.kesfet-input {
+  flex: 1 1 280px; min-height: 46px; padding: 10px 16px;
+  border-radius: var(--r-md); border: 1px solid color-mix(in oklab, var(--ink) 24%, transparent);
+  background: var(--bg); color: var(--ink); font: inherit; font-size: var(--t-body);
+}
+.kesfet-input::placeholder { color: var(--muted); }
+.kesfet-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kesfet-chips {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin-bottom: var(--s-3);
+}
+.kesfet-chip {
+  min-height: 36px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid color-mix(in oklab, var(--ink) 18%, transparent);
+  background: var(--bg); color: var(--ink); font: inherit; font-size: var(--t-small); font-weight: 500;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+.kesfet-chip:hover { border-color: var(--accent); }
+.kesfet-chip[aria-pressed="true"] {
+  background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+}
+.kesfet-count { margin: 0 0 var(--s-3); font-size: var(--t-small); color: var(--muted); }
+.kesfet-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3);
+  list-style: none; padding: 0; margin: 0;
+}
+.kesfet-card {
+  display: flex; flex-direction: column; gap: 6px; padding: var(--s-3);
+  border-radius: var(--r-md); background: var(--bg);
+  border: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .kesfet-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+}
+.kesfet-card__src {
+  font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  color: color-mix(in oklab, var(--accent) 85%, var(--ink));
+}
+.kesfet-card__title {
+  margin: 0; font-family: var(--font-display); font-size: 19px; line-height: 1.25;
+  color: var(--ink); font-weight: 500;
+}
+.kesfet-card__meta { margin: 0; font-size: var(--t-small); color: var(--muted); }
+.kesfet-card__cta { margin-top: auto; padding-top: 6px; width: fit-content; }
+.aforizma-themes {
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.theme-swatch {
+  width: 24px; height: 24px; border-radius: 50%; cursor: pointer; padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  transition: transform 150ms ease, border-color 150ms ease;
+}
+.theme-swatch[data-card-theme="emerald"] { background: linear-gradient(135deg, #12241b 50%, #34d399 50%); }
+.theme-swatch[data-card-theme="cream"] { background: linear-gradient(135deg, #ebe5e3 50%, #0f7d45 50%); }
+.theme-swatch[data-card-theme="navy"] { background: linear-gradient(135deg, #0f1c2e 50%, #6ee7b7 50%); }
+.theme-swatch[aria-pressed="true"] { border-color: #ffffff; transform: scale(1.16); box-shadow: 0 0 0 2px #34d399; }
+.mini-player {
+  position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 85;
+  display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 24px);
+  padding: 10px 14px 10px 16px; border-radius: 999px;
+  background: #231f1c; color: #ebe5e3;
+  border: 1px solid rgba(110, 231, 183, 0.38);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.34);
+  font-size: var(--t-small);
+}
+.mini-player[hidden] { display: none; }
+.mini-player__dot { width: 9px; height: 9px; border-radius: 50%; background: #34d399; flex-shrink: 0; }
+.mini-player__label {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px;
+  font-weight: 500;
+}
+.mini-player__btn {
+  background: none; border: 1px solid rgba(235, 229, 227, 0.25); color: #ebe5e3;
+  border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 12px; font-weight: 600;
+  cursor: pointer; min-height: 28px;
+}
+.mini-player__btn:hover { border-color: #6ee7b7; color: #6ee7b7; }
+@media (max-width: 1023px) {
+  .kesfet-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 639px) {
+  .kesfet-grid { grid-template-columns: 1fr; }
+  .mini-player__label { max-width: 150px; }
+}
 </style>
 </head>
 <body>
+<div id="scroll-progress" aria-hidden="true"></div>
 <!-- type: service
      deal: hero split, nav nav-centre, close close-photo, footer footer-dark, rhythm dark-band, buttons tonal, mark stack
      moments: word-highlight (#vizyon) -->
@@ -680,6 +777,31 @@ footer.closing.footer--dark .btn--primary,
     </div>
   </section>
 
+  <section class="section" id="kesfet" aria-labelledby="kesfet-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="kesfet-h">Arşivde keşfet. <span class="muted">Üstbilinç, Yazı Atlası, YouTube ve aforizmalarda tek yerden ara.</span></h2>
+      </div>
+      <div class="kesfet-bar">
+        <label class="skip-link" for="kesfet-input">Arşivde ara</label>
+        <input class="kesfet-input" id="kesfet-input" type="search" placeholder="Ne arıyorsun? (ör. huzur, düzen, çocuk, şiir…)" autocomplete="off">
+        <button type="button" class="link-btn" id="kesfet-random">Rastgele durak</button>
+      </div>
+      <div class="kesfet-chips" id="kesfet-chips" role="group" aria-label="Konu ve ruh hâli filtreleri">
+        <button type="button" class="kesfet-chip" data-tag="all" aria-pressed="true">Tümü</button>
+        <button type="button" class="kesfet-chip" data-tag="huzur" aria-pressed="false">Huzur</button>
+        <button type="button" class="kesfet-chip" data-tag="sinirlar" aria-pressed="false">Sınırlar</button>
+        <button type="button" class="kesfet-chip" data-tag="ozdeger" aria-pressed="false">Özdeğer</button>
+        <button type="button" class="kesfet-chip" data-tag="iliskiler" aria-pressed="false">İlişkiler</button>
+        <button type="button" class="kesfet-chip" data-tag="felsefe" aria-pressed="false">Felsefe</button>
+        <button type="button" class="kesfet-chip" data-tag="siir" aria-pressed="false">Şiir</button>
+        <button type="button" class="kesfet-chip" data-tag="muzik" aria-pressed="false">Müzik</button>
+      </div>
+      <p class="kesfet-count" id="kesfet-count" role="status" aria-live="polite">İçerik dizini yükleniyor…</p>
+      <ul class="kesfet-grid" id="kesfet-grid"></ul>
+    </div>
+  </section>
+
   <section class="section ground-inverse" id="aforizmalar" aria-labelledby="aforizmalar-h">
     <div class="wrap grid grid--top">
       <div class="span-6">
@@ -694,6 +816,11 @@ footer.closing.footer--dark .btn--primary,
             <button type="button" class="link-btn" id="aforizma-next">Başka aforizma getir</button>
             <button type="button" class="link-btn" id="aforizma-copy">Sözü kopyala</button>
             <button type="button" class="link-btn" id="aforizma-download">Hikâye kartı indir</button>
+            <div class="aforizma-themes" id="aforizma-themes" role="group" aria-label="Kart renk teması">
+              <button type="button" class="theme-swatch" data-card-theme="emerald" aria-pressed="true" aria-label="Koyu Zümrüt tema" title="Koyu Zümrüt"></button>
+              <button type="button" class="theme-swatch" data-card-theme="cream" aria-pressed="false" aria-label="Sıcak Krem tema" title="Sıcak Krem"></button>
+              <button type="button" class="theme-swatch" data-card-theme="navy" aria-pressed="false" aria-label="Gece Laciverti tema" title="Gece Laciverti"></button>
+            </div>
             <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
             <span class="aforizma-box__status" id="aforizma-status" role="status" aria-live="polite"></span>
           </div>
@@ -858,6 +985,11 @@ footer.closing.footer--dark .btn--primary,
   </div>
 </footer>
 
+<div class="mini-player" id="mini-player" hidden role="region" aria-label="Müzik çalar kontrolü">
+  <span class="mini-player__dot" aria-hidden="true"></span>
+  <span class="mini-player__label" id="mini-player-label">Özgür Ruh Müzik</span>
+  <button type="button" class="mini-player__btn" id="mini-player-stop">Durdur</button>
+</div>
 <div id="ambient-host" aria-hidden="true" style="position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;"></div>
 
 <script type="module" src="assets/system.js"></script>
@@ -867,21 +999,30 @@ footer.closing.footer--dark .btn--primary,
 (() => {
   const links = [...document.querySelectorAll('.nav__links .nav__link[href^="#"]')];
   const entries = links.map((a) => ({ id: a.getAttribute('href').slice(1), a, el: document.getElementById(a.getAttribute('href').slice(1)) })).filter((x) => x.el);
-  if (entries.length) {
+  const progressBar = document.getElementById('scroll-progress');
+  if (entries.length || progressBar) {
     let raf = 0;
     const update = () => {
       raf = 0;
-      const mid = window.innerHeight * 0.35;
-      let current = entries[0].id;
-      for (const item of entries) {
-        if (item.el.getBoundingClientRect().top <= mid) current = item.id;
+      if (progressBar) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+        progressBar.style.transform = `scaleX(${pct.toFixed(4)})`;
       }
-      for (const item of entries) {
-        if (item.id === current) item.a.setAttribute('aria-current', 'location');
-        else item.a.removeAttribute('aria-current');
+      if (entries.length) {
+        const mid = window.innerHeight * 0.35;
+        let current = entries[0].id;
+        for (const item of entries) {
+          if (item.el.getBoundingClientRect().top <= mid) current = item.id;
+        }
+        for (const item of entries) {
+          if (item.id === current) item.a.setAttribute('aria-current', 'location');
+          else item.a.removeAttribute('aria-current');
+        }
       }
     };
     window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+    update();
   }
 
   const sorular = [
@@ -924,6 +1065,18 @@ footer.closing.footer--dark .btn--primary,
     }
   };
 
+  const miniPlayer = document.getElementById('mini-player');
+  const miniLabel = document.getElementById('mini-player-label');
+  const miniStop = document.getElementById('mini-player-stop');
+  const showMini = (label) => {
+    if (!miniPlayer) return;
+    if (miniLabel) miniLabel.textContent = label || 'Özgür Ruh Müzik';
+    miniPlayer.hidden = false;
+  };
+  const hideMini = () => {
+    if (miniPlayer) miniPlayer.hidden = true;
+  };
+
   let ambientIds = ['4-_QCLS5v1M', 'I039GzG2osQ', 'oYo5MFrIs_U'];
   const ambientHost = document.getElementById('ambient-host');
   const ambientBtns = [document.getElementById('ambient-toggle'), document.getElementById('ambient-toggle-inline')].filter(Boolean);
@@ -939,6 +1092,7 @@ footer.closing.footer--dark .btn--primary,
     ambientOn = false;
     if (ambientHost) ambientHost.innerHTML = '';
     syncAmbientLabels();
+    hideMini();
   };
   const startAmbient = () => {
     if (!ambientHost || !ambientIds.length) return;
@@ -954,10 +1108,24 @@ footer.closing.footer--dark .btn--primary,
     f.addEventListener('load', () => { setSoft(); setTimeout(setSoft, 800); setTimeout(setSoft, 2200); });
     ambientHost.appendChild(f);
     syncAmbientLabels();
+    showMini('Fon müziği · Özgür Ruh Müzik');
     trackEvent('fon-muzigi-ac', 'Fon müziği açıldı');
   };
   for (const b of ambientBtns) {
     b.addEventListener('click', () => (ambientOn ? stopAmbient() : startAmbient()));
+  }
+  if (miniStop) {
+    miniStop.addEventListener('click', () => {
+      stopAmbient();
+      if (stage && stage.querySelector('iframe')) {
+        stage.textContent = '';
+        const p = document.createElement('p');
+        p.style.cssText = 'margin:0;padding:24px;color:var(--muted);text-align:center;';
+        p.textContent = 'Oynatma durduruldu. Soldaki listeden bir kayıt seçebilirsiniz.';
+        stage.appendChild(p);
+      }
+      hideMini();
+    });
   }
 
   const stage = document.getElementById('muzik-stage');
@@ -977,6 +1145,7 @@ footer.closing.footer--dark .btn--primary,
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     frame.allowFullscreen = true;
     stage.appendChild(frame);
+    showMini(title || 'Özgür Ruh Müzik');
     trackEvent(`muzik-oynat-${id}`, title || 'YouTube kaydı');
   };
   if (muzikList) {
@@ -1177,9 +1346,43 @@ footer.closing.footer--dark .btn--primary,
       }
     });
   }
+  const CARD_THEMES = {
+    emerald: {
+      bg0: '#181d19', bg1: '#12241b', bg2: '#0d1511',
+      glow: 'rgba(15, 125, 69, 0.24)', border: 'rgba(235, 229, 227, 0.16)',
+      eyebrow: '#6ee7b7', quoteMark: 'rgba(52, 211, 153, 0.38)',
+      text: '#ffffff', divider: '#34d399', source: '#e1dad7', author: '#a7a09c',
+      pillBg: '#0f7d45', pillInk: '#ffffff',
+    },
+    cream: {
+      bg0: '#f5f0ec', bg1: '#ebe5e3', bg2: '#dfd7d3',
+      glow: 'rgba(15, 125, 69, 0.10)', border: 'rgba(43, 38, 34, 0.16)',
+      eyebrow: '#0b6637', quoteMark: 'rgba(15, 125, 69, 0.25)',
+      text: '#2b2622', divider: '#0f7d45', source: '#4f4743', author: '#655c58',
+      pillBg: '#0f7d45', pillInk: '#ffffff',
+    },
+    navy: {
+      bg0: '#142033', bg1: '#0f1c2e', bg2: '#09111d',
+      glow: 'rgba(52, 211, 153, 0.18)', border: 'rgba(216, 228, 240, 0.16)',
+      eyebrow: '#6ee7b7', quoteMark: 'rgba(110, 231, 183, 0.32)',
+      text: '#f2f6fa', divider: '#6ee7b7', source: '#cbd5e1', author: '#94a3b8',
+      pillBg: '#0f7d45', pillInk: '#ffffff',
+    },
+  };
+  let cardThemeKey = 'emerald';
+  document.querySelectorAll('#aforizma-themes [data-card-theme]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      cardThemeKey = btn.dataset.cardTheme || 'emerald';
+      document.querySelectorAll('#aforizma-themes [data-card-theme]').forEach((b) => {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+    });
+  });
+
   if (afDownload && afQuote) {
     afDownload.addEventListener('click', async () => {
       const item = aforizmalar[afIdx];
+      const pal = CARD_THEMES[cardThemeKey] || CARD_THEMES.emerald;
       if (afStatus) afStatus.textContent = 'Kart hazırlanıyor…';
       try { await document.fonts?.ready; } catch {}
       const w = 1080, h = 1920;
@@ -1187,28 +1390,28 @@ footer.closing.footer--dark .btn--primary,
       cv.width = w; cv.height = h;
       const ctx = cv.getContext('2d');
       const bg = ctx.createLinearGradient(0, 0, w, h);
-      bg.addColorStop(0, '#181d19');
-      bg.addColorStop(0.55, '#12241b');
-      bg.addColorStop(1, '#0d1511');
+      bg.addColorStop(0, pal.bg0);
+      bg.addColorStop(0.55, pal.bg1);
+      bg.addColorStop(1, pal.bg2);
       ctx.fillStyle = bg;
       ctx.fillRect(0, 0, w, h);
 
       const glow = ctx.createRadialGradient(w * 0.5, h * 0.42, 40, w * 0.5, h * 0.42, 620);
-      glow.addColorStop(0, 'rgba(15, 125, 69, 0.24)');
-      glow.addColorStop(1, 'rgba(15, 125, 69, 0)');
+      glow.addColorStop(0, pal.glow);
+      glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
       ctx.fillStyle = glow;
       ctx.fillRect(0, 0, w, h);
 
-      ctx.strokeStyle = 'rgba(235, 229, 227, 0.16)';
+      ctx.strokeStyle = pal.border;
       ctx.lineWidth = 2;
       ctx.strokeRect(72, 190, w - 144, h - 380);
 
       ctx.textAlign = 'center';
-      ctx.fillStyle = '#6ee7b7';
+      ctx.fillStyle = pal.eyebrow;
       ctx.font = '600 28px "Libre Franklin", system-ui, sans-serif';
       ctx.fillText('GÜNÜN AFORİZMASI · YAZI ATLASI', w / 2, 340);
 
-      ctx.fillStyle = 'rgba(52, 211, 153, 0.38)';
+      ctx.fillStyle = pal.quoteMark;
       ctx.font = '600 132px "Source Serif 4", Georgia, serif';
       ctx.fillText('“', w / 2, 520);
 
@@ -1216,7 +1419,7 @@ footer.closing.footer--dark .btn--primary,
       const fontSize = quoteText.length > 125 ? 46 : quoteText.length > 85 ? 52 : 60;
       const lineH = Math.round(fontSize * 1.38);
       ctx.font = `500 ${fontSize}px "Source Serif 4", Georgia, serif`;
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = pal.text;
       const words = quoteText.split(/\s+/);
       const lines = [];
       let line = '';
@@ -1236,22 +1439,22 @@ footer.closing.footer--dark .btn--primary,
       }
 
       const divY = Math.min(h - 460, y + 48);
-      ctx.fillStyle = '#34d399';
+      ctx.fillStyle = pal.divider;
       ctx.fillRect(w / 2 - 60, divY, 120, 4);
 
-      ctx.fillStyle = '#e1dad7';
+      ctx.fillStyle = pal.source;
       ctx.font = '500 30px "Libre Franklin", system-ui, sans-serif';
       ctx.fillText(`Kaynak: ${item.article}`, w / 2, divY + 78);
-      ctx.fillStyle = '#a7a09c';
+      ctx.fillStyle = pal.author;
       ctx.font = '400 28px "Libre Franklin", system-ui, sans-serif';
       ctx.fillText('Mustafa Özgür Kök', w / 2, divY + 128);
 
       const pillW = 540, pillH = 74, pillX = (w - pillW) / 2, pillY = h - 330;
-      ctx.fillStyle = '#0f7d45';
+      ctx.fillStyle = pal.pillBg;
       ctx.beginPath();
       ctx.roundRect(pillX, pillY, pillW, pillH, 37);
       ctx.fill();
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = pal.pillInk;
       ctx.font = '600 29px "Libre Franklin", system-ui, sans-serif';
       ctx.fillText('portal.ustbilinc.com · @mozgurkok', w / 2, pillY + 47);
 
@@ -1261,9 +1464,9 @@ footer.closing.footer--dark .btn--primary,
           return;
         }
         const safeSlug = String(item.slug || 'aforizma').replace(/[^a-z0-9-_]/gi, '-');
-        const fileName = `aforizma-${safeSlug}.png`;
+        const fileName = `aforizma-${safeSlug}-${cardThemeKey}.png`;
         const file = new File([blob], fileName, { type: 'image/png' });
-        trackEvent('hikaye-karti-indir', item.article || 'Aforizma');
+        trackEvent('hikaye-karti-indir', `${item.article || 'Aforizma'} (${cardThemeKey})`);
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           try {
             await navigator.share({
@@ -1286,6 +1489,106 @@ footer.closing.footer--dark .btn--primary,
         if (afStatus) afStatus.textContent = 'Hikâye kartı indirildi (1080×1920).';
       }, 'image/png');
     });
+  }
+
+  // Unified Archive Search & Mood Chips (#kesfet)
+  const kInput = document.getElementById('kesfet-input');
+  const kGrid = document.getElementById('kesfet-grid');
+  const kCount = document.getElementById('kesfet-count');
+  const kRandom = document.getElementById('kesfet-random');
+  const kChips = [...document.querySelectorAll('#kesfet-chips .kesfet-chip')];
+  const foldTr = (s = '') => String(s).toLocaleLowerCase('tr-TR')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('ı', 'i').trim();
+
+  let searchPool = [];
+  let activeTag = 'all';
+
+  const renderSearch = (subsetOverride) => {
+    if (!kGrid || !kCount) return;
+    const q = foldTr(kInput ? kInput.value : '');
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const matches = subsetOverride || searchPool.filter((item) => {
+      if (activeTag !== 'all' && !(Array.isArray(item.tags) && item.tags.includes(activeTag))) {
+        return false;
+      }
+      if (!tokens.length) return true;
+      const hay = foldTr(`${item.title} ${item.fullTitle || ''} ${item.source} ${item.category || ''} ${item.summary || ''} ${(item.tags || []).join(' ')}`);
+      return tokens.every((t) => hay.includes(t));
+    });
+
+    kGrid.textContent = '';
+    const shown = matches.slice(0, 6);
+    if (!searchPool.length) {
+      kCount.textContent = 'İçerik dizini hazırlanıyor…';
+      return;
+    }
+    if (!shown.length) {
+      kCount.textContent = 'Sonuç bulunamadı. Başka bir kelime veya etiket deneyin.';
+      return;
+    }
+    kCount.textContent = subsetOverride
+      ? 'Rastgele bir durak seçildi:'
+      : `${searchPool.length} içerik içinde ${matches.length} sonuç (ilk ${shown.length} gösteriliyor).`;
+
+    shown.forEach((item) => {
+      const li = document.createElement('li');
+      li.className = 'kesfet-card';
+      const src = document.createElement('span');
+      src.className = 'kesfet-card__src';
+      src.textContent = item.source;
+      const title = document.createElement('h3');
+      title.className = 'kesfet-card__title';
+      title.textContent = item.title;
+      const meta = document.createElement('p');
+      meta.className = 'kesfet-card__meta';
+      meta.textContent = [item.category, item.dateTr].filter(Boolean).join(' · ');
+      const a = document.createElement('a');
+      a.className = 'link kesfet-card__cta';
+      a.href = item.link;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = item.ytId ? 'Oynat' : 'İçeriği aç';
+      if (item.ytId) {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          playTrack(item.ytId, item.fullTitle || item.title, null);
+          document.getElementById('muzik')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+      li.append(src, title, meta, a);
+      kGrid.appendChild(li);
+    });
+  };
+
+  if (kInput) kInput.addEventListener('input', () => renderSearch());
+  kChips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      activeTag = chip.dataset.tag || 'all';
+      kChips.forEach((c) => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+      renderSearch();
+      trackEvent(`kesfet-etiket-${activeTag}`, chip.textContent || activeTag);
+    });
+  });
+  if (kRandom) {
+    kRandom.addEventListener('click', () => {
+      if (!searchPool.length) return;
+      const pick = searchPool[Math.floor(Math.random() * searchPool.length)];
+      renderSearch([pick]);
+      trackEvent('kesfet-rastgele', pick.title || 'Rastgele');
+    });
+  }
+
+  if (kGrid && window.location.protocol !== 'file:') {
+    fetch('assets/data/search-index.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        searchPool = data.items;
+        renderSearch();
+      })
+      .catch(() => {
+        if (kCount) kCount.textContent = 'İçerik dizinine şu an ulaşılamıyor.';
+      });
   }
 
   document.querySelectorAll('#mecralar a[href], #aforizmalar a[href]').forEach((a) => {

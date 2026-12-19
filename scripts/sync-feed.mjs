@@ -10,6 +10,7 @@ const YT_MAIN_CHANNEL = 'UCwO3S4qUQTkqRu7siFxqSlw';
 const DATA_PATH = join(ROOT, 'assets/data/latest.json');
 const APHORISMS_PATH = join(ROOT, 'assets/data/aphorisms.json');
 const YOUTUBE_PATH = join(ROOT, 'assets/data/youtube.json');
+const SEARCH_INDEX_PATH = join(ROOT, 'assets/data/search-index.json');
 const HTML_PATH = join(ROOT, 'index.html');
 
 const MONTHS_TR = [
@@ -20,6 +21,39 @@ const MONTHS_TR = [
 const MONTHS_TR_MAP = Object.fromEntries(
   MONTHS_TR.map((m, i) => [m.toLocaleLowerCase('tr-TR'), i]),
 );
+
+const normTr = (s = '') => String(s)
+  .toLocaleLowerCase('tr-TR')
+  .replace(/ğ/g, 'g')
+  .replace(/ü/g, 'u')
+  .replace(/ş/g, 's')
+  .replace(/ı/g, 'i')
+  .replace(/ö/g, 'o')
+  .replace(/ç/g, 'c')
+  .replace(/â/g, 'a')
+  .replace(/î/g, 'i')
+  .replace(/û/g, 'u');
+
+const TAG_RULES = [
+  { tag: 'huzur', label: 'Huzur', words: ['huzur', 'sakin', 'ic dunya', 'dingin', 'firtina', 'sessiz', 'nefes', 'sukur', 'sabir', 'yorgun', 'dinlen', 'mutlu', 'umut'] },
+  { tag: 'sinirlar', label: 'Sınırlar', words: ['sinir', 'hayir', 'rol', 'parcalan', 'koru', 'yuk', 'tuket', 'zorla', 'baski', 'ozgur', 'halat', 'kafes', 'yetis'] },
+  { tag: 'ozdeger', label: 'Özdeğer', words: ['ozdeger', 'benlik', 'kendin', 'kimlik', 'utanc', 'kabul', 'deger', 'guven', 'ayna', 'maske', 'sac', 'yuz', 'imza', 'yapim asamas'] },
+  { tag: 'iliskiler', label: 'İlişkiler', words: ['iliski', 'aile', 'cocuk', 'sevgi', 'kucakla', 'anne', 'baba', 'insan', 'iki ben', 'dinle', 'samim', 'bag', 'aidiyet', 'kalabalik', 'dost', 'yalniz'] },
+  { tag: 'felsefe', label: 'Felsefe', words: ['felsefe', 'duzen', 'anlam', 'sorgu', 'dusunce', 'hakikat', 'yasam', 'hayat', 'zaman', 'onyargi', 'vicdan', 'adalet', 'zulum', 'tohum', 'agac', 'dunya', 'anlatilan'] },
+  { tag: 'siir', label: 'Şiir', words: ['siir', 'dize', 'sair', 'masal', 'hikaye', 'oyku', 'sesli siir', 'edebiyat'] },
+  { tag: 'muzik', label: 'Müzik', words: ['muzik', 'sarki', 'beste', 'enstruman', 'sesli', 'melodi', 'ozgur ruh', 'ritim'] },
+];
+
+const inferTags = (text, extraTags = []) => {
+  const haystack = normTr(text);
+  const found = new Set(extraTags);
+  for (const rule of TAG_RULES) {
+    if (rule.words.some((w) => haystack.includes(w))) {
+      found.add(rule.tag);
+    }
+  }
+  return [...found];
+};
 
 const decodeXml = (str = '') => str
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -115,10 +149,10 @@ const extractBalancedBracket = (str, openIdx, openChar = '[', closeChar = ']') =
 };
 
 async function fetchUstbilinc() {
-  const res = await fetch(FEED_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
+  const res = await fetch(FEED_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.3' } });
   if (!res.ok) throw new Error(`Üstbilinç RSS fetch failed: ${res.status}`);
   const xml = await res.text();
-  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 4).map((m) => {
+  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 12).map((m) => {
     const body = m[1];
     const tag = (name) => {
       const match = body.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)<\\/${name}>`));
@@ -136,20 +170,30 @@ async function fetchUstbilinc() {
   return items;
 }
 
+async function fetchYaziAtlasiCatalog(html) {
+  // New external /catalog.js format (Dec 2026+)
+  const extMatch = html.match(/src="(\/catalog\.js[^"]*)"/);
+  if (extMatch) {
+    const catUrl = new URL(extMatch[1], ATLAS_URL).toString();
+    const catRes = await fetch(catUrl, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.3' } });
+    if (catRes.ok) {
+      const js = await catRes.text();
+      const jsonIdx = js.indexOf('{');
+      const jsonStr = extractBalancedBracket(js, jsonIdx, '{', '}');
+      if (jsonStr) return JSON.parse(jsonStr);
+    }
+  }
+  // Legacy inline <script id="atlasCatalog"> fallback
+  const inlineMatch = html.match(/<script id="atlasCatalog" type="application\/json">([\s\S]*?)<\/script>/);
+  if (inlineMatch) return JSON.parse(inlineMatch[1]);
+  throw new Error('Yazı Atlası catalog not found (/catalog.js or inline atlasCatalog)');
+}
+
 async function fetchYaziAtlasi() {
-  const res = await fetch(ATLAS_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
+  const res = await fetch(ATLAS_URL, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.3' } });
   if (!res.ok) throw new Error(`Yazı Atlası fetch failed: ${res.status}`);
   const html = await res.text();
-  const catMatch = html.match(/<script id="atlasCatalog" type="application\/json">([\s\S]*?)<\/script>/);
-  let catalog;
-  if(catMatch) catalog=JSON.parse(catMatch[1]);
-  else {
-    const data=await fetch(new URL('/catalog.js',ATLAS_URL));
-    if(!data.ok) throw Error('Atlas catalog unavailable');
-    const match=(await data.text()).match(/^window\.atlasCards=([\s\S]+);$/);
-    if(!match) throw Error('Unexpected Atlas catalog');
-    catalog=JSON.parse(match[1]);
-  }
+  const catalog = await fetchYaziAtlasiCatalog(html);
 
   const sorted = Object.entries(catalog)
     .map(([slug, entry], idx) => ({
@@ -161,7 +205,7 @@ async function fetchYaziAtlasi() {
     .filter((x) => x.entry?.title)
     .sort((a, b) => (b.ts - a.ts) || (a.idx - b.idx));
 
-  const atlasItems = sorted.map(({ slug, entry }) => ({
+  const atlasAllItems = sorted.map(({ slug, entry }) => ({
     slug,
     title: entry.title,
     link: `${ATLAS_URL}?yazi=${encodeURIComponent(slug)}`,
@@ -171,6 +215,7 @@ async function fetchYaziAtlasi() {
     quote: entry.quote || '',
   }));
 
+  const atlasItems = atlasAllItems.slice(0, 4);
   if (!atlasItems.length) throw new Error('No Yazı Atlası articles parsed');
 
   const aphorisms = [];
@@ -191,7 +236,7 @@ async function fetchYaziAtlasi() {
     const newestSlug = sorted[0].slug;
     const readerRes = await fetch(
       `${ATLAS_URL}?yazi=${encodeURIComponent(newestSlug)}&bolum=aphorisms`,
-      { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } },
+      { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.3' } },
     );
     if (readerRes.ok) {
       const readerHtml = await readerRes.text();
@@ -244,12 +289,12 @@ async function fetchYaziAtlasi() {
     }
   }
 
-  return { atlasItems, aphorisms };
+  return { atlasItems, atlasAllItems, aphorisms };
 }
 
-async function fetchYoutubeChannel(channelId, fallbackSummary, limit = 4) {
+async function fetchYoutubeChannel(channelId, fallbackSummary, limit = 10) {
   const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-  const res = await fetch(url, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.2' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'ustbilinc-portal-sync/1.3' } });
   if (!res.ok) throw new Error(`YouTube RSS failed (${channelId}): ${res.status}`);
   const xml = await res.text();
   const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, limit).map((m) => {
@@ -276,16 +321,17 @@ const prevLatest = readJsonSafe(DATA_PATH);
 const prevAphorisms = readJsonSafe(APHORISMS_PATH);
 const prevYoutube = readJsonSafe(YOUTUBE_PATH);
 
-let ustbilincItems = prevLatest?.items || [];
+let ustbilincAll = prevLatest?.items || [];
 let atlasItems = prevLatest?.atlasItems || [];
+let atlasAllItems = atlasItems;
 let aphorismsItems = prevAphorisms?.items || [];
-let ytMusicItems = prevYoutube?.music || [];
-let ytMainItems = prevYoutube?.main || [];
+let ytMusicAll = prevYoutube?.music || [];
+let ytMainAll = prevYoutube?.main || [];
 
 let anyOk = false;
 
 try {
-  ustbilincItems = await fetchUstbilinc();
+  ustbilincAll = await fetchUstbilinc();
   anyOk = true;
 } catch (err) {
   console.warn(err.message);
@@ -294,6 +340,7 @@ try {
 try {
   const atlas = await fetchYaziAtlasi();
   atlasItems = atlas.atlasItems;
+  atlasAllItems = atlas.atlasAllItems;
   if (atlas.aphorisms.length) aphorismsItems = atlas.aphorisms;
   anyOk = true;
 } catch (err) {
@@ -301,10 +348,10 @@ try {
 }
 
 try {
-  ytMusicItems = await fetchYoutubeChannel(
+  ytMusicAll = await fetchYoutubeChannel(
     YT_MUSIC_CHANNEL,
     'Özgür Ruh Müzik kanalından güncel enstrümantal ve sesli kayıt.',
-    4,
+    10,
   );
   anyOk = true;
 } catch (err) {
@@ -312,10 +359,10 @@ try {
 }
 
 try {
-  ytMainItems = await fetchYoutubeChannel(
+  ytMainAll = await fetchYoutubeChannel(
     YT_MAIN_CHANNEL,
     'Hayat ve Düşünce kanalından güncel anlatı.',
-    4,
+    10,
   );
   anyOk = true;
 } catch (err) {
@@ -325,6 +372,10 @@ try {
 if (!anyOk) {
   throw new Error('All content sources failed');
 }
+
+const ustbilincItems = ustbilincAll.slice(0, 4);
+const ytMusicItems = ytMusicAll.slice(0, 4);
+const ytMainItems = ytMainAll.slice(0, 4);
 
 const nowIso = new Date().toISOString();
 mkdirSync(dirname(DATA_PATH), { recursive: true });
@@ -354,6 +405,87 @@ if (ytMusicItems.length || ytMainItems.length) {
     main: ytMainItems,
   }, null, 2)}\n`);
 }
+
+// Build unified search index (Üstbilinç + Yazı Atlası + YouTube + Aphorisms)
+const searchItems = [];
+const seenLinks = new Set();
+
+const pushSearch = (item) => {
+  const key = `${item.source}::${item.title}`;
+  if (seenLinks.has(key) || !item.title || !item.link) return;
+  seenLinks.add(key);
+  searchItems.push(item);
+};
+
+for (const item of atlasAllItems) {
+  pushSearch({
+    source: 'Yazı Atlası',
+    title: item.title,
+    link: item.link,
+    dateTr: item.dateTr,
+    category: item.category,
+    summary: item.summary,
+    tags: inferTags(`${item.title} ${item.category} ${item.summary} ${item.quote || ''}`),
+  });
+}
+
+for (const item of ustbilincAll) {
+  pushSearch({
+    source: 'Üstbilinç',
+    title: item.title,
+    link: item.link,
+    dateTr: item.dateTr,
+    category: item.category,
+    summary: item.summary,
+    tags: inferTags(`${item.title} ${item.category} ${item.summary}`),
+  });
+}
+
+for (const item of ytMusicAll) {
+  pushSearch({
+    source: 'Özgür Ruh Müzik',
+    title: item.shortTitle || item.title,
+    fullTitle: item.title,
+    link: item.link,
+    ytId: item.id,
+    dateTr: item.dateTr,
+    category: 'Müzik & Sesli Kayıt',
+    summary: item.summary,
+    tags: inferTags(`${item.title} ${item.summary}`, ['muzik']),
+  });
+}
+
+for (const item of ytMainAll) {
+  pushSearch({
+    source: 'Hayat ve Düşünce',
+    title: item.shortTitle || item.title,
+    fullTitle: item.title,
+    link: item.link,
+    ytId: item.id,
+    dateTr: item.dateTr,
+    category: 'Video Anlatı',
+    summary: item.summary,
+    tags: inferTags(`${item.title} ${item.summary}`),
+  });
+}
+
+for (const item of aphorismsItems.slice(0, 18)) {
+  pushSearch({
+    source: 'Aforizma',
+    title: item.quote,
+    link: item.url,
+    dateTr: '',
+    category: `Kaynak: ${item.article}`,
+    summary: '',
+    tags: inferTags(`${item.quote} ${item.article}`),
+  });
+}
+
+writeFileSync(SEARCH_INDEX_PATH, `${JSON.stringify({
+  updatedAt: nowIso,
+  total: searchItems.length,
+  items: searchItems,
+}, null, 2)}\n`);
 
 let html = readFileSync(HTML_PATH, 'utf8');
 
@@ -441,26 +573,8 @@ if (ytMainItems.length) {
   );
 }
 
-function updateDirectory(html,items){
- return html.replace(/(<details[^>]*id="yayin-dizini"[^>]*>[\s\S]*?<ul>)([\s\S]*?)(<\/ul>)/,(_,head,rows,end)=>{
-  const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^a-z0-9]/g,'');
-  for(const item of items){
-   if(!item.slug||!item.title)continue;
-   const href=escapeHtml(ATLAS_URL+'?yazi='+encodeURIComponent(item.slug));
-   if(rows.includes('href="'+href+'"'))continue;
-   const title=escapeHtml(item.title);
-   const links='<a href="'+href+'">Atlas</a><a href="'+href+'&amp;bolum=map">Harita</a>';
-   const found=Array.from(rows.matchAll(/<li><strong>(.*?)<\/strong><span>(.*?)<\/span><\/li>/g)).filter(m=>norm(m[1])===norm(title));
-   if(found.length===1&&!found[0][2].includes('?yazi='))rows=rows.replace(found[0][0],()=>found[0][0].replace('</span>',links+'</span>'));
-   else rows='<li><strong>'+title+'</strong><span>'+links+'</span></li>\n'+rows;
-  }
-  const n=(rows.match(/<li>/g)||[]).length,m=(rows.match(/>Harita<\/a>/g)||[]).length;
-  return head.replace(/\d+ yazı ve \d+ düşünce haritası/,n+' yazı ve '+m+' düşünce haritası').replace(/id="eser-sayi">\d+ yazı/,'id="eser-sayi">'+n+' yazı')+rows+end;
- });
-}
-html=updateDirectory(html,atlasItems);
 writeFileSync(HTML_PATH, html);
 
 console.log(
-  `Synced Üstbilinç (${ustbilincItems.length}) + Yazı Atlası (${atlasItems.length}) + Aforizmalar (${aphorismsItems.length}) + YT Müzik (${ytMusicItems.length}) + YT Ana (${ytMainItems.length})`,
+  `Synced Üstbilinç (${ustbilincItems.length}) + Yazı Atlası (${atlasAllItems.length}) + Aforizmalar (${aphorismsItems.length}) + YT Müzik (${ytMusicAll.length}) + YT Ana (${ytMainAll.length}) + Arama Dizini (${searchItems.length})`,
 );
