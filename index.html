@@ -322,7 +322,12 @@ footer.closing.footer--dark .btn--primary,
   background: var(--accent); transform-origin: left center; transform: scaleX(0);
   pointer-events: none;
 }
-#kesfet { background: var(--surface); }
+#kesfet {
+  background: var(--surface);
+  border-top: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+  min-height: 0;
+  padding-block: var(--s-7);
+}
 #kesfet .section-head { margin-bottom: var(--s-4); }
 .kesfet-bar {
   display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3);
@@ -373,9 +378,15 @@ footer.closing.footer--dark .btn--primary,
 }
 .kesfet-card__meta { margin: 0; font-size: var(--t-small); color: var(--muted); }
 .kesfet-card__cta { margin-top: auto; padding-top: 6px; width: fit-content; }
-.aforizma-themes {
-  display: inline-flex; align-items: center; gap: 8px;
+.aforizma-theme-row {
+  margin-top: var(--s-2); padding-top: var(--s-2);
+  border-top: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px var(--s-4);
 }
+.aforizma-themes {
+  display: inline-flex; align-items: center; gap: 10px;
+}
+.aforizma-themes__label { font-size: var(--t-small); color: var(--muted); }
 .theme-swatch {
   width: 24px; height: 24px; border-radius: 50%; cursor: pointer; padding: 0;
   border: 2px solid rgba(255, 255, 255, 0.35);
@@ -384,7 +395,7 @@ footer.closing.footer--dark .btn--primary,
 .theme-swatch[data-card-theme="emerald"] { background: linear-gradient(135deg, #12241b 50%, #34d399 50%); }
 .theme-swatch[data-card-theme="cream"] { background: linear-gradient(135deg, #ebe5e3 50%, #0f7d45 50%); }
 .theme-swatch[data-card-theme="navy"] { background: linear-gradient(135deg, #0f1c2e 50%, #6ee7b7 50%); }
-.theme-swatch[aria-pressed="true"] { border-color: #ffffff; transform: scale(1.16); box-shadow: 0 0 0 2px #34d399; }
+.theme-swatch[aria-pressed="true"] { border-color: #ffffff; outline: 2px solid #34d399; outline-offset: 2px; }
 .mini-player {
   position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 85;
   display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 24px);
@@ -815,13 +826,16 @@ footer.closing.footer--dark .btn--primary,
           <div class="aforizma-box__bar">
             <button type="button" class="link-btn" id="aforizma-next">Başka aforizma getir</button>
             <button type="button" class="link-btn" id="aforizma-copy">Sözü kopyala</button>
+            <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
+          </div>
+          <div class="aforizma-theme-row">
             <button type="button" class="link-btn" id="aforizma-download">Hikâye kartı indir</button>
             <div class="aforizma-themes" id="aforizma-themes" role="group" aria-label="Kart renk teması">
+              <span class="aforizma-themes__label">Tema:</span>
               <button type="button" class="theme-swatch" data-card-theme="emerald" aria-pressed="true" aria-label="Koyu Zümrüt tema" title="Koyu Zümrüt"></button>
               <button type="button" class="theme-swatch" data-card-theme="cream" aria-pressed="false" aria-label="Sıcak Krem tema" title="Sıcak Krem"></button>
               <button type="button" class="theme-swatch" data-card-theme="navy" aria-pressed="false" aria-label="Gece Laciverti tema" title="Gece Laciverti"></button>
             </div>
-            <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
             <span class="aforizma-box__status" id="aforizma-status" role="status" aria-live="polite"></span>
           </div>
         </div>
