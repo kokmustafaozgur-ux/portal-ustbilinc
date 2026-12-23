@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-21T14:09:17.289Z",
+  "updatedAt": "2026-12-23T13:03:17.516Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Üç Beş Ahlat",
+      "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
+      "category": "Üstbilinç",
+      "pubDate": "Mon, 21 Dec 2026 17:47:39 GMT",
+      "dateTr": "21 Aralık 2026",
+      "summary": "Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…"
+    },
     {
       "title": "Saç Telimde Kalan Ben",
       "link": "https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben",
@@ -26,17 +34,18 @@
       "pubDate": "Sun, 13 Dec 2026 08:03:47 GMT",
       "dateTr": "13 Aralık 2026",
       "summary": "Söyleyenin samimiyeti, söylediğinin doğruluğunu ne kadar gösterir? Delil, deneyim ve ilk kabuller üzerine bir deneme."
-    },
-    {
-      "title": "Henüz Yapım Aşamasındayım",
-      "link": "https://www.ustbilinc.com/post/hen%C3%BCz-yap%C4%B1m-a%C5%9Famas%C4%B1nday%C4%B1m",
-      "category": "Basit Yazılar",
-      "pubDate": "Fri, 11 Dec 2026 19:08:13 GMT",
-      "dateTr": "11 Aralık 2026",
-      "summary": "Sustuklarımız, kâğıttan kuleler ve yarım kalan işler üzerinden bir soru: Hayatı kazanmaya mı çalışıyoruz, yaşamaya mı?"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "uc-bes-ahlat",
+      "title": "Üç Beş Ahlat",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat",
+      "category": "Öyküsel deneme · Toplum · Felsefe",
+      "dateTr": "21 Aralık 2026",
+      "summary": "Susamış bir yolcuya üç beş ahlat uzatılır. Patikalar boyunca hatırlanan selamlar ve ikramlar, anlatıcıyı bir soruya…",
+      "quote": "İnsanın insana el verdiği yerlerdi küçük hayatlar."
+    },
     {
       "slug": "sac-telimde-kalan-ben",
       "title": "Saç Telimde Kalan Ben",
@@ -63,15 +72,6 @@
       "dateTr": "13 Aralık 2026",
       "summary": "Anlatıcı, iddialı bir söz duyduğunda sözü söyleyenin kendi hayatına bakıyor. İkna sürecindeyse ilk sırayı delillere…",
       "quote": "İnanmak zordur."
-    },
-    {
-      "slug": "henuz-yapim-asamasindayim",
-      "title": "Henüz Yapım Aşamasındayım",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=henuz-yapim-asamasindayim",
-      "category": "Podcast metni · Psikoloji",
-      "dateTr": "11 Aralık 2026",
-      "summary": "Bir çay sohbetinde içimize attıklarımızdan taş evlere, oradan bir bahçenin meyvelerine uzanan bir soru. Hayatı…",
-      "quote": "Biz hayatı kazanmaya mı çalışıyoruz, yoksa hayatı yaşamaya mı?"
     }
   ]
 }

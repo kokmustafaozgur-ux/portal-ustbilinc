@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T14:09:17.289Z",
+  "updatedAt": "2026-12-23T13:03:17.516Z",
   "source": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "quote": "[object Object]",
+      "article": "Üç Beş Ahlat",
+      "slug": "uc-bes-ahlat",
+      "url": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms"
+    },
     {
       "quote": "Havada kavisler çizerek düşen saç telindeki benler…",
       "article": "Saç Telimde Kalan Ben",
@@ -211,12 +217,6 @@
       "article": "Parçalanmışlık",
       "slug": "parcalanmislik",
       "url": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&bolum=aphorisms"
-    },
-    {
-      "quote": "İnsanlar, kendilerini dinlemekten kalan zamanlarda şöyle bir başlarını kaldırıp etraflarına bakıyor...",
-      "article": "İki Ben Arasında",
-      "slug": "iki-ben-arasinda",
-      "url": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=iki-ben-arasinda&bolum=aphorisms"
     }
   ]
 }

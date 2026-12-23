@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-21T14:09:17.289Z",
-  "total": 90,
+  "updatedAt": "2026-12-23T13:03:17.516Z",
+  "total": 91,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Üç Beş Ahlat",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat",
+      "dateTr": "21 Aralık 2026",
+      "category": "Öyküsel deneme · Toplum · Felsefe",
+      "summary": "Susamış bir yolcuya üç beş ahlat uzatılır. Patikalar boyunca hatırlanan selamlar ve ikramlar, anlatıcıyı bir soruya…",
+      "tags": [
+        "iliskiler",
+        "felsefe",
+        "siir"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Saç Telimde Kalan Ben",
@@ -504,6 +517,17 @@
     },
     {
       "source": "Üstbilinç",
+      "title": "Üç Beş Ahlat",
+      "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
+      "dateTr": "21 Aralık 2026",
+      "category": "Üstbilinç",
+      "summary": "Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…",
+      "tags": [
+        "ozdeger"
+      ]
+    },
+    {
+      "source": "Üstbilinç",
       "title": "Saç Telimde Kalan Ben",
       "link": "https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben",
       "dateTr": "16 Aralık 2026",
@@ -631,18 +655,6 @@
       "summary": "İki insan birbirini dinliyor mu, yoksa kendi benliğini mi anlatıyor? Samimiyetin, görünür olmanın ve biz olabilmenin…",
       "tags": [
         "iliskiler"
-      ]
-    },
-    {
-      "source": "Üstbilinç",
-      "title": "Çekirge Sürüsü ve Tohumun Seçimi: Homo Consumens’in Trajedisi",
-      "link": "https://www.ustbilinc.com/post/%C3%A7ekirge-s%C3%BCr%C3%BCs%C3%BC-ve-tohumun-se%C3%A7imi-homo-consumens-in-trajedisi",
-      "dateTr": "22 Kasım 2026",
-      "category": "Üstbilinç",
-      "summary": "Hazırcılık ve kolaycılık; helalin, hakkaniyetin, emeğin ve evrensel değerlerin yerini aldığında, her şey bencilce…",
-      "tags": [
-        "ozdeger",
-        "felsefe"
       ]
     },
     {
@@ -798,6 +810,21 @@
     },
     {
       "source": "Hayat ve Düşünce",
+      "title": "Üç Beş Ahlat",
+      "fullTitle": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
+      "link": "https://www.youtube.com/watch?v=867F8eXNkdU",
+      "ytId": "867F8eXNkdU",
+      "dateTr": "21 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Yollar giderdi de araçlar geçmezdi her istikamete. O yolun geri kalanında kimi zaman bir selam, kimi…",
+      "tags": [
+        "sinirlar",
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
       "title": "Saç Telimde Kalan Ben",
       "fullTitle": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
       "link": "https://www.youtube.com/watch?v=sP7xDI3uQDI",
@@ -923,18 +950,13 @@
       "tags": []
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Bazen Gözümüzün Önündekini Görmeyiz",
-      "fullTitle": "Bazen Gözümüzün Önündekini Görmeyiz | İz Sürücü",
-      "link": "https://www.youtube.com/watch?v=O77zlBmM5ds",
-      "ytId": "O77zlBmM5ds",
-      "dateTr": "17 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "Bir insan ilk çalışmadan sonra büyük bir değişim gösterirse ne düşünürüz? Peki hiçbir değişim…",
-      "tags": [
-        "sinirlar",
-        "iliskiler"
-      ]
+      "source": "Aforizma",
+      "title": "[object Object]",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Üç Beş Ahlat",
+      "summary": "",
+      "tags": []
     },
     {
       "source": "Aforizma",
@@ -1120,17 +1142,6 @@
     {
       "source": "Aforizma",
       "title": "Hükmü çoktan vermiştim. Soruyu sonra sordum.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Önyargı",
-      "summary": "",
-      "tags": [
-        "felsefe"
-      ]
-    },
-    {
-      "source": "Aforizma",
-      "title": "Aklıma çabuk gelmişti. Doğru olduğuna da çabuk inandım.",
       "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&bolum=aphorisms",
       "dateTr": "",
       "category": "Kaynak: Önyargı",

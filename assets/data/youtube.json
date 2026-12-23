@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:09:17.289Z",
+  "updatedAt": "2026-12-23T13:03:17.516Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
@@ -42,6 +42,15 @@
   ],
   "main": [
     {
+      "id": "867F8eXNkdU",
+      "title": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
+      "shortTitle": "Üç Beş Ahlat",
+      "published": "2026-12-21T18:17:41+00:00",
+      "dateTr": "21 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=867F8eXNkdU",
+      "summary": "Yollar giderdi de araçlar geçmezdi her istikamete. O yolun geri kalanında kimi zaman bir selam, kimi…"
+    },
+    {
       "id": "sP7xDI3uQDI",
       "title": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
       "shortTitle": "Saç Telimde Kalan Ben",
@@ -67,15 +76,6 @@
       "dateTr": "4 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=VNcEWWqEIEc",
       "summary": "Herkes aynı cevabı verirken sen ne diyecektin? “Ben de Öyle”, Mustafa Özgür Kök’ün “300 Ispartalı”…"
-    },
-    {
-      "id": "BMoGeFlV6zw",
-      "title": "Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı & Hikâye)",
-      "shortTitle": "Yer İtimi — İplerin Şehrinde Bir Masa…",
-      "published": "2026-11-30T14:44:00+00:00",
-      "dateTr": "30 Kasım 2026",
-      "link": "https://www.youtube.com/watch?v=BMoGeFlV6zw",
-      "summary": "Yerin çekmediği, aksine her şeyi göğe ittiği bir dünyada insanlar hayatta kalmak için kendilerini…"
     }
   ]
 }
