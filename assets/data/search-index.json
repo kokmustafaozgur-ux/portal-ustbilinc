@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-23T13:03:17.516Z",
-  "total": 91,
+  "updatedAt": "2026-12-25T13:00:32.013Z",
+  "total": 93,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Garip Diyaloglar Sokağı",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi",
+      "dateTr": "25 Aralık 2026",
+      "category": "Kısa hikâye · Toplum · Mizah · Gündelik iletişim",
+      "summary": "Yavru kedileri korumak için köpekli bir gence seslenen anlatıcı, bisikletli bir kadın yanlarında durunca susup…",
+      "tags": [
+        "sinirlar",
+        "siir"
+      ]
+    },
+    {
+      "source": "Yazı Atlası",
+      "title": "Gecenin Beşi",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi",
+      "dateTr": "23 Aralık 2026",
+      "category": "Şiir · İlişkiler · Psikoloji",
+      "summary": "Şiir, kara sevdanın rengini sorarak açılır. Umutlar karanlıkta, hayaller gölgededir. Gecenin beşinde hâlâ ayakta…",
+      "tags": [
+        "huzur",
+        "iliskiler",
+        "siir"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Üç Beş Ahlat",
@@ -517,6 +542,26 @@
     },
     {
       "source": "Üstbilinç",
+      "title": "Garip Diyaloglar Sokağı",
+      "link": "https://www.ustbilinc.com/post/garip-diyaloglar-sokagi",
+      "dateTr": "25 Aralık 2026",
+      "category": "toplumsal",
+      "summary": "Birinin köpeği kayıp, ötekinin köpeği eğitimde. Benimse tek derdim yavru kedilerdi.",
+      "tags": []
+    },
+    {
+      "source": "Üstbilinç",
+      "title": "Gecenin Beşi",
+      "link": "https://www.ustbilinc.com/post/gecenin-be%C5%9Fi",
+      "dateTr": "23 Aralık 2026",
+      "category": "şiirsel anlatım",
+      "summary": "Kara sevdalar neden karadır, bilir misin?",
+      "tags": [
+        "siir"
+      ]
+    },
+    {
+      "source": "Üstbilinç",
       "title": "Üç Beş Ahlat",
       "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
       "dateTr": "21 Aralık 2026",
@@ -632,29 +677,6 @@
         "huzur",
         "sinirlar",
         "siir"
-      ]
-    },
-    {
-      "source": "Üstbilinç",
-      "title": "Parçalanmışlık",
-      "link": "https://www.ustbilinc.com/post/parcalanmislik",
-      "dateTr": "25 Kasım 2026",
-      "category": "Basit Yazılar",
-      "summary": "Bir zamanlar kendimizi koruyan roller, yıllar sonra hâlâ bizim yerimize konuşabilir. Dört senaryo üzerinden…",
-      "tags": [
-        "sinirlar",
-        "felsefe"
-      ]
-    },
-    {
-      "source": "Üstbilinç",
-      "title": "İki Ben Arasında",
-      "link": "https://www.ustbilinc.com/post/i-ki-ben-aras%C4%B1nda",
-      "dateTr": "23 Kasım 2026",
-      "category": "Basit Yazılar",
-      "summary": "İki insan birbirini dinliyor mu, yoksa kendi benliğini mi anlatıyor? Samimiyetin, görünür olmanın ve biz olabilmenin…",
-      "tags": [
-        "iliskiler"
       ]
     },
     {
@@ -810,6 +832,62 @@
     },
     {
       "source": "Hayat ve Düşünce",
+      "title": "Garip diyaloglar sokağı - iletişim üz…",
+      "fullTitle": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
+      "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
+      "ytId": "nITsdlqzdbE",
+      "dateTr": "25 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Hayat ve Düşünce kanalından güncel anlatı.",
+      "tags": [
+        "sinirlar",
+        "felsefe",
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Garip Diyaloglar Sokağı 2. alternatif…",
+      "fullTitle": "Garip Diyaloglar Sokağı 2. alternatif görsel tasarımı",
+      "link": "https://www.youtube.com/watch?v=Et5meP6Uf9s",
+      "ytId": "Et5meP6Uf9s",
+      "dateTr": "25 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Garip Diyaloglar Sokağı | Üç Sesli Radyo Oyunu • Mustafa Özgür Kök “Burada mı aradınız?” “Burada…",
+      "tags": [
+        "sinirlar",
+        "muzik"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Garip Diyaloglar Sokağı - Psikoloji",
+      "fullTitle": "Garip Diyaloglar Sokağı - Psikoloji| Sosyal Yaşam | İletişim & İlişkiler versiyon 1",
+      "link": "https://www.youtube.com/watch?v=yQ9YNk9PP1U",
+      "ytId": "yQ9YNk9PP1U",
+      "dateTr": "25 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Garip Diyaloglar Sokağı | Üç Sesli Radyo Oyunu • Mustafa Özgür Kök “Burada mı aradınız?” “Burada…",
+      "tags": [
+        "sinirlar",
+        "iliskiler",
+        "felsefe",
+        "muzik"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Gecenin Beşinde",
+      "fullTitle": "Gecenin Beşinde",
+      "link": "https://www.youtube.com/watch?v=-LmVZhyg1CE",
+      "ytId": "-LmVZhyg1CE",
+      "dateTr": "23 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Kara sevdalar neden karadır, bilir misin? 🕯️ Bazı duygular en çok gece sustuğunda konuşur. Kendi…",
+      "tags": []
+    },
+    {
+      "source": "Hayat ve Düşünce",
       "title": "Üç Beş Ahlat",
       "fullTitle": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
       "link": "https://www.youtube.com/watch?v=867F8eXNkdU",
@@ -897,64 +975,11 @@
       ]
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Parçalanmışlık",
-      "fullTitle": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
-      "link": "https://www.youtube.com/watch?v=miANpe7zrhA",
-      "ytId": "miANpe7zrhA",
-      "dateTr": "25 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "Parçalanmışlık, bir zamanlar bizi koruyan rollerin koşullar değiştiğinde de nasıl sürdüğünü anlatan…",
-      "tags": [
-        "sinirlar",
-        "felsefe"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Herkes Konuşuyor, Peki Kim Dinliyor?",
-      "fullTitle": "Herkes Konuşuyor, Peki Kim Dinliyor? | İki Ben Arasında #Shorts",
-      "link": "https://www.youtube.com/watch?v=Vhy-HX-5ycM",
-      "ytId": "Vhy-HX-5ycM",
-      "dateTr": "23 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "İki insan karşılıklı konuşurken gerçekten birbirini mi dinler, yoksa yalnızca kendi sesinin yankısını…",
-      "tags": [
-        "iliskiler"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "İki Ben Arasında",
-      "fullTitle": "İki Ben Arasında | Kendimizi Anlatırken Birbirimizi Duyuyor muyuz? | Mustafa Özgür Kök",
-      "link": "https://www.youtube.com/watch?v=iCDu_3ScBPQ",
-      "ytId": "iCDu_3ScBPQ",
-      "dateTr": "23 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "İki insan karşılıklı konuşuyor. Ama gerçekten birbirlerini mi dinliyorlar, yoksa ikisi de kendi…",
-      "tags": [
-        "sinirlar",
-        "ozdeger",
-        "iliskiler"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Sözün Altındaki İsim",
-      "fullTitle": "Sözün Altındaki İsim | Kendi Sözünü Söylemek Neden Zor?",
-      "link": "https://www.youtube.com/watch?v=ULo2e9R5Rik",
-      "ytId": "ULo2e9R5Rik",
-      "dateTr": "18 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "Bir başkasının sözünü paylaşmak kolay. Kendi cümlemizin altına adımızı yazmaya gelince niye…",
-      "tags": []
-    },
-    {
       "source": "Aforizma",
       "title": "[object Object]",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&bolum=aphorisms",
       "dateTr": "",
-      "category": "Kaynak: Üç Beş Ahlat",
+      "category": "Kaynak: Garip Diyaloglar Sokağı",
       "summary": "",
       "tags": []
     },

@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-23T13:03:17.516Z",
+  "updatedAt": "2026-12-25T13:00:32.013Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Garip Diyaloglar Sokağı",
+      "link": "https://www.ustbilinc.com/post/garip-diyaloglar-sokagi",
+      "category": "toplumsal",
+      "pubDate": "Fri, 25 Dec 2026 06:43:17 GMT",
+      "dateTr": "25 Aralık 2026",
+      "summary": "Birinin köpeği kayıp, ötekinin köpeği eğitimde. Benimse tek derdim yavru kedilerdi."
+    },
+    {
+      "title": "Gecenin Beşi",
+      "link": "https://www.ustbilinc.com/post/gecenin-be%C5%9Fi",
+      "category": "şiirsel anlatım",
+      "pubDate": "Wed, 23 Dec 2026 16:43:12 GMT",
+      "dateTr": "23 Aralık 2026",
+      "summary": "Kara sevdalar neden karadır, bilir misin?"
+    },
     {
       "title": "Üç Beş Ahlat",
       "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
@@ -18,25 +34,27 @@
       "pubDate": "Wed, 16 Dec 2026 13:46:01 GMT",
       "dateTr": "16 Aralık 2026",
       "summary": "Havada kavisler çizerek düşen saç telindeki benler… Bende birikip o saç teliyle benden gidenler. Beslemekten…"
-    },
-    {
-      "title": "Kucakla",
-      "link": "https://www.ustbilinc.com/post/kucakla",
-      "category": "Üstbilinç",
-      "pubDate": "Mon, 14 Dec 2026 14:43:26 GMT",
-      "dateTr": "14 Aralık 2026",
-      "summary": "Çocuklarımıza sarılmak neden önemli? Sarılmadığımız bir çocuk kendini itilmiş hissedebilir, sanırım. Çünkü sarılmak…"
-    },
-    {
-      "title": "Anlatılanların Sorgusu",
-      "link": "https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu",
-      "category": "Üstbilinç",
-      "pubDate": "Sun, 13 Dec 2026 08:03:47 GMT",
-      "dateTr": "13 Aralık 2026",
-      "summary": "Söyleyenin samimiyeti, söylediğinin doğruluğunu ne kadar gösterir? Delil, deneyim ve ilk kabuller üzerine bir deneme."
     }
   ],
   "atlasItems": [
+    {
+      "slug": "garip-diyaloglar-sokagi",
+      "title": "Garip Diyaloglar Sokağı",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi",
+      "category": "Kısa hikâye · Toplum · Mizah · Gündelik iletişim",
+      "dateTr": "25 Aralık 2026",
+      "summary": "Yavru kedileri korumak için köpekli bir gence seslenen anlatıcı, bisikletli bir kadın yanlarında durunca susup…",
+      "quote": "Her yerin garibi bir garip oluyormuş."
+    },
+    {
+      "slug": "gecenin-besi",
+      "title": "Gecenin Beşi",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi",
+      "category": "Şiir · İlişkiler · Psikoloji",
+      "dateTr": "23 Aralık 2026",
+      "summary": "Şiir, kara sevdanın rengini sorarak açılır. Umutlar karanlıkta, hayaller gölgededir. Gecenin beşinde hâlâ ayakta…",
+      "quote": "Gecenin beşi kadar sakindir her şey."
+    },
     {
       "slug": "uc-bes-ahlat",
       "title": "Üç Beş Ahlat",
@@ -54,24 +72,6 @@
       "dateTr": "16 Aralık 2026",
       "summary": "Bir saç teli düşerken anlatıcı, kendisinden ayrılanları sayıyor. Beyaz tellerde unutamadıkları, gür saçlarda…",
       "quote": "hayalimi boyarken saçıma bulaşmış mavi…"
-    },
-    {
-      "slug": "kucakla",
-      "title": "Kucakla",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla",
-      "category": "Deneme · Psikoloji · Aile İlişkileri",
-      "dateTr": "14 Aralık 2026",
-      "summary": "Sarılmayı sevgi ve kabulün hissedilmesi üzerinden ele alan deneme, erken duygusal birikimin aidiyet ve rol model…",
-      "quote": "Çocuklarımızın kime benzediğini sorgulamadan önce, kimin yanında kendileri olabildiklerini sorgulamak gerekmez mi?"
-    },
-    {
-      "slug": "anlatilanlarin-sorgusu",
-      "title": "Anlatılanların Sorgusu",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu",
-      "category": "Deneme · Felsefe · Psikoloji",
-      "dateTr": "13 Aralık 2026",
-      "summary": "Anlatıcı, iddialı bir söz duyduğunda sözü söyleyenin kendi hayatına bakıyor. İkna sürecindeyse ilk sırayı delillere…",
-      "quote": "İnanmak zordur."
     }
   ]
 }
