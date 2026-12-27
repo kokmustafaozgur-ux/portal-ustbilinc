@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-25T13:00:32.013Z",
-  "total": 93,
+  "updatedAt": "2026-12-27T12:38:02.838Z",
+  "total": 94,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Bitsin Bu Çile",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile",
+      "dateTr": "25 Aralık 2026",
+      "category": "Alegorik kısa öykü · Psikoloji · Varoluş felsefesi",
+      "summary": "Üçüncü dileğinde zaman durur. Bir damla yaş havada asılı kalır. Kadın, çalışmayan arabaya da tadını alamadığı…",
+      "tags": [
+        "sinirlar",
+        "felsefe",
+        "siir"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Garip Diyaloglar Sokağı",
@@ -832,6 +845,34 @@
     },
     {
       "source": "Hayat ve Düşünce",
+      "title": "Dileği Kabul Oldu, Kâbusu Başladı! 😳…",
+      "fullTitle": "Dileği Kabul Oldu, Kâbusu Başladı! 😳 #shorts",
+      "link": "https://www.youtube.com/watch?v=ngJltDSCNIg",
+      "ytId": "ngJltDSCNIg",
+      "dateTr": "26 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Üç kez zamanı durdurmak istedi. Üçüncü dileğinde gözyaşı havada asılı kaldı. Artık hiçbir şey kötüye…",
+      "tags": [
+        "ozdeger",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Her Şey Ters Gidiyorsa…",
+      "fullTitle": "Her Şey Ters Gidiyorsa… | Psikolojik ve Felsefi Hikâye",
+      "link": "https://www.youtube.com/watch?v=tlJozYR7Esk",
+      "ytId": "tlJozYR7Esk",
+      "dateTr": "26 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Ters giden şeyler yoktu, her şey tersti. Peki, bir sabah bütün sıkıntılarınızla birlikte zamanı da…",
+      "tags": [
+        "felsefe",
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
       "title": "Garip diyaloglar sokağı - iletişim üz…",
       "fullTitle": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
       "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
@@ -946,40 +987,11 @@
       ]
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Yer İtimi — İplerin Şehrinde Bir Masa…",
-      "fullTitle": "Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı & Hikâye)",
-      "link": "https://www.youtube.com/watch?v=BMoGeFlV6zw",
-      "ytId": "BMoGeFlV6zw",
-      "dateTr": "30 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "Yerin çekmediği, aksine her şeyi göğe ittiği bir dünyada insanlar hayatta kalmak için kendilerini…",
-      "tags": [
-        "iliskiler",
-        "felsefe",
-        "siir",
-        "muzik"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Düzen",
-      "fullTitle": "Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?",
-      "link": "https://www.youtube.com/watch?v=uSgyl_zKqSA",
-      "ytId": "uSgyl_zKqSA",
-      "dateTr": "28 Kasım 2026",
-      "category": "Video Anlatı",
-      "summary": "Bir evi topluyorsunuz. Biri dönüp “Düzenimi bozma!” diyor. Peki biz kendi hayatımızda, zararını…",
-      "tags": [
-        "felsefe"
-      ]
-    },
-    {
       "source": "Aforizma",
       "title": "[object Object]",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&bolum=aphorisms",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile&bolum=aphorisms",
       "dateTr": "",
-      "category": "Kaynak: Garip Diyaloglar Sokağı",
+      "category": "Kaynak: Bitsin Bu Çile",
       "summary": "",
       "tags": []
     },

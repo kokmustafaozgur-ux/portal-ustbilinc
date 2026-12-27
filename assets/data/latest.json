@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:00:32.013Z",
+  "updatedAt": "2026-12-27T12:38:02.838Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
@@ -38,6 +38,15 @@
   ],
   "atlasItems": [
     {
+      "slug": "bitsin-bu-cile",
+      "title": "Bitsin Bu Çile",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile",
+      "category": "Alegorik kısa öykü · Psikoloji · Varoluş felsefesi",
+      "dateTr": "25 Aralık 2026",
+      "summary": "Üçüncü dileğinde zaman durur. Bir damla yaş havada asılı kalır. Kadın, çalışmayan arabaya da tadını alamadığı…",
+      "quote": "Bir gözyaşı yere düşene kadar ne kadar zaman geçebilir?"
+    },
+    {
       "slug": "garip-diyaloglar-sokagi",
       "title": "Garip Diyaloglar Sokağı",
       "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi",
@@ -63,15 +72,6 @@
       "dateTr": "21 Aralık 2026",
       "summary": "Susamış bir yolcuya üç beş ahlat uzatılır. Patikalar boyunca hatırlanan selamlar ve ikramlar, anlatıcıyı bir soruya…",
       "quote": "İnsanın insana el verdiği yerlerdi küçük hayatlar."
-    },
-    {
-      "slug": "sac-telimde-kalan-ben",
-      "title": "Saç Telimde Kalan Ben",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben",
-      "category": "Şiir · Benlik ve zaman",
-      "dateTr": "16 Aralık 2026",
-      "summary": "Bir saç teli düşerken anlatıcı, kendisinden ayrılanları sayıyor. Beyaz tellerde unutamadıkları, gür saçlarda…",
-      "quote": "hayalimi boyarken saçıma bulaşmış mavi…"
     }
   ]
 }
