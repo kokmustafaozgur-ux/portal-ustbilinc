@@ -11,11 +11,23 @@
 <meta property="og:site_name" content="Mustafa Özgür Kök">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mustafa Özgür Kök | Yazı Atlası, Söyleşiler ve Müzik">
-<meta property="og:description" content="Üst Bilinç, Yazı Atlası, YouTube söyleşileri, şarkılar ve klipler ve sosyal kanallar tek portalda.">
+<meta property="og:description" content="Üst Bilinç, Yazı Atlası, YouTube söyleşileri, şarkılar, klipler ve sosyal kanallar tek portalda.">
 <meta property="og:image" content="https://portal.ustbilinc.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mustafa Özgür Kök — Üst Bilinç, Yazı Atlası, Söyleşiler ve Özgür Ruh Müzik Portalı">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mustafa Özgür Kök | Yazı Atlası, Söyleşiler ve Müzik">
+<meta name="twitter:description" content="Üst Bilinç, Yazı Atlası, YouTube söyleşileri, şarkılar, klipler ve sosyal kanallar tek portalda.">
+<meta name="twitter:image" content="https://portal.ustbilinc.com/share.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
 <meta name="theme-color" content="#ebe5e3">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Üst Bilinç">
 <!-- Google Search Console & GoatCounter: onay kodlarınız gelince buraya eklenecek -->
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
@@ -114,6 +126,8 @@ footer.closing.footer--dark .btn--primary,
 @media (min-width: 1024px) and (max-width: 1279px) {
   .nav__link[aria-current="location"]::after { left: var(--s-2); right: var(--s-2); }
 }
+#vizyon { height: auto; min-height: 100svh; }
+#vizyon > .wrap { height: auto; }
 #vizyon .mo-wh__text { font-size: clamp(24px, 2vw + 13px, 34px); line-height: 1.26; max-width: 36ch; }
 #vizyon .vizyon__note { margin-top: var(--s-4); font-size: var(--t-lead); color: var(--ink); max-width: 52ch; }
 .soru-card {
@@ -134,7 +148,157 @@ footer.closing.footer--dark .btn--primary,
 }
 .link-btn:hover { text-decoration-color: currentColor; }
 .soru-card__status { font-size: var(--t-small); color: color-mix(in oklab, var(--accent) 82%, var(--ink)); }
+.soru-journal {
+  margin-top: var(--s-4); padding-top: var(--s-3);
+  border-top: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+  display: grid; gap: var(--s-2);
+}
+.soru-journal__label { font-size: var(--t-small); font-weight: 500; color: var(--ink); }
+.soru-journal__input {
+  width: 100%; min-height: 68px; padding: 10px 12px; resize: vertical;
+  border-radius: var(--r-sm); border: 1px solid color-mix(in oklab, var(--ink) 22%, transparent);
+  background: var(--bg); color: var(--ink); font: 400 var(--t-small)/1.45 var(--font-text);
+}
+.soru-journal__input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.soru-journal__bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); }
+.soru-journal__save { height: 36px; padding-inline: 14px; font-size: var(--t-small); }
+.soru-journal__privacy { margin: 0; font-size: 12px; color: var(--muted); }
+#rotalar { background: var(--surface); height: auto; min-height: 0; }
+#rotalar > .wrap { height: auto; }
+#rotalar .section-head { margin-bottom: var(--s-5); }
+.rotalar-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4);
+}
+.rota-card {
+  display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-4);
+  border-radius: var(--r-lg); background: var(--bg);
+  border: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+}
+.rota-card__num {
+  font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+  color: color-mix(in oklab, var(--accent) 88%, var(--ink));
+}
+.rota-card__title {
+  margin: 0; font-family: var(--font-display); font-size: clamp(21px, 1vw + 16px, 24px);
+  line-height: 1.2; color: var(--ink);
+}
+.rota-card__desc { margin: 0; font-size: var(--t-small); line-height: 1.48; color: var(--muted); }
+.rota-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.rota-list li {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 2px 10px; padding-top: 8px; border-top: 1px solid var(--line);
+  font-size: var(--t-small);
+}
+.rota-list__name { font-weight: 500; color: var(--ink); }
+.rota-list__links { display: inline-flex; gap: 10px; flex-wrap: wrap; }
+.rota-list__links a {
+  text-decoration: underline; text-underline-offset: 3px;
+  color: color-mix(in oklab, var(--accent) 85%, var(--ink)); font-weight: 500;
+}
+.rota-media {
+  margin-top: auto; padding-top: var(--s-3);
+  border-top: 1px solid color-mix(in oklab, var(--ink) 14%, transparent);
+}
+.rota-media__label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.rota-media a {
+  display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-small);
+  font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px;
+}
+@media (max-width: 1023px) { .rotalar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px) { .rotalar-grid { grid-template-columns: 1fr; } }
+.dizin-media-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  min-height: 34px; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1px solid color-mix(in oklab, var(--ink) 24%, transparent);
+  font: inherit; font-size: 12px; font-weight: 600; line-height: 1; white-space: nowrap;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
+}
+.dizin-media-btn:hover {
+  border-color: var(--accent);
+  color: color-mix(in oklab, var(--accent) 90%, var(--ink));
+}
+.dizin-media-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.defter-backdrop {
+  position: fixed; inset: 0; z-index: 120;
+  background: rgba(25, 22, 19, 0.56);
+  display: flex; justify-content: flex-end;
+}
+.defter-backdrop[hidden] { display: none; }
+.defter-drawer {
+  width: min(460px, 100vw); height: 100%; background: var(--bg); color: var(--ink);
+  display: flex; flex-direction: column;
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.25);
+  outline: none;
+}
+.defter-head {
+  padding: var(--s-4); border-bottom: 1px solid var(--line);
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s-3);
+}
+.defter-head h2 { margin: 0; font-size: clamp(22px, 1vw + 16px, 26px); line-height: 1.2; }
+.defter-privacy { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+.defter-close {
+  min-width: 40px; min-height: 40px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1px solid color-mix(in oklab, var(--ink) 22%, transparent);
+  font-size: 20px; line-height: 1; display: inline-grid; place-items: center;
+}
+.defter-close:hover { border-color: var(--accent); }
+.defter-tabs {
+  display: flex; gap: 16px; padding: 0 var(--s-4); border-bottom: 1px solid var(--line);
+}
+.defter-tab {
+  position: relative; min-height: 44px; padding: 10px 2px;
+  background: none; border: 0; cursor: pointer; font: inherit;
+  font-size: var(--t-small); font-weight: 500; color: var(--muted);
+}
+.defter-tab[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+.defter-tab[aria-pressed="true"]::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px;
+  height: 2px; background: var(--accent); border-radius: 2px;
+}
+.defter-body {
+  flex: 1 1 auto; overflow-y: auto; padding: var(--s-4);
+  display: grid; gap: var(--s-3); align-content: start;
+}
+.defter-empty { margin: 0; font-size: var(--t-small); color: var(--muted); line-height: 1.5; }
+.defter-item {
+  padding: var(--s-3); border-radius: var(--r-md); background: var(--surface);
+  border: 1px solid var(--line); display: grid; gap: 6px;
+}
+.defter-item__q { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+.defter-item__body { margin: 0; font-size: var(--t-small); color: var(--ink); line-height: 1.5; white-space: pre-wrap; }
+.defter-item__quote { margin: 0; font-family: var(--font-display); font-size: 17px; color: var(--ink); line-height: 1.35; }
+.defter-item__foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; padding-top: 4px; font-size: 12px; color: var(--muted);
+}
+.defter-item__actions { display: inline-flex; align-items: center; gap: 12px; }
+.defter-del {
+  background: none; border: 0; padding: 2px 4px; cursor: pointer;
+  font: inherit; font-size: 12px; color: #9f2a1f; text-decoration: underline; text-underline-offset: 2px;
+}
+.defter-foot {
+  padding: var(--s-3) var(--s-4) var(--s-4); border-top: 1px solid var(--line);
+  display: grid; gap: var(--s-2);
+}
+.defter-foot__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.defter-foot__btn { height: 36px; padding-inline: 12px; font-size: 12px; }
+.defter-clear {
+  margin-left: auto; background: none; border: 0; padding: 6px 4px; cursor: pointer;
+  font: inherit; font-size: 12px; color: #9f2a1f; text-decoration: underline; text-underline-offset: 3px;
+}
+.defter-status { margin: 0; font-size: 12px; color: color-mix(in oklab, var(--accent) 85%, var(--ink)); min-height: 1.2em; }
+body.defter-locked { overflow: hidden; }
 .nav__actions { display: flex; align-items: center; gap: var(--s-2); }
+@media (min-width: 1024px) {
+  .nav--centre .nav__bar { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--s-4); }
+  .nav--centre .nav__links { justify-self: center; }
+  .nav__actions .btn { white-space: nowrap; }
+}
+@media (min-width: 1024px) and (max-width: 1320px) {
+  .nav__actions .btn { padding-inline: 12px; font-size: var(--t-small); }
+}
 @media (max-width: 1023px) { .nav__ambient { display: none; } }
 @media (max-width: 639px) {
   #vizyon.section { padding-block: var(--s-6); }
@@ -246,7 +410,10 @@ footer.closing.footer--dark .btn--primary,
   #aforizmalar .aforizma-card { aspect-ratio: auto; height: 255px; }
   #aforizmalar .aforizma-card:nth-child(3) { display: none; }
 }
-#contact { background: var(--surface); }
+#contact { background: var(--surface); height: auto; min-height: 100svh; }
+#contact > .wrap { height: auto; }
+#contact .contact-notes { grid-column: 1 / -1; display: grid; gap: var(--s-1); }
+#contact .contact-privacy { font-size: var(--t-label); line-height: 1.45; }
 #contact .contact-meta { margin-top: var(--s-5); display: flex; flex-direction: column; gap: var(--s-2); font-size: var(--t-small); color: var(--muted); }
 #contact .contact-mail { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 500; text-decoration: none; width: fit-content; }
 #contact .contact-mail:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -306,10 +473,18 @@ footer.closing.footer--dark .btn--primary,
 }
 </script>
 <style>
+#yazilar { height: auto; min-height: 100svh; }
+#yazilar > .wrap { height: auto; }
+#yazilar, #aforizmalar, #rotalar { height:auto; min-height:100svh; }
+#yazilar > .wrap, #aforizmalar > .wrap, #rotalar > .wrap { height:auto; }
+.defter-item, .kesfet-card, #yayin-dizini li, .soru-journal { min-width:0; overflow-wrap:anywhere; }
+#eser-more[hidden], #mini-player[hidden] { display:none; }
 #yayin-dizini{margin:1.5rem 0;padding:1rem;border:1px solid currentColor;border-radius:16px;font-size:1rem;text-align:left}
 #yayin-dizini summary{cursor:pointer;font-weight:600;line-height:1.5;padding:.45rem}
 #yayin-dizini label{display:block;margin:1rem 0 .4rem}
 #eser-ara{display:block;box-sizing:border-box;width:100%;padding:.8rem;border-radius:8px;border:1px solid currentColor;color:inherit;background:transparent;font:inherit}
+.dizin-hint{font-size:var(--t-small);color:var(--muted);margin:.45rem 0 0}
+.dizin-hint a{min-height:0 !important;display:inline !important}
 #eser-sayi{margin:.6rem 0}
 #yayin-dizini ul{max-height:55vh;overflow:auto;padding:0;list-style:none}
 #yayin-dizini li:not([hidden]){display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1rem;padding:.75rem 0;border-top:1px solid #99887766}
@@ -317,17 +492,16 @@ footer.closing.footer--dark .btn--primary,
 #yayin-dizini span{display:flex;gap:1rem;flex-wrap:wrap}
 #yayin-dizini a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:4px}
 #yayin-dizini :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.dizin-more{margin-top:.75rem}
 #scroll-progress {
   position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 90;
   background: var(--accent); transform-origin: left center; transform: scaleX(0);
   pointer-events: none;
 }
-#kesfet {
-  background: var(--surface);
-  border-top: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
-  min-height: 0;
-  padding-block: var(--s-7);
-}
+#kesfet { background: var(--surface); height: auto; min-height: 100svh; }
+#kesfet > .wrap { height: auto; }
+.kesfet-more-wrap { margin-top: var(--s-4); display: flex; justify-content: center; }
+.kesfet-more-wrap[hidden] { display: none; }
 #kesfet .section-head { margin-bottom: var(--s-4); }
 .kesfet-bar {
   display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3);
@@ -340,6 +514,25 @@ footer.closing.footer--dark .btn--primary,
 }
 .kesfet-input::placeholder { color: var(--muted); }
 .kesfet-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kesfet-types {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px;
+  border-bottom: 1px solid var(--line); margin-bottom: var(--s-3);
+}
+.kesfet-type {
+  position: relative; min-height: 40px; padding: 8px 2px;
+  background: none; border: 0; cursor: pointer;
+  font: inherit; font-size: var(--t-small); font-weight: 500;
+  color: var(--muted); white-space: nowrap;
+  transition: color 180ms ease;
+}
+.kesfet-type:hover { color: var(--ink); }
+.kesfet-type[aria-pressed="true"] {
+  color: var(--ink); font-weight: 600;
+}
+.kesfet-type[aria-pressed="true"]::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px;
+  height: 2px; border-radius: 2px; background: var(--accent);
+}
 .kesfet-chips {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
   margin-bottom: var(--s-3);
@@ -378,15 +571,9 @@ footer.closing.footer--dark .btn--primary,
 }
 .kesfet-card__meta { margin: 0; font-size: var(--t-small); color: var(--muted); }
 .kesfet-card__cta { margin-top: auto; padding-top: 6px; width: fit-content; }
-.aforizma-theme-row {
-  margin-top: var(--s-2); padding-top: var(--s-2);
-  border-top: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
-  display: flex; flex-wrap: wrap; align-items: center; gap: 12px var(--s-4);
-}
 .aforizma-themes {
-  display: inline-flex; align-items: center; gap: 10px;
+  display: inline-flex; align-items: center; gap: 8px;
 }
-.aforizma-themes__label { font-size: var(--t-small); color: var(--muted); }
 .theme-swatch {
   width: 24px; height: 24px; border-radius: 50%; cursor: pointer; padding: 0;
   border: 2px solid rgba(255, 255, 255, 0.35);
@@ -395,17 +582,36 @@ footer.closing.footer--dark .btn--primary,
 .theme-swatch[data-card-theme="emerald"] { background: linear-gradient(135deg, #12241b 50%, #34d399 50%); }
 .theme-swatch[data-card-theme="cream"] { background: linear-gradient(135deg, #ebe5e3 50%, #0f7d45 50%); }
 .theme-swatch[data-card-theme="navy"] { background: linear-gradient(135deg, #0f1c2e 50%, #6ee7b7 50%); }
-.theme-swatch[aria-pressed="true"] { border-color: #ffffff; outline: 2px solid #34d399; outline-offset: 2px; }
+.theme-swatch[aria-pressed="true"] { border-color: #ffffff; transform: scale(1.16); box-shadow: 0 0 0 2px #34d399; }
+.aforizma-formats {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px;
+}
+.format-pill {
+  min-height: 32px; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1px solid rgba(235, 229, 227, 0.28);
+  font: inherit; font-size: 12px; font-weight: 600; white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.format-pill:hover { border-color: #6ee7b7; }
+.format-pill[aria-pressed="true"] {
+  background: #0f7d45; color: #ffffff; border-color: #0f7d45;
+}
 .mini-player {
   position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 85;
-  display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 24px);
-  padding: 10px 14px 10px 16px; border-radius: 999px;
+  display: flex; flex-direction: column; align-items: stretch; gap: 4px; max-width: calc(100vw - 24px);
+  padding: 10px 14px 10px 16px; border-radius: 22px;
   background: #231f1c; color: #ebe5e3;
   border: 1px solid rgba(110, 231, 183, 0.38);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.34);
   font-size: var(--t-small);
 }
 .mini-player[hidden] { display: none; }
+.mini-player__row { display: flex; align-items: center; gap: 12px; }
+.mini-player__hint {
+  margin: 0; font-size: 11px; line-height: 1.35; color: #b8b1ad; text-align: center;
+}
+.mini-player__hint[hidden] { display: none; }
 .mini-player__dot { width: 9px; height: 9px; border-radius: 50%; background: #34d399; flex-shrink: 0; }
 .mini-player__label {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px;
@@ -420,9 +626,17 @@ footer.closing.footer--dark .btn--primary,
 @media (max-width: 1023px) {
   .kesfet-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.data-fallback { margin: var(--s-2) 0 0; font-size: var(--t-small); color: var(--muted); }
 @media (max-width: 639px) {
   .kesfet-grid { grid-template-columns: 1fr; }
   .mini-player__label { max-width: 150px; }
+  .theme-swatch { width: 40px; height: 40px; }
+  .format-pill { min-height: 40px; padding: 6px 12px; }
+  .kesfet-chip, .kesfet-type { min-height: 44px; }
+  .dizin-media-btn { min-height: 40px; padding: 6px 12px; }
+  .mini-player__btn { min-height: 36px; padding: 6px 14px; }
+  .soru-journal__save, .defter-foot__btn, .defter-del, .defter-clear { min-height: 40px; }
+  .rota-list__links a { min-height: 36px; display: inline-flex; align-items: center; }
 }
 </style>
 </head>
@@ -444,6 +658,7 @@ footer.closing.footer--dark .btn--primary,
       <div class="nav__item"><a class="nav__link" href="#yazilar">Yazılar</a></div>
     </nav>
     <div class="nav__actions">
+      <button type="button" class="btn btn--secondary nav__defter" id="defter-open-nav" data-defter-open>Defterim</button>
       <button type="button" class="btn btn--secondary nav__ambient" id="ambient-toggle" aria-pressed="false">Fon müziğini aç</button>
       <a class="btn btn--primary" href="#mecralar">Mecraları gör</a>
     </div>
@@ -496,6 +711,123 @@ footer.closing.footer--dark .btn--primary,
           <button type="button" class="link-btn" id="soru-copy">Soruyu kopyala</button>
           <span class="soru-card__status" id="soru-status" role="status" aria-live="polite"></span>
         </div>
+        <div class="soru-journal">
+          <label class="soru-journal__label" for="soru-note-input">Kısa tefekkür yanıtın</label>
+          <textarea class="soru-journal__input" id="soru-note-input" rows="2" placeholder="Bu soruya kısa yanıtını bu cihaza not al…"></textarea>
+          <div class="soru-journal__bar">
+            <button type="button" class="btn btn--secondary soru-journal__save" id="soru-note-save">Deftere kaydet</button>
+            <button type="button" class="link-btn" data-defter-open>Defterim (<span data-defter-total>0</span>)</button>
+            <p class="soru-journal__privacy">Veriler yalnızca bu cihazda saklanır.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rotalar" aria-labelledby="rotalar-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rotalar-h">Nereden başlamalı? <span class="muted">İlk kez gelenler için üç tematik okuma ve dinleme rotası.</span></h2>
+      </div>
+      <div class="rotalar-grid">
+        <article class="rota-card">
+          <span class="rota-card__num">Rota 01</span>
+          <h3 class="rota-card__title">İç Hesaplaşma ve Farkındalık</h3>
+          <p class="rota-card__desc">İlk hükümlerimiz, alıştığımız düzen ve duyduğumuz sözlerin doğruluğu üzerine başlangıç üçlüsü.</p>
+          <ul class="rota-list">
+            <li>
+              <span class="rota-list__name">Önyargı</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">Düzen</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/duzen" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">Anlatılanların Sorgusu</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+          </ul>
+          <div class="rota-media">
+            <span class="rota-media__label">Video önerisi · Hayat ve Düşünce</span>
+            <a href="https://www.youtube.com/watch?v=uSgyl_zKqSA" target="_blank" rel="noopener noreferrer" data-yt="uSgyl_zKqSA" data-title="Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?">▶ Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?</a>
+          </div>
+        </article>
+
+        <article class="rota-card">
+          <span class="rota-card__num">Rota 02</span>
+          <h3 class="rota-card__title">Sınırlar ve Özgürleşme</h3>
+          <p class="rota-card__desc">Eski rollerin dışına çıkmak, iç dünyayı korumak ve kendi hayatında yer açmak için seçilmiş duraklar.</p>
+          <ul class="rota-list">
+            <li>
+              <span class="rota-list__name">Parçalanmışlık</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/parcalanmislik" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">Dar Bir Dünyam Var</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/dar-bir-d%C3%BCnyam-var" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=dar-bir-dunyam-var&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">Kendi Hayatında Kendine Yer Açmak</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/kendi-hayatinda-kendine-yer-acmak" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kendi-hayatinda-kendine-yer-acmak&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+          </ul>
+          <div class="rota-media">
+            <span class="rota-media__label">Kayıt önerisi · Özgür Ruh Müzik</span>
+            <a href="https://www.youtube.com/watch?v=-7FkZhqTMmM" target="_blank" rel="noopener noreferrer" data-yt="-7FkZhqTMmM" data-title="İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var">🎵 İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var</a>
+          </div>
+        </article>
+
+        <article class="rota-card">
+          <span class="rota-card__num">Rota 03</span>
+          <h3 class="rota-card__title">Bir Yazıdan Bir Şarkıya</h3>
+          <p class="rota-card__desc">Bir denemenin veya şiirin nasıl şarkıya, sese ve masala dönüştüğünü gösteren eşlikli rota.</p>
+          <ul class="rota-list">
+            <li>
+              <span class="rota-list__name">300 Ispartalı</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/300-ispartali" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=300-ispartali&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">İçin Huzur Bulmadıkça</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/icin-huzur-bulmadikca" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+            <li>
+              <span class="rota-list__name">Yer İtimi</span>
+              <span class="rota-list__links">
+                <a href="https://www.ustbilinc.com/post/yer-itimi" target="_blank" rel="noopener noreferrer">Oku</a>
+                <a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=yer-itimi&amp;bolum=map" target="_blank" rel="noopener noreferrer">Harita</a>
+              </span>
+            </li>
+          </ul>
+          <div class="rota-media">
+            <span class="rota-media__label">Şarkı önerisi · Özgür Ruh Müzik</span>
+            <a href="https://www.youtube.com/watch?v=66jDqI7y3f0" target="_blank" rel="noopener noreferrer" data-yt="66jDqI7y3f0" data-title="Ben de Öyle | 300 Ispartalı’dan Bir Şarkı · Özgür Ruh Müzik">🎵 Ben de Öyle | 300 Ispartalı’dan Bir Şarkı</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -504,7 +836,7 @@ footer.closing.footer--dark .btn--primary,
     <div class="wrap">
       <div class="group">
         <div class="section-head">
-          <h2 id="mecralar-h">Mecralar ve yayınlar. <span class="muted">Yazılar, video anlatılar, şarkılar ve klipler ve sosyal kanallar.</span></h2>
+          <h2 id="mecralar-h">Mecralar ve yayınlar. <span class="muted">Yazılar, video anlatılar, şarkılar, klipler ve sosyal kanallar.</span></h2>
         </div>
         <div class="grid">
           <a class="tile tile--wide span-4" href="https://www.ustbilinc.com/" target="_blank" rel="noopener noreferrer">
@@ -664,7 +996,7 @@ footer.closing.footer--dark .btn--primary,
         <figure class="muzik-stage" id="muzik-stage">
           <picture>
             <source type="image/webp" srcset="assets/img/muzik-preview-500.webp 500w, assets/img/muzik-preview-720.webp 720w, assets/img/muzik-preview-960.webp 960w, assets/img/muzik-preview.webp 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw">
-            <img src="assets/img/muzik-preview.jpg" srcset="assets/img/muzik-preview-500.jpg 500w, assets/img/muzik-preview-720.jpg 720w, assets/img/muzik-preview-960.jpg 960w, assets/img/muzik-preview.jpg 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw" width="1280" height="720" alt="Yüzlerin Hesabı müzik kaydı için illüstrasyon kapak görseli" loading="lazy" decoding="async" data-source="client" data-subject="Özgür Ruh Müzik kapak görseli">
+            <img src="assets/img/muzik-preview.jpg" srcset="assets/img/muzik-preview-500.jpg 500w, assets/img/muzik-preview-720.jpg 720w, assets/img/muzik-preview-960.jpg 960w, assets/img/muzik-preview.jpg 1280w" sizes="(max-width: 639px) 500px, (max-width: 1023px) 100vw, 50vw" width="1280" height="720" alt="Özgür Ruh Müzik seçkin kayıtları için illüstrasyon kapak görseli" loading="lazy" decoding="async" data-source="client" data-subject="Özgür Ruh Müzik kapak görseli">
           </picture>
         </figure>
         <div class="yt-latest-bar" id="yt-main-latest">
@@ -693,17 +1025,21 @@ footer.closing.footer--dark .btn--primary,
           </picture>
         </figure>
       </div>
-<details id="yayin-dizini"><summary>Yazı bul · 40 yazı ve 40 düşünce haritası</summary>
-<label for="eser-ara">Başlıkta ara</label>
+<details id="yayin-dizini"><summary>Hızlı yazı ve harita dizini · 44 yazı (Yazı / Atlas / Harita)</summary>
+<label for="eser-ara">44 yazı başlığında hızlı süz</label>
 <input type="search" id="eser-ara" placeholder="Örneğin önyargı" autocomplete="off">
-<p role="status" id="eser-sayi">40 yazı</p>
-<ul><li><strong>Saç Telimde Kalan Ben</strong><span><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben&amp;bolum=map">Harita</a></span></li>
-<li><strong>Kucakla</strong><span><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla&amp;bolum=map">Harita</a></span></li>
-<li><strong>Anlatılanların Sorgusu</strong><span><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu&amp;bolum=map">Harita</a></span></li>
+<p class="dizin-hint">Tüm içeriklerde (müzik, video, aforizma dahil) aramak için <a href="#kesfet">Arşivde keşfet</a> bölümünü kullanın.</p>
+<p role="status" id="eser-sayi">44 yazı</p>
+<ul id="yayin-dizini-list"><li><strong>Bitsin Bu Çile</strong><span><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile&amp;bolum=map">Harita</a></span></li>
+<li><strong>Garip Diyaloglar Sokağı</strong><span><a href="https://www.ustbilinc.com/post/garip-diyaloglar-sokagi">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&amp;bolum=map">Harita</a></span></li>
+<li><strong>Gecenin Beşi</strong><span><a href="https://www.ustbilinc.com/post/gecenin-be%C5%9Fi">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&amp;bolum=map">Harita</a></span></li>
+<li><strong>Üç Beş Ahlat</strong><span><a href="https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&amp;bolum=map">Harita</a></span></li>
+<li><strong>Saç Telimde Kalan Ben</strong><span><a href="https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben&amp;bolum=map">Harita</a></span></li>
+<li><strong>Kucakla</strong><span><a href="https://www.ustbilinc.com/post/kucakla">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucakla&amp;bolum=map">Harita</a></span></li>
+<li><strong>Anlatılanların Sorgusu</strong><span><a href="https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=anlatilanlarin-sorgusu&amp;bolum=map">Harita</a></span></li>
 <li><strong>Henüz Yapım Aşamasındayım</strong><span><a href="https://www.ustbilinc.com/post/hen%C3%BCz-yap%C4%B1m-a%C5%9Famas%C4%B1nday%C4%B1m">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=henuz-yapim-asamasindayim">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=henuz-yapim-asamasindayim&amp;bolum=map">Harita</a></span></li>
 <li><strong>Önyargı</strong><span><a href="https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&amp;bolum=map">Harita</a></span></li>
 <li><strong>300 Ispartalı</strong><span><a href="https://www.ustbilinc.com/post/300-ispartali">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=300-ispartali">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=300-ispartali&amp;bolum=map">Harita</a></span></li>
-<li><strong>Yer İtimi</strong><span><a href="https://www.ustbilinc.com/post/yer-itimi">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=yer-itimi">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=yer-itimi&amp;bolum=map">Harita</a></span></li>
 <li><strong>Düzen</strong><span><a href="https://www.ustbilinc.com/post/duzen">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=map">Harita</a></span></li>
 <li><strong>İçin Huzur Bulmadıkça</strong><span><a href="https://www.ustbilinc.com/post/icin-huzur-bulmadikca">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=icin-huzur-bulmadikca&amp;bolum=map">Harita</a></span></li>
 <li><strong>Parçalanmışlık</strong><span><a href="https://www.ustbilinc.com/post/parcalanmislik">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=parcalanmislik&amp;bolum=map">Harita</a></span></li>
@@ -736,7 +1072,9 @@ footer.closing.footer--dark .btn--primary,
 <li><strong>Fazlası Ne Olur?</strong><span><a href="https://www.ustbilinc.com/post/fazlas%C4%B1-ne-olur">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=fazlasi-ne-olur">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=fazlasi-ne-olur&amp;bolum=map">Harita</a></span></li>
 <li><strong>İnsan Bazen Aç Değildir</strong><span><a href="https://www.ustbilinc.com/post/i-nsan-bazen-a%C3%A7-de%C4%9Fildir">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=insan-bazen-ac-degildir">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=insan-bazen-ac-degildir&amp;bolum=map">Harita</a></span></li>
 <li><strong>Küçük Anların Görünmez Ağırlığı ve Kontrol Yanılsaması</strong><span><a href="https://www.ustbilinc.com/post/kucuk-anlarin-gorunmez-agirligi-ve-kontrol-yanilsamasi">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucuk-anlar">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=kucuk-anlar&amp;bolum=map">Harita</a></span></li>
-<li><strong>Nasıl Yanmalı?</strong><span><a href="https://www.ustbilinc.com/post/nasil-yanmali">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nasil-yanmali">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nasil-yanmali&amp;bolum=map">Harita</a></span></li></ul></details>
+<li><strong>Nasıl Yanmalı?</strong><span><a href="https://www.ustbilinc.com/post/nasil-yanmali">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nasil-yanmali">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nasil-yanmali&amp;bolum=map">Harita</a></span></li>
+<li><strong>Yer İtimi</strong><span><a href="https://www.ustbilinc.com/post/yer-itimi">Yazıyı oku</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=yer-itimi">Atlas</a><a href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=yer-itimi&amp;bolum=map">Harita</a></span></li></ul>
+<button type="button" class="btn btn--secondary dizin-more" id="eser-more" aria-controls="yayin-dizini-list" hidden>Tüm 44 yazıyı göster</button></details>
 
       <div class="grid">
         <div class="span-6">
@@ -754,7 +1092,7 @@ footer.closing.footer--dark .btn--primary,
             <p>Kara sevdalar neden karadır, bilir misin?</p>
           </li>
           <li>
-            <span class="rows__name">03 · Üç Beş Ahlat<small>Üstbilinç · 21 Aralık 2026</small></span>
+            <span class="rows__name">03 · Üç Beş Ahlat<small>Üst Bilinç · 21 Aralık 2026</small></span>
             <span class="rows__value"><a class="link" href="https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat" target="_blank" rel="noopener noreferrer">Yazıyı oku</a></span>
             <p>Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…</p>
           </li>
@@ -768,17 +1106,17 @@ footer.closing.footer--dark .btn--primary,
           <!-- ATLAS_POSTS_START -->
           <li>
             <span class="rows__name">04 · Bitsin Bu Çile<small>Alegorik kısa öykü · Psikoloji · Varoluş felsefesi · 25 Aralık 2026</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile" target="_blank" rel="noopener noreferrer">Atlas'ta oku</a></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile&amp;bolum=map" target="_blank" rel="noopener noreferrer">Haritayı aç</a></span>
             <p>Üçüncü dileğinde zaman durur. Bir damla yaş havada asılı kalır. Kadın, çalışmayan arabaya da tadını alamadığı…</p>
           </li>
           <li>
             <span class="rows__name">05 · Garip Diyaloglar Sokağı<small>Kısa hikâye · Toplum · Mizah · Gündelik iletişim · 25 Aralık 2026</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi" target="_blank" rel="noopener noreferrer">Atlas'ta oku</a></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&amp;bolum=map" target="_blank" rel="noopener noreferrer">Haritayı aç</a></span>
             <p>Yavru kedileri korumak için köpekli bir gence seslenen anlatıcı, bisikletli bir kadın yanlarında durunca susup…</p>
           </li>
           <li>
             <span class="rows__name">06 · Gecenin Beşi<small>Şiir · İlişkiler · Psikoloji · 23 Aralık 2026</small></span>
-            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi" target="_blank" rel="noopener noreferrer">Atlas'ta oku</a></span>
+            <span class="rows__value"><a class="link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&amp;bolum=map" target="_blank" rel="noopener noreferrer">Haritayı aç</a></span>
             <p>Şiir, kara sevdanın rengini sorarak açılır. Umutlar karanlıkta, hayaller gölgededir. Gecenin beşinde hâlâ ayakta…</p>
           </li>
           <!-- ATLAS_POSTS_END -->
@@ -791,12 +1129,20 @@ footer.closing.footer--dark .btn--primary,
   <section class="section" id="kesfet" aria-labelledby="kesfet-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="kesfet-h">Arşivde keşfet. <span class="muted">Üstbilinç, Yazı Atlası, YouTube ve aforizmalarda tek yerden ara.</span></h2>
+        <h2 id="kesfet-h">Arşivde keşfet. <span class="muted">Üst Bilinç, Yazı Atlası, YouTube ve aforizmalarda tek yerden ara.</span></h2>
       </div>
       <div class="kesfet-bar">
         <label class="skip-link" for="kesfet-input">Arşivde ara</label>
         <input class="kesfet-input" id="kesfet-input" type="search" placeholder="Ne arıyorsun? (ör. huzur, düzen, çocuk, şiir…)" autocomplete="off">
         <button type="button" class="link-btn" id="kesfet-random">Rastgele durak</button>
+      </div>
+      <div class="kesfet-types" id="kesfet-types" role="group" aria-label="İçerik türü filtresi">
+        <button type="button" class="kesfet-type" data-type="all" aria-pressed="true">Tümü</button>
+        <button type="button" class="kesfet-type" data-type="yazilar" aria-pressed="false">Yazılar</button>
+        <button type="button" class="kesfet-type" data-type="haritalar" aria-pressed="false">Haritalar</button>
+        <button type="button" class="kesfet-type" data-type="muzik" aria-pressed="false">Müzik</button>
+        <button type="button" class="kesfet-type" data-type="video" aria-pressed="false">Video</button>
+        <button type="button" class="kesfet-type" data-type="aforizma" aria-pressed="false">Aforizma</button>
       </div>
       <div class="kesfet-chips" id="kesfet-chips" role="group" aria-label="Konu ve ruh hâli filtreleri">
         <button type="button" class="kesfet-chip" data-tag="all" aria-pressed="true">Tümü</button>
@@ -810,6 +1156,9 @@ footer.closing.footer--dark .btn--primary,
       </div>
       <p class="kesfet-count" id="kesfet-count" role="status" aria-live="polite">İçerik dizini yükleniyor…</p>
       <ul class="kesfet-grid" id="kesfet-grid"></ul>
+      <div class="kesfet-more-wrap" id="kesfet-more-wrap" hidden>
+        <button type="button" class="btn btn--secondary" id="kesfet-more" aria-controls="kesfet-grid">Daha fazla göster</button>
+      </div>
     </div>
   </section>
 
@@ -826,16 +1175,19 @@ footer.closing.footer--dark .btn--primary,
           <div class="aforizma-box__bar">
             <button type="button" class="link-btn" id="aforizma-next">Başka aforizma getir</button>
             <button type="button" class="link-btn" id="aforizma-copy">Sözü kopyala</button>
-            <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
-          </div>
-          <div class="aforizma-theme-row">
+            <button type="button" class="link-btn" id="aforizma-fav" aria-pressed="false">Favorilere ekle</button>
+            <button type="button" class="link-btn" data-defter-open>Defterim (<span data-defter-total>0</span>)</button>
             <button type="button" class="link-btn" id="aforizma-download">Hikâye kartı indir</button>
             <div class="aforizma-themes" id="aforizma-themes" role="group" aria-label="Kart renk teması">
-              <span class="aforizma-themes__label">Tema:</span>
               <button type="button" class="theme-swatch" data-card-theme="emerald" aria-pressed="true" aria-label="Koyu Zümrüt tema" title="Koyu Zümrüt"></button>
               <button type="button" class="theme-swatch" data-card-theme="cream" aria-pressed="false" aria-label="Sıcak Krem tema" title="Sıcak Krem"></button>
               <button type="button" class="theme-swatch" data-card-theme="navy" aria-pressed="false" aria-label="Gece Laciverti tema" title="Gece Laciverti"></button>
             </div>
+            <div class="aforizma-formats" id="aforizma-formats" role="group" aria-label="Kart boyutu">
+              <button type="button" class="format-pill" data-card-format="story" aria-pressed="true">9:16 Hikâye</button>
+              <button type="button" class="format-pill" data-card-format="post" aria-pressed="false">4:5 Gönderi</button>
+            </div>
+            <a class="link" id="aforizma-src-link" href="https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=duzen&amp;bolum=aphorisms" target="_blank" rel="noopener noreferrer">Kartları gör</a>
             <span class="aforizma-box__status" id="aforizma-status" role="status" aria-live="polite"></span>
           </div>
         </div>
@@ -916,7 +1268,10 @@ footer.closing.footer--dark .btn--primary,
             <button type="submit" class="btn btn--primary">Mesajı gönder<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
           </div>
           <p class="form__status" role="status" data-form-status></p>
-          <p class="contact-note">Yanıtlar genellikle 1–2 iş günü içinde paylaşılır.</p>
+          <div class="contact-notes">
+            <p class="contact-note">Yanıtlar genellikle 1–2 iş günü içinde paylaşılır.</p>
+            <p class="contact-note contact-privacy">Adınız, e-posta adresiniz, konu ve mesajınız, size yanıt verebilmem için FormSubmit üzerinden e-posta adresime iletilir. Lütfen özel sağlık bilgilerinizi bu forma yazmayın.</p>
+          </div>
         </form>
       </div>
     </div>
@@ -929,7 +1284,7 @@ footer.closing.footer--dark .btn--primary,
       <div class="section-head--split">
         <div>
           <h2 id="close-h">Tüm çalışmaları tek yerden izleyin</h2>
-          <p class="t-lead">Denemeler, görüntülü anlatılar, şarkılar ve klipler ve sosyal paylaşımlar tek kapıda.</p>
+          <p class="t-lead">Denemeler, görüntülü anlatılar, şarkılar, klipler ve sosyal paylaşımlar tek kapıda.</p>
         </div>
         <a class="btn btn--primary" href="#mecralar">Mecraları gör<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
@@ -1000,11 +1355,39 @@ footer.closing.footer--dark .btn--primary,
 </footer>
 
 <div class="mini-player" id="mini-player" hidden role="region" aria-label="Müzik çalar kontrolü">
-  <span class="mini-player__dot" aria-hidden="true"></span>
-  <span class="mini-player__label" id="mini-player-label">Özgür Ruh Müzik</span>
-  <button type="button" class="mini-player__btn" id="mini-player-stop">Durdur</button>
+  <div class="mini-player__row">
+    <span class="mini-player__dot" aria-hidden="true"></span>
+    <span class="mini-player__label" id="mini-player-label">Özgür Ruh Müzik</span>
+    <button type="button" class="mini-player__btn" id="mini-player-stop">Durdur</button>
+  </div>
+  <p class="mini-player__hint" id="mini-player-hint" role="status" aria-live="polite" hidden>Mobil cihazlarda ses düzeyi telefon tuşlarından ayarlanır.</p>
 </div>
 <div id="ambient-host" aria-hidden="true" style="position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;"></div>
+
+<div class="defter-backdrop" id="defter-backdrop" hidden>
+  <aside class="defter-drawer" id="defter-drawer" role="dialog" aria-modal="true" aria-labelledby="defter-title" aria-describedby="defter-privacy" tabindex="-1">
+    <div class="defter-head">
+      <div>
+        <h2 id="defter-title">Tefekkür Defterim</h2>
+        <p class="defter-privacy" id="defter-privacy">Notlar ve favoriler bu tarayıcıda saklanır. Tarayıcı verilerini temizlemeden önce defterinizi indirin.</p>
+      </div>
+      <button type="button" class="defter-close" id="defter-close" aria-label="Defterimi kapat">&times;</button>
+    </div>
+    <div class="defter-tabs" id="defter-tabs" role="group" aria-label="Defter bölümleri">
+      <button type="button" class="defter-tab" data-defter-tab="notes" aria-pressed="true">Tefekkür Notlarım (<span id="defter-notes-count">0</span>)</button>
+      <button type="button" class="defter-tab" data-defter-tab="favorites" aria-pressed="false">Favori Aforizmalar (<span id="defter-favs-count">0</span>)</button>
+    </div>
+    <div class="defter-body" id="defter-body"></div>
+    <div class="defter-foot">
+      <div class="defter-foot__actions">
+        <button type="button" class="btn btn--secondary defter-foot__btn" id="defter-export-txt">Metin indir (.txt)</button>
+        <button type="button" class="btn btn--secondary defter-foot__btn" id="defter-export-json">JSON indir</button>
+        <button type="button" class="defter-clear" id="defter-clear-all">Tümünü sil</button>
+      </div>
+      <p class="defter-status" id="defter-status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+</div>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
@@ -1054,10 +1437,13 @@ footer.closing.footer--dark .btn--primary,
   const soruNext = document.getElementById('soru-next');
   const soruCopy = document.getElementById('soru-copy');
   const soruStatus = document.getElementById('soru-status');
+  const drafts = new Map();
   if (soruNext && soruText) {
     soruNext.addEventListener('click', () => {
+      if (soruNoteInput) drafts.set(soruIdx, soruNoteInput.value);
       soruIdx = (soruIdx + 1) % sorular.length;
       soruText.textContent = sorular[soruIdx];
+      if (soruNoteInput) soruNoteInput.value = drafts.get(soruIdx) || '';
       if (soruStatus) soruStatus.textContent = '';
     });
   }
@@ -1079,15 +1465,60 @@ footer.closing.footer--dark .btn--primary,
     }
   };
 
+  const normalizeBrand = (s = '') => String(s).replace(/Üstbilinç/g, 'Üst Bilinç');
+  const ATLAS_HOSTS = new Set(['yazi-atlasi.ozgurkok.chatgpt.site', 'atlas.ustbilinc.com']);
+  const DEFAULT_MUZIK_ALT = 'Özgür Ruh Müzik seçkin kayıtları için illüstrasyon kapak görseli';
+  const fetchJsonSafe = async (url) => {
+    const control = new AbortController();
+    const timeout = setTimeout(() => control.abort(), 12000);
+    try {
+      const res = await fetch(url, {signal:control.signal});
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!data || typeof data !== 'object') throw new Error('Invalid JSON');
+      return data;
+    } finally { clearTimeout(timeout); }
+  };
+  const setDataFallback = (anchorEl, id, message) => {
+    if (!anchorEl) return;
+    let note = document.getElementById(id);
+    if (!message) { if (note) note.remove(); return; }
+    if (!note) {
+      note = document.createElement('p');
+      note.id = id;
+      note.className = 'data-fallback';
+      note.setAttribute('role', 'status');
+      note.setAttribute('aria-live', 'polite');
+      anchorEl.insertAdjacentElement('afterend', note);
+    }
+    note.textContent = message;
+  };
+
+  const stage = document.getElementById('muzik-stage');
+  const playBtn = document.getElementById('muzik-play-btn');
+  const muzikList = document.getElementById('muzik-list');
+  const ytMainLatest = document.getElementById('yt-main-latest');
   const miniPlayer = document.getElementById('mini-player');
   const miniLabel = document.getElementById('mini-player-label');
   const miniStop = document.getElementById('mini-player-stop');
+  const miniHint = document.getElementById('mini-player-hint');
+  let ambientHintShown = false;
+  let ambientHintTimer = 0;
+  const syncMuzikPreviewAlt = (title) => {
+    const img = stage?.querySelector('img');
+    if (!img) return;
+    const clean = String(title || '').trim();
+    img.alt = clean ? `${clean} — Özgür Ruh Müzik kapak görseli` : DEFAULT_MUZIK_ALT;
+  };
+  syncMuzikPreviewAlt(playBtn?.dataset.title || muzikList?.querySelector('li[data-active="true"] a[data-title]')?.dataset.title);
   const showMini = (label) => {
     if (!miniPlayer) return;
     if (miniLabel) miniLabel.textContent = label || 'Özgür Ruh Müzik';
     miniPlayer.hidden = false;
   };
   const hideMini = () => {
+    if (ambientHintTimer) { clearTimeout(ambientHintTimer); ambientHintTimer = 0; }
+    if (miniHint) miniHint.hidden = true;
     if (miniPlayer) miniPlayer.hidden = true;
   };
 
@@ -1108,7 +1539,15 @@ footer.closing.footer--dark .btn--primary,
     syncAmbientLabels();
     hideMini();
   };
+  const preview = stage?.querySelector('picture')?.cloneNode(true);
+  function restorePreview() {
+    if (!stage?.querySelector('iframe')) return;
+    stage.replaceChildren();
+    if (preview) stage.appendChild(preview.cloneNode(true));
+    syncMuzikPreviewAlt(playBtn?.dataset.title);
+  }
   const startAmbient = () => {
+    restorePreview();
     if (!ambientHost || !ambientIds.length) return;
     ambientOn = true;
     ambientHost.innerHTML = '';
@@ -1123,6 +1562,15 @@ footer.closing.footer--dark .btn--primary,
     ambientHost.appendChild(f);
     syncAmbientLabels();
     showMini('Fon müziği · Özgür Ruh Müzik');
+    if (!ambientHintShown && miniHint) {
+      ambientHintShown = true;
+      miniHint.hidden = false;
+      if (ambientHintTimer) clearTimeout(ambientHintTimer);
+      ambientHintTimer = setTimeout(() => {
+        ambientHintTimer = 0;
+        if (miniHint) miniHint.hidden = true;
+      }, 10000);
+    }
     trackEvent('fon-muzigi-ac', 'Fon müziği açıldı');
   };
   for (const b of ambientBtns) {
@@ -1131,21 +1579,11 @@ footer.closing.footer--dark .btn--primary,
   if (miniStop) {
     miniStop.addEventListener('click', () => {
       stopAmbient();
-      if (stage && stage.querySelector('iframe')) {
-        stage.textContent = '';
-        const p = document.createElement('p');
-        p.style.cssText = 'margin:0;padding:24px;color:var(--muted);text-align:center;';
-        p.textContent = 'Oynatma durduruldu. Soldaki listeden bir kayıt seçebilirsiniz.';
-        stage.appendChild(p);
-      }
+      restorePreview();
       hideMini();
     });
   }
 
-  const stage = document.getElementById('muzik-stage');
-  const playBtn = document.getElementById('muzik-play-btn');
-  const muzikList = document.getElementById('muzik-list');
-  const ytMainLatest = document.getElementById('yt-main-latest');
   const playTrack = (id, title, row) => {
     if (!stage || !id) return;
     stopAmbient();
@@ -1181,17 +1619,20 @@ footer.closing.footer--dark .btn--primary,
   if (playBtn) {
     playBtn.addEventListener('click', () => {
       const active = document.querySelector('#muzik-list > li[data-active="true"]');
-      const firstRow = document.querySelector('#muzik-list > li');
-      playTrack(playBtn.dataset.yt, playBtn.dataset.title, active || firstRow);
+      playTrack(playBtn.dataset.yt, playBtn.dataset.title, active);
     });
   }
 
   if (window.location.protocol !== 'file:') {
-    fetch('assets/data/youtube.json')
-      .then((r) => (r.ok ? r.json() : null))
+    fetchJsonSafe('assets/data/youtube.json')
       .then((data) => {
-        if (!data) return;
-        if (muzikList && Array.isArray(data.music) && data.music.length) {
+        const hasMusic = Array.isArray(data.music) && data.music.length > 0;
+        const hasMain = Array.isArray(data.main) && data.main.length > 0;
+        if (!hasMusic && !hasMain) {
+          throw new Error('Empty youtube payload');
+        }
+        setDataFallback(muzikList, 'muzik-fallback', '');
+        if (muzikList && hasMusic) {
           ambientIds = data.music.slice(0, 3).map((x) => x.id).filter(Boolean);
           muzikList.textContent = '';
           data.music.slice(0, 3).forEach((item, idx) => {
@@ -1223,8 +1664,9 @@ footer.closing.footer--dark .btn--primary,
             playBtn.dataset.yt = data.music[0].id;
             playBtn.dataset.title = data.music[0].title;
           }
+          syncMuzikPreviewAlt(data.music[0].title);
         }
-        if (ytMainLatest && Array.isArray(data.main) && data.main.length) {
+        if (ytMainLatest && hasMain) {
           const latest = data.main[0];
           ytMainLatest.textContent = '';
           const wrap = document.createElement('div');
@@ -1246,7 +1688,16 @@ footer.closing.footer--dark .btn--primary,
           ytMainLatest.append(wrap, link);
         }
       })
-      .catch(() => {});
+      .catch(() => {
+        const hasStatic = Boolean(muzikList && muzikList.querySelector('li'));
+        setDataFallback(
+          muzikList,
+          'muzik-fallback',
+          hasStatic
+            ? 'Güncel kayıt akışı şu an yenilenemedi; kayıtlı seçki gösteriliyor.'
+            : 'İçerikler şu an yüklenemiyor, lütfen biraz sonra tekrar deneyin.',
+        );
+      });
   }
 
   const renderRowsInto = (ul, list, offset, ctaLabel) => {
@@ -1258,7 +1709,7 @@ footer.closing.footer--dark .btn--primary,
       name.className = 'rows__name';
       name.textContent = `${String(idx + 1 + offset).padStart(2, '0')} · ${item.title}`;
       const small = document.createElement('small');
-      small.textContent = [item.category === 'Üstbilinç' ? 'Üst Bilinç' : item.category, item.dateTr].filter(Boolean).join(' · ');
+      small.textContent = [normalizeBrand(item.category), item.dateTr].filter(Boolean).join(' · ');
       name.appendChild(small);
       const val = document.createElement('span');
       val.className = 'rows__value';
@@ -1271,7 +1722,7 @@ footer.closing.footer--dark .btn--primary,
       link.setAttribute('aria-label', ctaLabel + ' · ' + item.title);
       if (ul.id === 'atlas-posts-list') {
         const dest = new URL(link.href);
-        if (dest.hostname === 'yazi-atlasi.ozgurkok.chatgpt.site' && dest.searchParams.has('yazi')) {
+        if (ATLAS_HOSTS.has(dest.hostname) && dest.searchParams.has('yazi')) {
           dest.searchParams.set('bolum','map');
           link.href = dest.href;
           link.textContent = 'Haritayı aç';
@@ -1289,14 +1740,25 @@ footer.closing.footer--dark .btn--primary,
   const latestList = document.getElementById('latest-posts-list');
   const atlasList = document.getElementById('atlas-posts-list');
   if ((latestList || atlasList) && window.location.protocol !== 'file:') {
-    fetch('assets/data/latest.json')
-      .then((r) => (r.ok ? r.json() : null))
+    fetchJsonSafe('assets/data/latest.json')
       .then((data) => {
-        if (!data) return;
-        renderRowsInto(latestList, data.items, 0, 'Yazıyı oku');
-        renderRowsInto(atlasList, data.atlasItems, 3, "Atlas'ta oku");
+        const hasItems = Array.isArray(data.items) && data.items.length > 0;
+        const hasAtlas = Array.isArray(data.atlasItems) && data.atlasItems.length > 0;
+        if (!hasItems && !hasAtlas) throw new Error('Empty latest payload');
+        setDataFallback(latestList, 'latest-fallback', '');
+        if (hasItems) renderRowsInto(latestList, data.items, 0, 'Yazıyı oku');
+        if (hasAtlas) renderRowsInto(atlasList, data.atlasItems, 3, "Atlas'ta oku");
       })
-      .catch(() => {});
+      .catch(() => {
+        const hasStatic = Boolean(latestList && latestList.querySelector('li'));
+        setDataFallback(
+          latestList,
+          'latest-fallback',
+          hasStatic
+            ? 'Güncel yazı akışı şu an yenilenemedi; son kayıtlı içerikler gösteriliyor.'
+            : 'İçerikler şu an yüklenemiyor, lütfen biraz sonra tekrar deneyin.',
+        );
+      });
   }
 
   let aforizmalar = [
@@ -1321,24 +1783,30 @@ footer.closing.footer--dark .btn--primary,
   const afCopy = document.getElementById('aforizma-copy');
   const afDownload = document.getElementById('aforizma-download');
   const afStatus = document.getElementById('aforizma-status');
+  const afFav = document.getElementById('aforizma-fav');
+  let syncAfFavBtn = () => {};
   const renderAf = () => {
     const item = aforizmalar[afIdx];
     if (afQuote) afQuote.textContent = `“${item.quote}”`;
     if (afMeta) afMeta.textContent = `Kaynak: ${item.article} · Yazı Atlası Aforizmalar`;
     if (afLink) afLink.href = item.url;
+    syncAfFavBtn();
   };
   if (afQuote) {
     renderAf();
     if (window.location.protocol !== 'file:') {
-      fetch('assets/data/aphorisms.json')
-        .then((r) => (r.ok ? r.json() : null))
+      fetchJsonSafe('assets/data/aphorisms.json')
         .then((data) => {
-          if (!data || !Array.isArray(data.items) || !data.items.length) return;
+          if (!Array.isArray(data.items) || !data.items.length) throw new Error('Empty aphorisms payload');
           aforizmalar = data.items;
           afIdx = (new Date().getDate() - 1) % aforizmalar.length;
           renderAf();
         })
-        .catch(() => {});
+        .catch(() => {
+          if (afStatus && !afStatus.textContent) {
+            afStatus.textContent = 'Güncel aforizma akışı yüklenemedi; yerel seçki gösteriliyor.';
+          }
+        });
     }
   }
   if (afNext) {
@@ -1383,7 +1851,28 @@ footer.closing.footer--dark .btn--primary,
       pillBg: '#0f7d45', pillInk: '#ffffff',
     },
   };
+  const CARD_FORMATS = {
+    story: {
+      key: 'story', w: 1080, h: 1920, dimLabel: '1080x1920', dimPretty: '1080×1920',
+      btnLabel: 'Hikâye kartı indir', doneLabel: 'Hikâye kartı indirildi (1080×1920).',
+      frameX: 72, frameY: 190, eyebrowY: 340, eyebrowSize: 28, quoteMarkY: 520, quoteMarkSize: 132,
+      quoteMaxW: 800, quoteMinY: 600, quoteCenterRatio: 0.46,
+      pillW: 540, pillH: 74, pillBottomOffset: 330, pillTextOffset: 47,
+      divCap1: 496, divCap2: 536, divGap: 48,
+      src1Off: 78, auth1Off: 128, src2Off1: 68, src2Off2: 108, auth2Off: 158,
+    },
+    post: {
+      key: 'post', w: 1080, h: 1350, dimLabel: '1080x1350', dimPretty: '1080×1350',
+      btnLabel: 'Gönderi kartı indir', doneLabel: 'Gönderi kartı indirildi (1080×1350).',
+      frameX: 64, frameY: 72, eyebrowY: 168, eyebrowSize: 26, quoteMarkY: 310, quoteMarkSize: 112,
+      quoteMaxW: 820, quoteMinY: 375, quoteCenterRatio: 0.44,
+      pillW: 540, pillH: 68, pillBottomOffset: 178, pillTextOffset: 44,
+      divCap1: 350, divCap2: 392, divGap: 36,
+      src1Off: 66, auth1Off: 114, src2Off1: 58, src2Off2: 96, auth2Off: 144,
+    },
+  };
   let cardThemeKey = 'emerald';
+  let cardFormatKey = 'story';
   document.querySelectorAll('#aforizma-themes [data-card-theme]').forEach((btn) => {
     btn.addEventListener('click', () => {
       cardThemeKey = btn.dataset.cardTheme || 'emerald';
@@ -1392,14 +1881,27 @@ footer.closing.footer--dark .btn--primary,
       });
     });
   });
+  document.querySelectorAll('#aforizma-formats [data-card-format]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.cardFormat || 'story';
+      if (!CARD_FORMATS[next]) return;
+      cardFormatKey = next;
+      document.querySelectorAll('#aforizma-formats [data-card-format]').forEach((b) => {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      if (afDownload) afDownload.textContent = CARD_FORMATS[cardFormatKey].btnLabel;
+      if (afStatus) afStatus.textContent = '';
+    });
+  });
 
   if (afDownload && afQuote) {
     afDownload.addEventListener('click', async () => {
       const item = aforizmalar[afIdx];
       const pal = CARD_THEMES[cardThemeKey] || CARD_THEMES.emerald;
+      const fmt = CARD_FORMATS[cardFormatKey] || CARD_FORMATS.story;
       if (afStatus) afStatus.textContent = 'Kart hazırlanıyor…';
       try { await document.fonts?.ready; } catch {}
-      const w = 1080, h = 1920;
+      const w = fmt.w, h = fmt.h;
       const cv = document.createElement('canvas');
       cv.width = w; cv.height = h;
       const ctx = cv.getContext('2d');
@@ -1410,7 +1912,7 @@ footer.closing.footer--dark .btn--primary,
       ctx.fillStyle = bg;
       ctx.fillRect(0, 0, w, h);
 
-      const glow = ctx.createRadialGradient(w * 0.5, h * 0.42, 40, w * 0.5, h * 0.42, 620);
+      const glow = ctx.createRadialGradient(w * 0.5, h * 0.42, 40, w * 0.5, h * 0.42, Math.round(h * 0.34));
       glow.addColorStop(0, pal.glow);
       glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
       ctx.fillStyle = glow;
@@ -1418,19 +1920,58 @@ footer.closing.footer--dark .btn--primary,
 
       ctx.strokeStyle = pal.border;
       ctx.lineWidth = 2;
-      ctx.strokeRect(72, 190, w - 144, h - 380);
+      ctx.strokeRect(fmt.frameX, fmt.frameY, w - fmt.frameX * 2, h - fmt.frameY * 2);
 
       ctx.textAlign = 'center';
       ctx.fillStyle = pal.eyebrow;
-      ctx.font = '600 28px "Libre Franklin", system-ui, sans-serif';
-      ctx.fillText('GÜNÜN AFORİZMASI · YAZI ATLASI', w / 2, 340);
+      ctx.font = `600 ${fmt.eyebrowSize}px "Libre Franklin", system-ui, sans-serif`;
+      ctx.fillText('GÜNÜN AFORİZMASI · YAZI ATLASI', w / 2, fmt.eyebrowY, 820);
 
       ctx.fillStyle = pal.quoteMark;
-      ctx.font = '600 132px "Source Serif 4", Georgia, serif';
-      ctx.fillText('“', w / 2, 520);
+      ctx.font = `600 ${fmt.quoteMarkSize}px "Source Serif 4", Georgia, serif`;
+      ctx.fillText('“', w / 2, fmt.quoteMarkY);
 
+      ctx.font = '500 30px "Libre Franklin", system-ui, sans-serif';
+      const sourceMaxW = 820;
+      const sourceWords = `Kaynak: ${item.article || ''}`.trim().split(/\s+/).filter(Boolean);
+      const srcLines = [];
+      let srcLine = '';
+      for (const word of sourceWords) {
+        const test = srcLine ? `${srcLine} ${word}` : word;
+        if (ctx.measureText(test).width > sourceMaxW && srcLine) {
+          srcLines.push(srcLine);
+          if (srcLines.length === 2) {
+            let trimmed = srcLines[1];
+            while (trimmed.length > 1 && ctx.measureText(`${trimmed}…`).width > sourceMaxW) {
+              trimmed = trimmed.slice(0, -1).trimEnd();
+            }
+            srcLines[1] = `${trimmed}…`;
+            srcLine = '';
+            break;
+          }
+          srcLine = word;
+        } else {
+          srcLine = test;
+        }
+      }
+      if (srcLine) {
+        if (srcLines.length >= 2) {
+          let trimmed = srcLines[1];
+          while (trimmed.length > 1 && ctx.measureText(`${trimmed}…`).width > sourceMaxW) {
+            trimmed = trimmed.slice(0, -1).trimEnd();
+          }
+          srcLines[1] = `${trimmed}…`;
+        } else {
+          srcLines.push(srcLine);
+        }
+      }
+      if (!srcLines.length) srcLines.push('Kaynak: Yazı Atlası');
+
+      const maxDivY = h - (srcLines.length > 1 ? fmt.divCap2 : fmt.divCap1);
       const quoteText = `“${item.quote}”`;
-      const fontSize = quoteText.length > 125 ? 46 : quoteText.length > 85 ? 52 : 60;
+      const fontSize = fmt.key === 'post'
+        ? (quoteText.length > 140 ? 40 : quoteText.length > 100 ? 45 : quoteText.length > 65 ? 50 : 56)
+        : (quoteText.length > 125 ? 46 : quoteText.length > 85 ? 52 : 60);
       const lineH = Math.round(fontSize * 1.38);
       ctx.font = `500 ${fontSize}px "Source Serif 4", Georgia, serif`;
       ctx.fillStyle = pal.text;
@@ -1439,38 +1980,47 @@ footer.closing.footer--dark .btn--primary,
       let line = '';
       for (const word of words) {
         const test = line ? `${line} ${word}` : word;
-        if (ctx.measureText(test).width > 800 && line) {
+        if (ctx.measureText(test).width > fmt.quoteMaxW && line) {
           lines.push(line);
           line = word;
         } else line = test;
       }
       if (line) lines.push(line);
       const blockH = lines.length * lineH;
-      let y = Math.max(600, Math.round(h * 0.46 - blockH / 2));
+      const idealY = Math.max(fmt.quoteMinY, Math.round(h * fmt.quoteCenterRatio - blockH / 2));
+      let y = Math.max(fmt.quoteMinY - 20, Math.min(idealY, maxDivY - fmt.divGap - blockH));
       for (const ln of lines) {
-        ctx.fillText(ln, w / 2, y);
+        ctx.fillText(ln, w / 2, y, fmt.quoteMaxW);
         y += lineH;
       }
 
-      const divY = Math.min(h - 460, y + 48);
+      const divY = Math.min(maxDivY, y + fmt.divGap);
       ctx.fillStyle = pal.divider;
       ctx.fillRect(w / 2 - 60, divY, 120, 4);
 
       ctx.fillStyle = pal.source;
       ctx.font = '500 30px "Libre Franklin", system-ui, sans-serif';
-      ctx.fillText(`Kaynak: ${item.article}`, w / 2, divY + 78);
-      ctx.fillStyle = pal.author;
-      ctx.font = '400 28px "Libre Franklin", system-ui, sans-serif';
-      ctx.fillText('Mustafa Özgür Kök', w / 2, divY + 128);
+      if (srcLines.length === 1) {
+        ctx.fillText(srcLines[0], w / 2, divY + fmt.src1Off, sourceMaxW);
+        ctx.fillStyle = pal.author;
+        ctx.font = '400 28px "Libre Franklin", system-ui, sans-serif';
+        ctx.fillText('Mustafa Özgür Kök', w / 2, divY + fmt.auth1Off, sourceMaxW);
+      } else {
+        ctx.fillText(srcLines[0], w / 2, divY + fmt.src2Off1, sourceMaxW);
+        ctx.fillText(srcLines[1], w / 2, divY + fmt.src2Off2, sourceMaxW);
+        ctx.fillStyle = pal.author;
+        ctx.font = '400 28px "Libre Franklin", system-ui, sans-serif';
+        ctx.fillText('Mustafa Özgür Kök', w / 2, divY + fmt.auth2Off, sourceMaxW);
+      }
 
-      const pillW = 540, pillH = 74, pillX = (w - pillW) / 2, pillY = h - 330;
+      const pillW = fmt.pillW, pillH = fmt.pillH, pillX = (w - pillW) / 2, pillY = h - fmt.pillBottomOffset;
       ctx.fillStyle = pal.pillBg;
       ctx.beginPath();
-      ctx.roundRect(pillX, pillY, pillW, pillH, 37);
+      ctx.roundRect(pillX, pillY, pillW, pillH, Math.round(pillH / 2));
       ctx.fill();
       ctx.fillStyle = pal.pillInk;
       ctx.font = '600 29px "Libre Franklin", system-ui, sans-serif';
-      ctx.fillText('portal.ustbilinc.com · @mozgurkok', w / 2, pillY + 47);
+      ctx.fillText('portal.ustbilinc.com · @mozgurkok', w / 2, pillY + fmt.pillTextOffset, pillW - 48);
 
       cv.toBlob(async (blob) => {
         if (!blob) {
@@ -1478,9 +2028,9 @@ footer.closing.footer--dark .btn--primary,
           return;
         }
         const safeSlug = String(item.slug || 'aforizma').replace(/[^a-z0-9-_]/gi, '-');
-        const fileName = `aforizma-${safeSlug}-${cardThemeKey}.png`;
+        const fileName = `aforizma-${safeSlug}-${cardThemeKey}-${fmt.dimLabel}.png`;
         const file = new File([blob], fileName, { type: 'image/png' });
-        trackEvent('hikaye-karti-indir', `${item.article || 'Aforizma'} (${cardThemeKey})`);
+        trackEvent('hikaye-karti-indir', `${item.article || 'Aforizma'} (${cardThemeKey} · ${fmt.dimLabel})`);
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           try {
             await navigator.share({
@@ -1500,7 +2050,7 @@ footer.closing.footer--dark .btn--primary,
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 1500);
-        if (afStatus) afStatus.textContent = 'Hikâye kartı indirildi (1080×1920).';
+        if (afStatus) afStatus.textContent = fmt.doneLabel;
       }, 'image/png');
     });
   }
@@ -1510,59 +2060,137 @@ footer.closing.footer--dark .btn--primary,
   const kGrid = document.getElementById('kesfet-grid');
   const kCount = document.getElementById('kesfet-count');
   const kRandom = document.getElementById('kesfet-random');
+  const kMoreWrap = document.getElementById('kesfet-more-wrap');
+  const kMore = document.getElementById('kesfet-more');
+  const kTypes = [...document.querySelectorAll('#kesfet-types .kesfet-type')];
   const kChips = [...document.querySelectorAll('#kesfet-chips .kesfet-chip')];
+  const validTypes = new Set(kTypes.map((b) => b.dataset.type).filter(Boolean));
+  const validTags = new Set(kChips.map((b) => b.dataset.tag).filter(Boolean));
   const foldTr = (s = '') => String(s).toLocaleLowerCase('tr-TR')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('ı', 'i').trim();
 
+  const PAGE_SIZE = 6;
+  let visibleLimit = PAGE_SIZE;
+  let activeSubsetOverride = null;
+  let filteredItems = [];
   let searchPool = [];
+  let activeType = 'all';
   let activeTag = 'all';
 
-  const renderSearch = (subsetOverride) => {
+  const matchesType = (srcNorm, typeKey) => {
+    if (typeKey === 'all') return true;
+    if (typeKey === 'yazilar') return srcNorm === 'Üst Bilinç' || srcNorm === 'Yazı Atlası';
+    if (typeKey === 'haritalar') return srcNorm === 'Yazı Atlası';
+    if (typeKey === 'muzik') return srcNorm === 'Özgür Ruh Müzik';
+    if (typeKey === 'video') return srcNorm === 'Hayat ve Düşünce';
+    if (typeKey === 'aforizma') return srcNorm === 'Aforizma';
+    return true;
+  };
+
+  const syncUrlParams = () => {
+    try {
+      const url = new URL(window.location.href);
+      if (activeType !== 'all') url.searchParams.set('tur', activeType);
+      else url.searchParams.delete('tur');
+      if (activeTag !== 'all') url.searchParams.set('etiket', activeTag);
+      else url.searchParams.delete('etiket');
+      const rawQ = (kInput?.value || '').trim();
+      if (rawQ) url.searchParams.set('ara', rawQ);
+      else url.searchParams.delete('ara');
+      window.history.replaceState(null, '', url.pathname + url.search + '#kesfet');
+    } catch {}
+  };
+
+  const initParams = new URLSearchParams(window.location.search);
+  const pType = initParams.get('tur');
+  const pTag = initParams.get('etiket');
+  const pQuery = (initParams.get('ara') || '').trim();
+  if (pType && validTypes.has(pType)) {
+    activeType = pType;
+    kTypes.forEach((b) => b.setAttribute('aria-pressed', b.dataset.type === activeType ? 'true' : 'false'));
+  }
+  if (pTag && validTags.has(pTag)) {
+    activeTag = pTag;
+    kChips.forEach((c) => c.setAttribute('aria-pressed', c.dataset.tag === activeTag ? 'true' : 'false'));
+  }
+  if (pQuery && kInput) kInput.value = pQuery;
+  const hasInitialFilter = Boolean((pType && validTypes.has(pType)) || (pTag && validTags.has(pTag)) || pQuery);
+
+  const renderSearch = () => {
     if (!kGrid || !kCount) return;
     const q = foldTr(kInput ? kInput.value : '');
     const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
-    const matches = subsetOverride || searchPool.filter((item) => {
+    filteredItems = searchPool.filter((item) => {
+      const srcNorm = normalizeBrand(item.source);
+      if (!matchesType(srcNorm, activeType)) return false;
       if (activeTag !== 'all' && !(Array.isArray(item.tags) && item.tags.includes(activeTag))) {
         return false;
       }
       if (!tokens.length) return true;
-      const hay = foldTr(`${item.title} ${item.fullTitle || ''} ${item.source} ${item.category || ''} ${item.summary || ''} ${(item.tags || []).join(' ')}`);
+      const srcAlias = srcNorm === 'Üst Bilinç' ? 'ustbilinc' : '';
+      const hay = foldTr(`${item.title} ${item.fullTitle || ''} ${srcNorm} ${srcAlias} ${normalizeBrand(item.category || '')} ${item.summary || ''} ${(item.tags || []).join(' ')}`);
       return tokens.every((t) => hay.includes(t));
     });
 
+    const matches = activeSubsetOverride || filteredItems;
+    if (kRandom) kRandom.disabled = !filteredItems.length;
     kGrid.textContent = '';
-    const shown = matches.slice(0, 6);
+    const shown = matches.slice(0, visibleLimit);
+    const remaining = matches.length - shown.length;
     if (!searchPool.length) {
+      if (kMoreWrap) kMoreWrap.hidden = true;
       kCount.textContent = 'İçerik dizini hazırlanıyor…';
       return;
     }
     if (!shown.length) {
-      kCount.textContent = 'Sonuç bulunamadı. Başka bir kelime veya etiket deneyin.';
+      if (kMoreWrap) kMoreWrap.hidden = true;
+      kCount.textContent = 'Sonuç bulunamadı. Başka bir kelime, tür veya etiket deneyin.';
       return;
     }
-    kCount.textContent = subsetOverride
-      ? 'Rastgele bir durak seçildi:'
-      : `${searchPool.length} içerik içinde ${matches.length} sonuç (ilk ${shown.length} gösteriliyor).`;
+    if (activeSubsetOverride) {
+      if (kMoreWrap) kMoreWrap.hidden = true;
+      kCount.textContent = 'Rastgele bir durak seçildi:';
+    } else if (remaining > 0) {
+      if (kMoreWrap) kMoreWrap.hidden = false;
+      if (kMore) kMore.textContent = `Daha fazla göster (${remaining} kaldı)`;
+      kCount.textContent = `${searchPool.length} içerik içinde ${matches.length} sonuç (${shown.length} / ${matches.length} gösteriliyor).`;
+    } else {
+      if (kMoreWrap) kMoreWrap.hidden = true;
+      kCount.textContent = `${searchPool.length} içerik içinde ${matches.length} sonuç gösteriliyor.`;
+    }
 
     shown.forEach((item) => {
+      const srcNorm = normalizeBrand(item.source);
+      let cardHref = item.link;
+      let cardSrcText = srcNorm;
+      let cardCtaText = item.ytId ? 'Oynat' : 'İçeriği aç';
+      if (activeType === 'haritalar') {
+        try {
+          const u = new URL(item.link);
+          u.searchParams.set('bolum', 'map');
+          cardHref = u.href;
+        } catch {}
+        cardSrcText = 'Düşünce Haritası · Yazı Atlası';
+        cardCtaText = 'Haritayı aç';
+      }
       const li = document.createElement('li');
       li.className = 'kesfet-card';
       const src = document.createElement('span');
       src.className = 'kesfet-card__src';
-      src.textContent = item.source;
+      src.textContent = cardSrcText;
       const title = document.createElement('h3');
       title.className = 'kesfet-card__title';
       title.textContent = item.title;
       const meta = document.createElement('p');
       meta.className = 'kesfet-card__meta';
-      meta.textContent = [item.category, item.dateTr].filter(Boolean).join(' · ');
+      meta.textContent = [normalizeBrand(item.category), item.dateTr].filter(Boolean).join(' · ');
       const a = document.createElement('a');
       a.className = 'link kesfet-card__cta';
-      a.href = item.link;
+      a.href = cardHref;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
-      a.textContent = item.ytId ? 'Oynat' : 'İçeriği aç';
-      if (item.ytId) {
+      a.textContent = cardCtaText;
+      if (item.ytId && cardCtaText === 'Oynat') {
         a.addEventListener('click', (e) => {
           e.preventDefault();
           playTrack(item.ytId, item.fullTitle || item.title, null);
@@ -1574,34 +2202,68 @@ footer.closing.footer--dark .btn--primary,
     });
   };
 
-  if (kInput) kInput.addEventListener('input', () => renderSearch());
+  if (kInput) {
+    kInput.addEventListener('input', () => {
+      visibleLimit = PAGE_SIZE;
+      activeSubsetOverride = null;
+      syncUrlParams();
+      renderSearch();
+    });
+  }
+  kTypes.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeType = btn.dataset.type || 'all';
+      visibleLimit = PAGE_SIZE;
+      activeSubsetOverride = null;
+      kTypes.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+      syncUrlParams();
+      renderSearch();
+      trackEvent(`kesfet-tur-${activeType}`, btn.textContent || activeType);
+    });
+  });
   kChips.forEach((chip) => {
     chip.addEventListener('click', () => {
       activeTag = chip.dataset.tag || 'all';
+      visibleLimit = PAGE_SIZE;
+      activeSubsetOverride = null;
       kChips.forEach((c) => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+      syncUrlParams();
       renderSearch();
       trackEvent(`kesfet-etiket-${activeTag}`, chip.textContent || activeTag);
     });
   });
   if (kRandom) {
     kRandom.addEventListener('click', () => {
-      if (!searchPool.length) return;
-      const pick = searchPool[Math.floor(Math.random() * searchPool.length)];
-      renderSearch([pick]);
+      if (!filteredItems.length) return;
+      const pick = filteredItems[Math.floor(Math.random() * filteredItems.length)];
+      visibleLimit = PAGE_SIZE;
+      activeSubsetOverride = [pick];
+      renderSearch();
       trackEvent('kesfet-rastgele', pick.title || 'Rastgele');
+    });
+  }
+  if (kMore) {
+    kMore.addEventListener('click', () => {
+      const nextIndex = visibleLimit;
+      visibleLimit += PAGE_SIZE;
+      renderSearch();
+      kGrid.children[nextIndex]?.querySelector('a')?.focus();
     });
   }
 
   if (kGrid && window.location.protocol !== 'file:') {
-    fetch('assets/data/search-index.json')
-      .then((r) => (r.ok ? r.json() : null))
+    fetchJsonSafe('assets/data/search-index.json')
       .then((data) => {
-        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        if (!Array.isArray(data.items) || !data.items.length) throw new Error('Empty search index');
         searchPool = data.items;
         renderSearch();
+        if (hasInitialFilter && (!window.location.hash || window.location.hash === '#kesfet')) {
+          document.getElementById('kesfet')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
       })
       .catch(() => {
-        if (kCount) kCount.textContent = 'İçerik dizinine şu an ulaşılamıyor.';
+        if (kMoreWrap) kMoreWrap.hidden = true;
+        if (kCount) kCount.textContent = 'İçerikler şu an yüklenemiyor, lütfen biraz sonra tekrar deneyin.';
       });
   }
 
@@ -1611,23 +2273,463 @@ footer.closing.footer--dark .btn--primary,
       trackEvent(`dis-baglanti-${label}`, a.href);
     });
   });
+
+  // Route cards (#rotalar) inline media player binding
+  const rotalarSection = document.getElementById('rotalar');
+  if (rotalarSection) {
+    rotalarSection.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-yt]');
+      if (!a) return;
+      e.preventDefault();
+      playTrack(a.dataset.yt, a.dataset.title, null);
+      document.getElementById('muzik')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+
+  // Confirmed Yazı <-> Şarkı/Video badges inside #yayin-dizini
+  const dizinList = document.getElementById('yayin-dizini-list');
+  if (dizinList && window.location.protocol !== 'file:') {
+    fetchJsonSafe('assets/data/media-links.json')
+      .then((map) => {
+        dizinList.querySelectorAll('li').forEach((li) => {
+          const title = li.querySelector('strong')?.textContent?.trim();
+          const span = li.querySelector('span');
+          const entries = title ? map[title] : null;
+          if (!span || !Array.isArray(entries) || !entries.length) return;
+          entries.forEach((entry) => {
+            if (!entry?.ytId) return;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'dizin-media-btn';
+            const isMusic = entry.kind === 'music';
+            btn.textContent = isMusic ? '🎵 Dinle' : '▶ İzle';
+            btn.title = entry.title || title;
+            btn.setAttribute('aria-label', `${title} — ${isMusic ? 'şarkıyı dinle' : 'videoyu izle'}: ${entry.title || title}`);
+            btn.addEventListener('click', () => {
+              playTrack(entry.ytId, entry.title || title, null);
+              document.getElementById('muzik')?.scrollIntoView({ behavior: 'smooth' });
+            });
+            span.appendChild(btn);
+          });
+        });
+      })
+      .catch(() => setDataFallback(dizinList, 'media-fallback', 'Medya bağlantıları şu anda yüklenemiyor.'));
+  }
+
+  // Personal Reflection Journal & Favorites (localStorage)
+  const DEFTER_KEY = 'ustbilinc_defter_v1';
+  const loadDefter = () => {
+    try {
+      const raw = localStorage.getItem(DEFTER_KEY);
+      if (!raw) return { notes: [], favorites: [] };
+      const parsed = JSON.parse(raw);
+      return {
+        notes: Array.isArray(parsed?.notes) ? parsed.notes : [],
+        favorites: Array.isArray(parsed?.favorites) ? parsed.favorites : [],
+      };
+    } catch {
+      return { notes: [], favorites: [] };
+    }
+  };
+  let defter = loadDefter();
+  let savedSnapshot = JSON.stringify(defter);
+  window.addEventListener('storage', event => {
+    if (event.key !== DEFTER_KEY && event.key !== null) return;
+    defter = loadDefter();
+    savedSnapshot = JSON.stringify(defter);
+    resetClearArm();
+    syncDefterCounters();
+    if (!defterBackdrop.hidden) renderDefterBody();
+  });
+  const saveDefter = () => {
+    try {
+      const next = JSON.stringify(defter);
+      localStorage.setItem(DEFTER_KEY, next);
+      savedSnapshot = next;
+      return true;
+    } catch {
+      defter = JSON.parse(savedSnapshot);
+      return false;
+    }
+  };
+  const todayTr = () => {
+    try {
+      return new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+    } catch {
+      return new Date().toISOString().slice(0, 10);
+    }
+  };
+
+  const defterBackdrop = document.getElementById('defter-backdrop');
+  const defterDrawer = document.getElementById('defter-drawer');
+  const defterClose = document.getElementById('defter-close');
+  const defterNavBtn = document.getElementById('defter-open-nav');
+  const defterBody = document.getElementById('defter-body');
+  const defterNotesCount = document.getElementById('defter-notes-count');
+  const defterFavsCount = document.getElementById('defter-favs-count');
+  const defterStatus = document.getElementById('defter-status');
+  const defterExportTxt = document.getElementById('defter-export-txt');
+  const defterExportJson = document.getElementById('defter-export-json');
+  const defterClearAll = document.getElementById('defter-clear-all');
+  const defterTabs = [...document.querySelectorAll('#defter-tabs [data-defter-tab]')];
+  const soruNoteInput = document.getElementById('soru-note-input');
+  const soruNoteSave = document.getElementById('soru-note-save');
+  let activeDefterTab = 'notes';
+  let lastFocused = null;
+  let clearArmedTimer = 0;
+  let clearArmed = false;
+
+  const isAfFavorited = (item) => Boolean(item && defter.favorites.some((f) => f.quote === item.quote));
+  syncAfFavBtn = () => {
+    if (!afFav) return;
+    const item = aforizmalar[afIdx];
+    const on = isAfFavorited(item);
+    afFav.setAttribute('aria-pressed', on ? 'true' : 'false');
+    afFav.textContent = on ? 'Favorilerde ★' : 'Favorilere ekle';
+  };
+
+  const syncDefterCounters = () => {
+    const nCount = defter.notes.length;
+    const fCount = defter.favorites.length;
+    const total = nCount + fCount;
+    if (defterNotesCount) defterNotesCount.textContent = String(nCount);
+    if (defterFavsCount) defterFavsCount.textContent = String(fCount);
+    document.querySelectorAll('[data-defter-total]').forEach((el) => { el.textContent = String(total); });
+    if (defterNavBtn) defterNavBtn.textContent = total > 0 ? `Defterim (${total})` : 'Defterim';
+    syncAfFavBtn();
+  };
+
+  const renderDefterBody = () => {
+    if (!defterBody) return;
+    defterBody.textContent = '';
+    if (activeDefterTab === 'notes') {
+      if (!defter.notes.length) {
+        const p = document.createElement('p');
+        p.className = 'defter-empty';
+        p.textContent = 'Henüz kayıtlı bir tefekkür yanıtınız yok. “Günün sorusu” kartının altındaki kutuya yazıp Deftere kaydet diyebilirsiniz.';
+        defterBody.appendChild(p);
+        return;
+      }
+      defter.notes.forEach((entry) => {
+        const card = document.createElement('article');
+        card.className = 'defter-item';
+        const q = document.createElement('p');
+        q.className = 'defter-item__q';
+        q.textContent = entry.question;
+        const body = document.createElement('p');
+        body.className = 'defter-item__body';
+        body.textContent = entry.answer;
+        const foot = document.createElement('div');
+        foot.className = 'defter-item__foot';
+        const date = document.createElement('span');
+        date.textContent = entry.dateTr || '';
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'defter-del';
+        del.textContent = 'Sil';
+        del.setAttribute('aria-label', 'Bu tefekkür notunu sil');
+        del.addEventListener('click', () => {
+          defter.notes = defter.notes.filter((x) => x.id !== entry.id);
+          if (!saveDefter()) { if (defterStatus) defterStatus.textContent = 'Kayıt silinemedi. Tarayıcı depolamasını kontrol edin.'; return; }
+          syncDefterCounters();
+          renderDefterBody();
+          if (defterStatus) defterStatus.textContent = 'Not silindi.';
+        });
+        foot.append(date, del);
+        card.append(q, body, foot);
+        defterBody.appendChild(card);
+      });
+      return;
+    }
+
+    if (!defter.favorites.length) {
+      const p = document.createElement('p');
+      p.className = 'defter-empty';
+      p.textContent = 'Henüz favori aforizma eklemediniz. “Günün aforizması” kutusundaki Favorilere ekle düğmesine tıklayarak burada biriktirebilirsiniz.';
+      defterBody.appendChild(p);
+      return;
+    }
+    defter.favorites.forEach((fav) => {
+      const card = document.createElement('article');
+      card.className = 'defter-item';
+      const qt = document.createElement('p');
+      qt.className = 'defter-item__quote';
+      qt.textContent = `“${fav.quote}”`;
+      const meta = document.createElement('p');
+      meta.className = 'defter-item__q';
+      meta.textContent = `Kaynak: ${fav.article || 'Yazı Atlası'}`;
+      const foot = document.createElement('div');
+      foot.className = 'defter-item__foot';
+      const date = document.createElement('span');
+      date.textContent = fav.dateTr || '';
+      const actions = document.createElement('div');
+      actions.className = 'defter-item__actions';
+      if (/^https:\/\/(yazi-atlasi\.ozgurkok\.chatgpt\.site|atlas\.ustbilinc\.com)\//.test(fav.url || '')) {
+        const a = document.createElement('a');
+        a.className = 'link';
+        a.href = fav.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = 'Kaynağa git';
+        actions.appendChild(a);
+      }
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'defter-del';
+      del.textContent = 'Kaldır';
+      del.setAttribute('aria-label', 'Favorilerden kaldır');
+      del.addEventListener('click', () => {
+        defter.favorites = defter.favorites.filter((x) => x.quote !== fav.quote);
+        if (!saveDefter()) { if (defterStatus) defterStatus.textContent = 'Kayıt silinemedi. Tarayıcı depolamasını kontrol edin.'; return; }
+        syncDefterCounters();
+        renderDefterBody();
+        if (defterStatus) defterStatus.textContent = 'Favorilerden kaldırıldı.';
+      });
+      actions.appendChild(del);
+      foot.append(date, actions);
+      card.append(qt, meta, foot);
+      defterBody.appendChild(card);
+    });
+  };
+
+  const resetClearArm = () => {
+    clearArmed = false;
+    if (clearArmedTimer) { clearTimeout(clearArmedTimer); clearArmedTimer = 0; }
+    if (defterClearAll) defterClearAll.textContent = 'Tümünü sil';
+  };
+
+  const openDefter = (preferredTab) => {
+    if (!defterBackdrop || !defterDrawer) return;
+    if (preferredTab) activeDefterTab = preferredTab;
+    defterTabs.forEach((b) => b.setAttribute('aria-pressed', b.dataset.defterTab === activeDefterTab ? 'true' : 'false'));
+    lastFocused = document.activeElement;
+    resetClearArm();
+    if (defterStatus) defterStatus.textContent = '';
+    syncDefterCounters();
+    renderDefterBody();
+    defterBackdrop.hidden = false;
+    document.body.classList.add('defter-locked');
+    (defterClose || defterDrawer).focus();
+  };
+
+  const closeDefter = () => {
+    if (!defterBackdrop || defterBackdrop.hidden) return;
+    defterBackdrop.hidden = true;
+    document.body.classList.remove('defter-locked');
+    resetClearArm();
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      try { lastFocused.focus(); } catch {}
+    }
+    lastFocused = null;
+  };
+
+  document.querySelectorAll('[data-defter-open]').forEach((btn) => {
+    btn.addEventListener('click', () => openDefter());
+  });
+  if (defterClose) defterClose.addEventListener('click', closeDefter);
+  if (defterBackdrop) {
+    defterBackdrop.addEventListener('click', (e) => {
+      if (e.target === defterBackdrop) closeDefter();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (!defterBackdrop || defterBackdrop.hidden) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeDefter();
+      return;
+    }
+    if (e.key === 'Tab' && defterDrawer) {
+      const focusables = [...defterDrawer.querySelectorAll('a[href], button:not([disabled]), textarea, input, [tabindex]:not([tabindex="-1"])')]
+        .filter((el) => el.offsetParent !== null);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === defterDrawer)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  });
+  defterTabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeDefterTab = btn.dataset.defterTab || 'notes';
+      defterTabs.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+      renderDefterBody();
+    });
+  });
+
+  if (soruNoteSave && soruNoteInput && soruText) {
+    soruNoteSave.addEventListener('click', () => {
+      const answer = soruNoteInput.value.trim();
+      if (!answer) {
+        if (soruStatus) soruStatus.textContent = 'Lütfen önce kısa bir yanıt yazın.';
+        soruNoteInput.focus();
+        return;
+      }
+      defter.notes.unshift({
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        question: (soruText.textContent || '').trim(),
+        answer,
+        dateTr: todayTr(),
+        createdAt: new Date().toISOString(),
+      });
+      if (!saveDefter()) {
+        if (soruStatus) soruStatus.textContent = 'Kaydedilemedi. Yanıtınız kutuda duruyor. Tarayıcı depolamasını kontrol edin.';
+        return;
+      }
+      drafts.delete(soruIdx);
+      soruNoteInput.value = '';
+      syncDefterCounters();
+      if (soruStatus) soruStatus.textContent = 'Deftere kaydedildi.';
+    });
+  }
+
+  if (afFav) {
+    afFav.addEventListener('click', () => {
+      const item = aforizmalar[afIdx];
+      if (!item) return;
+      if (isAfFavorited(item)) {
+        defter.favorites = defter.favorites.filter((f) => f.quote !== item.quote);
+        if (afStatus) afStatus.textContent = 'Favorilerden kaldırıldı.';
+      } else {
+        defter.favorites.unshift({
+          quote: item.quote,
+          article: item.article || 'Yazı Atlası',
+          url: item.url || '',
+          dateTr: todayTr(),
+          createdAt: new Date().toISOString(),
+        });
+        if (afStatus) afStatus.textContent = 'Favorilere eklendi.';
+      }
+      if (!saveDefter() && afStatus) afStatus.textContent = 'Favori değişikliği kaydedilemedi.';
+      syncDefterCounters();
+    });
+  }
+
+  const downloadBlob = (content, mime, filename) => {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+  };
+  if (defterExportTxt) {
+    defterExportTxt.addEventListener('click', () => {
+      const stamp = new Date().toISOString().slice(0, 10);
+      const lines = ['Mustafa Özgür Kök — Tefekkür Defterim', `Dışa aktarma tarihi: ${todayTr()}`, ''];
+      lines.push(`=== Tefekkür Notlarım (${defter.notes.length}) ===`);
+      if (!defter.notes.length) lines.push('(Kayıt yok)');
+      defter.notes.forEach((n, i) => {
+        lines.push(`${i + 1}. [${n.dateTr || ''}] ${n.question}`);
+        lines.push(`   Yanıt: ${n.answer}`);
+        lines.push('');
+      });
+      lines.push(`=== Favori Aforizmalar (${defter.favorites.length}) ===`);
+      if (!defter.favorites.length) lines.push('(Kayıt yok)');
+      defter.favorites.forEach((f, i) => {
+        lines.push(`${i + 1}. “${f.quote}”`);
+        lines.push(`   Kaynak: ${f.article || 'Yazı Atlası'}${f.url ? ` (${f.url})` : ''}`);
+        lines.push('');
+      });
+      downloadBlob(lines.join('\n'), 'text/plain;charset=utf-8', `tefekkur-defterim-${stamp}.txt`);
+      if (defterStatus) defterStatus.textContent = 'Metin dosyası indirildi.';
+    });
+  }
+  if (defterExportJson) {
+    defterExportJson.addEventListener('click', () => {
+      const stamp = new Date().toISOString().slice(0, 10);
+      const payload = { exportedAt: new Date().toISOString(), source: 'https://portal.ustbilinc.com/', ...defter };
+      downloadBlob(`${JSON.stringify(payload, null, 2)}\n`, 'application/json;charset=utf-8', `tefekkur-defterim-${stamp}.json`);
+      if (defterStatus) defterStatus.textContent = 'JSON dosyası indirildi.';
+    });
+  }
+  if (defterClearAll) {
+    defterClearAll.addEventListener('click', () => {
+      if (!defter.notes.length && !defter.favorites.length) {
+        if (defterStatus) defterStatus.textContent = 'Silinecek kayıt yok.';
+        return;
+      }
+      if (!clearArmed) {
+        clearArmed = true;
+        defterClearAll.textContent = 'Emin misiniz? Tekrar tıklayın';
+        clearArmedTimer = setTimeout(resetClearArm, 4000);
+        return;
+      }
+      resetClearArm();
+      defter = { notes: [], favorites: [] };
+      if (!saveDefter()) { if (defterStatus) defterStatus.textContent = 'Kayıt silinemedi. Tarayıcı depolamasını kontrol edin.'; return; }
+      syncDefterCounters();
+      renderDefterBody();
+      if (defterStatus) defterStatus.textContent = 'Tüm kayıtlar silindi.';
+    });
+  }
+
+  syncDefterCounters();
+
+  if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.protocol === 'http:')) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+  }
 })();
 </script>
 <script>(()=> {
-const field=document.getElementById('eser-ara');
-const fold=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i').trim();
-const rows=Array.from(document.querySelectorAll('#yayin-dizini li'),li=>{
- const title=li.querySelector('strong').textContent;
- li.querySelectorAll('a').forEach(a=>a.setAttribute('aria-label',a.textContent+' · '+title));
- return [li,fold(title)];
+const INITIAL_LIMIT = 10;
+const field = document.getElementById('eser-ara');
+const moreBtn = document.getElementById('eser-more');
+const countEl = document.getElementById('eser-sayi');
+let showAll = false;
+const fold = s => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('ı', 'i').trim();
+const rows = Array.from(document.querySelectorAll('#yayin-dizini li'), li => {
+  const title = li.querySelector('strong').textContent;
+  li.querySelectorAll('a').forEach(a => a.setAttribute('aria-label', a.textContent + ' · ' + title));
+  return [li, fold(title)];
 });
-const filter=()=>{
- const q=fold(field.value);
- let n=0;
- for(const [li,title] of rows){li.hidden=!title.includes(q);if(!li.hidden)n++}
- document.getElementById('eser-sayi').textContent=n?n+' yazı':'Sonuç bulunamadı. Daha kısa bir sözcük deneyin.';
+const filter = () => {
+  const q = fold(field.value);
+  let n = 0;
+  if (q) {
+    for (const [li, title] of rows) {
+      li.hidden = !title.includes(q);
+      if (!li.hidden) n++;
+    }
+    if (moreBtn) moreBtn.hidden = true;
+    countEl.textContent = n ? n + ' yazı eşleşti' : 'Sonuç bulunamadı. Daha kısa bir sözcük deneyin.';
+    return;
+  }
+  const limit = (!showAll && rows.length > INITIAL_LIMIT) ? INITIAL_LIMIT : rows.length;
+  rows.forEach(([li], idx) => {
+    li.hidden = idx >= limit;
+  });
+  if (moreBtn) {
+    if (rows.length > INITIAL_LIMIT) {
+      moreBtn.hidden = false;
+      moreBtn.textContent = showAll
+        ? `Daha az göster (ilk ${INITIAL_LIMIT})`
+        : `Tüm ${rows.length} yazıyı göster (${rows.length - INITIAL_LIMIT} daha)`;
+    } else {
+      moreBtn.hidden = true;
+    }
+  }
+  countEl.textContent = (!showAll && rows.length > INITIAL_LIMIT)
+    ? `${rows.length} yazı (ilk ${INITIAL_LIMIT} gösteriliyor)`
+    : `${rows.length} yazı`;
 };
-field.addEventListener('input',filter);
+field.addEventListener('input', filter);
+if (moreBtn) {
+  moreBtn.addEventListener('click', () => {
+    showAll = !showAll;
+    filter();
+  });
+}
 filter();
 })();</script>
 </body>

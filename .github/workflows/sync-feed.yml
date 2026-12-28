@@ -1,8 +1,8 @@
-name: Sync Üstbilinç, Yazı Atlası & YouTube
+name: Sync Üst Bilinç, Yazı Atlası & YouTube
 
 on:
   schedule:
-    - cron: '0 6 */2 * *'
+    - cron: '17 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,22 +11,27 @@ permissions:
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 8
+    concurrency: portal-daily-sync
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch Üstbilinç, Yazı Atlası and YouTube feeds
+      - name: Fetch Üst Bilinç, Yazı Atlası and YouTube feeds
         run: node scripts/sync-feed.mjs
+      - name: Verify generated site files
+        run: node scripts/verify-site.mjs
       - name: Commit updated content if changed
         id: commit
         run: |
-          if [ -n "$(git status --porcelain assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json assets/data/search-index.json index.html)" ]; then
+          if [ -n "$(git status --porcelain assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json assets/data/search-index.json index.html sitemap.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json assets/data/search-index.json index.html
-            git commit -m "Otomatik 2 gunluk senkronizasyon: Ustbilinc, Yazi Atlasi ve YouTube"
+            git add assets/data/latest.json assets/data/aphorisms.json assets/data/youtube.json assets/data/search-index.json index.html sitemap.xml
+            git commit -m "Günlük senkronizasyon: Ustbilinc, Yazi Atlasi ve YouTube"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
@@ -36,4 +41,5 @@ jobs:
         if: steps.commit.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

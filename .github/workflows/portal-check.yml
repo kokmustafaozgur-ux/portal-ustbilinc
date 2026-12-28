@@ -1,0 +1,33 @@
+name: Portal ön kontrol
+on:
+  push:
+    branches: ['portal-test/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Kaynak ve senkronizasyon testleri
+        run: |
+          node scripts/verify-site.mjs
+          node --test scripts/test-sync.mjs
+          node scripts/sync-feed.mjs --from-cache
+          git diff --exit-code --stat
+      - name: Telefon ve masaüstü tarayıcı testi
+        run: |
+          npm install --no-save --ignore-scripts --no-package-lock playwright@1.56.1
+          python3 -m http.server 8321 --bind 127.0.0.1 >/tmp/portal-http.log 2>&1 &
+          node scripts/test-browser.mjs
+      - name: Gerçek yayın akışlarını geçici kopyada dene
+        run: |
+          node scripts/sync-feed.mjs
+          node scripts/verify-site.mjs

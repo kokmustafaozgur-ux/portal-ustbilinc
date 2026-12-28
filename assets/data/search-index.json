@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T12:38:02.838Z",
-  "total": 94,
+  "updatedAt": "2026-12-28T18:14:15.782Z",
+  "total": 100,
   "items": [
     {
       "source": "Yazı Atlası",
@@ -554,7 +554,7 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Garip Diyaloglar Sokağı",
       "link": "https://www.ustbilinc.com/post/garip-diyaloglar-sokagi",
       "dateTr": "25 Aralık 2026",
@@ -563,7 +563,7 @@
       "tags": []
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Gecenin Beşi",
       "link": "https://www.ustbilinc.com/post/gecenin-be%C5%9Fi",
       "dateTr": "23 Aralık 2026",
@@ -574,33 +574,33 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Üç Beş Ahlat",
       "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
       "dateTr": "21 Aralık 2026",
-      "category": "Üstbilinç",
+      "category": "Üst Bilinç",
       "summary": "Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…",
       "tags": [
         "ozdeger"
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Saç Telimde Kalan Ben",
       "link": "https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben",
       "dateTr": "16 Aralık 2026",
-      "category": "Üstbilinç",
+      "category": "Üst Bilinç",
       "summary": "Havada kavisler çizerek düşen saç telindeki benler… Bende birikip o saç teliyle benden gidenler. Beslemekten…",
       "tags": [
         "ozdeger"
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Kucakla",
       "link": "https://www.ustbilinc.com/post/kucakla",
       "dateTr": "14 Aralık 2026",
-      "category": "Üstbilinç",
+      "category": "Üst Bilinç",
       "summary": "Çocuklarımıza sarılmak neden önemli? Sarılmadığımız bir çocuk kendini itilmiş hissedebilir, sanırım. Çünkü sarılmak…",
       "tags": [
         "ozdeger",
@@ -608,11 +608,11 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Anlatılanların Sorgusu",
       "link": "https://www.ustbilinc.com/post/anlat%C4%B1lanlar%C4%B1n-sorgusu",
       "dateTr": "13 Aralık 2026",
-      "category": "Üstbilinç",
+      "category": "Üst Bilinç",
       "summary": "Söyleyenin samimiyeti, söylediğinin doğruluğunu ne kadar gösterir? Delil, deneyim ve ilk kabuller üzerine bir deneme.",
       "tags": [
         "ozdeger",
@@ -621,7 +621,7 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Henüz Yapım Aşamasındayım",
       "link": "https://www.ustbilinc.com/post/hen%C3%BCz-yap%C4%B1m-a%C5%9Famas%C4%B1nday%C4%B1m",
       "dateTr": "11 Aralık 2026",
@@ -633,18 +633,18 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Önyargı",
       "link": "https://www.ustbilinc.com/post/%C3%B6nyarg%C4%B1",
       "dateTr": "6 Aralık 2026",
-      "category": "Üstbilinç",
+      "category": "Üst Bilinç",
       "summary": "Bir adam parmağını havada gezdiriyor. Önyargı, gördüğümüz bir harekete ne kadar çabuk anlam verdiğimizi sorgulayan…",
       "tags": [
         "felsefe"
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "300 Ispartalı",
       "link": "https://www.ustbilinc.com/post/300-ispartali",
       "dateTr": "3 Aralık 2026",
@@ -656,7 +656,7 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Yer İtimi",
       "link": "https://www.ustbilinc.com/post/yer-itimi",
       "dateTr": "30 Kasım 2026",
@@ -668,7 +668,7 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "Düzen",
       "link": "https://www.ustbilinc.com/post/duzen",
       "dateTr": "28 Kasım 2026",
@@ -680,7 +680,7 @@
       ]
     },
     {
-      "source": "Üstbilinç",
+      "source": "Üst Bilinç",
       "title": "İçin Huzur Bulmadıkça",
       "link": "https://www.ustbilinc.com/post/icin-huzur-bulmadikca",
       "dateTr": "27 Kasım 2026",
@@ -987,12 +987,81 @@
       ]
     },
     {
-      "source": "Aforizma",
-      "title": "[object Object]",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=bitsin-bu-cile&bolum=aphorisms",
+      "source": "Hayat ve Düşünce",
+      "title": "Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı & Hikâye)",
+      "fullTitle": "Yer İtimi — İplerin Şehrinde Bir Masal (Orijinal Şarkı & Hikâye)",
+      "ytId": "BMoGeFlV6zw",
+      "link": "https://www.youtube.com/watch?v=BMoGeFlV6zw",
       "dateTr": "",
-      "category": "Kaynak: Bitsin Bu Çile",
-      "summary": "",
+      "category": "Video Anlatı",
+      "summary": "Yer İtimi",
+      "tags": [
+        "siir",
+        "muzik"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?",
+      "fullTitle": "Düzen | Zararını Bildiğimiz Bir Hayata Neden Tutunuruz?",
+      "ytId": "uSgyl_zKqSA",
+      "link": "https://www.youtube.com/watch?v=uSgyl_zKqSA",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Düzen",
+      "tags": [
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
+      "fullTitle": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
+      "ytId": "miANpe7zrhA",
+      "link": "https://www.youtube.com/watch?v=miANpe7zrhA",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Parçalanmışlık",
+      "tags": [
+        "sinirlar",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "İki Ben Arasında | Kendimizi Anlatırken Birbirimizi Duyuyor muyuz? | Mustafa Özgür Kök",
+      "fullTitle": "İki Ben Arasında | Kendimizi Anlatırken Birbirimizi Duyuyor muyuz? | Mustafa Özgür Kök",
+      "ytId": "iCDu_3ScBPQ",
+      "link": "https://www.youtube.com/watch?v=iCDu_3ScBPQ",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "İki Ben Arasında",
+      "tags": [
+        "sinirlar",
+        "ozdeger",
+        "iliskiler"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Sözün Altındaki İsim | Kendi Sözünü Söylemek Neden Zor?",
+      "fullTitle": "Sözün Altındaki İsim | Kendi Sözünü Söylemek Neden Zor?",
+      "ytId": "ULo2e9R5Rik",
+      "link": "https://www.youtube.com/watch?v=ULo2e9R5Rik",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Sözün Altındaki İsim",
+      "tags": []
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Bazen Gözümüzün Önündekini Görmeyiz | İz Sürücü",
+      "fullTitle": "Bazen Gözümüzün Önündekini Görmeyiz | İz Sürücü",
+      "ytId": "O77zlBmM5ds",
+      "link": "https://www.youtube.com/watch?v=O77zlBmM5ds",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "İz Sürücü",
       "tags": []
     },
     {
@@ -1179,6 +1248,17 @@
     {
       "source": "Aforizma",
       "title": "Hükmü çoktan vermiştim. Soruyu sonra sordum.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Önyargı",
+      "summary": "",
+      "tags": [
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Aklıma çabuk gelmişti. Doğru olduğuna da çabuk inandım.",
       "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=onyargi&bolum=aphorisms",
       "dateTr": "",
       "category": "Kaynak: Önyargı",
