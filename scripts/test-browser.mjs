@@ -90,7 +90,7 @@ try {
       };
     });
     console.log('credits',width,height,geometry);
-    assert.ok(geometry.gap >= 24 && geometry.imageHeight >= 140 && geometry.overflow <= 1 && geometry.bottom >= 0);
+    assert.ok(geometry.gap >= 24 && geometry.gap <= 65 && geometry.imageHeight >= 140 && geometry.overflow <= 1 && geometry.bottom >= 0);
   }
   assert.deepEqual(failures,[]);
 } finally { await browser.close(); }
