@@ -67,4 +67,30 @@ try {
     console.log(width+'px OK');
     await ctx.close();
   }
+  const credits = await browser.newPage({reducedMotion:'reduce'});
+  const failures = [];
+  credits.on('pageerror', e => failures.push(e.message));
+  credits.on('response', r => { if (r.url().startsWith(url) && r.status() >= 400) failures.push(r.url()); });
+  await credits.goto(url+'credits.html');
+  for (const [width,height] of [[1280,800],[1280,650],[1440,900],[1024,768],[768,1024],[390,844],[360,740]]) {
+    await credits.setViewportSize({width,height});
+    await credits.locator('footer .close__media').scrollIntoViewIfNeeded();
+    const geometry = await credits.evaluate(async () => {
+      const image = document.querySelector('footer .close__media img');
+      await image.decode();
+      await document.fonts.ready;
+      const box = selector => document.querySelector(selector).getBoundingClientRect();
+      const links = box('footer .closing__links');
+      const photo = image.getBoundingClientRect();
+      return {
+        gap: Math.round(links.top-photo.bottom),
+        imageHeight: Math.round(photo.height),
+        overflow: document.documentElement.scrollWidth - innerWidth,
+        bottom: Math.round(box('footer').bottom-links.bottom),
+      };
+    });
+    console.log('credits',width,height,geometry);
+    assert.ok(geometry.gap >= 24 && geometry.imageHeight >= 140 && geometry.overflow <= 1 && geometry.bottom >= 0);
+  }
+  assert.deepEqual(failures,[]);
 } finally { await browser.close(); }

@@ -102,6 +102,25 @@ html[data-buttons="tonal"] .btn--secondary:hover {
   #yazilar .rows > li { padding-block: var(--s-3); }
   #yazilar .rows + .rows > li:first-child { padding-top: var(--s-3); border-top: 1px solid var(--line); }
 }
+/* Let the credits footer grow with its heading and navigation. */
+footer#contact.closing { height: auto; }
+footer#contact.closing > .wrap {
+  height: auto;
+  grid-template-rows: auto auto;
+  row-gap: clamp(32px, 4vw, 64px);
+}
+footer#contact .closing__cta > .close__media {
+  flex: none;
+  height: clamp(156px, 22vw, 360px);
+}
+footer#contact .close__media > picture,
+footer#contact .close__media > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
