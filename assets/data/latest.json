@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-27T12:38:02.838Z",
+  "updatedAt": "2026-12-31T14:36:44.708Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Çekiyorum Anlayacağın",
+      "link": "https://www.ustbilinc.com/post/cekiyorum-anlayacagin",
+      "category": "Yaşam ve Felsefe",
+      "pubDate": "Thu, 31 Dec 2026 12:20:19 GMT",
+      "dateTr": "31 Aralık 2026",
+      "summary": "Hep beni mi bulur? Anlamadım gitti. Sanki biri bir mıknatıs unutmuş üstümde. Nerede sorun var, nerede sıkıntı var…"
+    },
     {
       "title": "Garip Diyaloglar Sokağı",
       "link": "https://www.ustbilinc.com/post/garip-diyaloglar-sokagi",
@@ -26,17 +34,18 @@
       "pubDate": "Mon, 21 Dec 2026 17:47:39 GMT",
       "dateTr": "21 Aralık 2026",
       "summary": "Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…"
-    },
-    {
-      "title": "Saç Telimde Kalan Ben",
-      "link": "https://www.ustbilinc.com/post/sa%C3%A7-telimde-kalan-ben",
-      "category": "Üst Bilinç",
-      "pubDate": "Wed, 16 Dec 2026 13:46:01 GMT",
-      "dateTr": "16 Aralık 2026",
-      "summary": "Havada kavisler çizerek düşen saç telindeki benler… Bende birikip o saç teliyle benden gidenler. Beslemekten…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "cekiyorum-anlayacagin",
+      "title": "Çekiyorum Anlayacağın",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin",
+      "category": "Mizahi ve felsefi deneme · Felsefe · Maneviyat · Psikoloji",
+      "dateTr": "31 Aralık 2026",
+      "summary": "Tam sırası gelince banko kapanan bir adamın şikâyetlerini dinliyoruz. Bir süre sonra adamın hesabı değişiyor. Kendi…",
+      "quote": "Tam sırası gelince banko kapanıyor. Şanssızlığına gülen adam, kendi payını tartarken bir de terazinin öteki kefesine bakıyor."
+    },
     {
       "slug": "bitsin-bu-cile",
       "title": "Bitsin Bu Çile",
@@ -63,15 +72,6 @@
       "dateTr": "23 Aralık 2026",
       "summary": "Şiir, kara sevdanın rengini sorarak açılır. Umutlar karanlıkta, hayaller gölgededir. Gecenin beşinde hâlâ ayakta…",
       "quote": "Gecenin beşi kadar sakindir her şey."
-    },
-    {
-      "slug": "uc-bes-ahlat",
-      "title": "Üç Beş Ahlat",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat",
-      "category": "Öyküsel deneme · Toplum · Felsefe",
-      "dateTr": "21 Aralık 2026",
-      "summary": "Susamış bir yolcuya üç beş ahlat uzatılır. Patikalar boyunca hatırlanan selamlar ve ikramlar, anlatıcıyı bir soruya…",
-      "quote": "İnsanın insana el verdiği yerlerdi küçük hayatlar."
     }
   ]
 }

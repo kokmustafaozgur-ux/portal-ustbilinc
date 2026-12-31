@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:38:02.838Z",
+  "updatedAt": "2026-12-31T14:36:44.708Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
@@ -42,6 +42,15 @@
   ],
   "main": [
     {
+      "id": "zHjcGkf5xX4",
+      "title": "Hep Beni mi Bulur? Şanssızlık mı, Kader mi? | Çekiyorum Anlayacağın",
+      "shortTitle": "Hep Beni mi Bulur? Şanssızlık mı, Kad…",
+      "published": "2026-12-31T12:13:07+00:00",
+      "dateTr": "31 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=zHjcGkf5xX4",
+      "summary": "Şanssızlık dediğin şeyin de bir saati var galiba. Tam sıra bana gelince öğle paydosu başlıyor. Şemsiye…"
+    },
+    {
       "id": "ngJltDSCNIg",
       "title": "Dileği Kabul Oldu, Kâbusu Başladı! 😳 #shorts",
       "shortTitle": "Dileği Kabul Oldu, Kâbusu Başladı! 😳…",
@@ -67,15 +76,6 @@
       "dateTr": "25 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
       "summary": "Hayat ve Düşünce kanalından güncel anlatı."
-    },
-    {
-      "id": "Et5meP6Uf9s",
-      "title": "Garip Diyaloglar Sokağı 2. alternatif görsel tasarımı",
-      "shortTitle": "Garip Diyaloglar Sokağı 2. alternatif…",
-      "published": "2026-12-25T09:10:59+00:00",
-      "dateTr": "25 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=Et5meP6Uf9s",
-      "summary": "Garip Diyaloglar Sokağı | Üç Sesli Radyo Oyunu • Mustafa Özgür Kök “Burada mı aradınız?” “Burada…"
     }
   ]
 }

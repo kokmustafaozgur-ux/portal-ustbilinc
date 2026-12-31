@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29T15:04:45.487Z",
-  "total": 100,
+  "updatedAt": "2026-12-31T14:36:44.708Z",
+  "total": 103,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Çekiyorum Anlayacağın",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin",
+      "dateTr": "31 Aralık 2026",
+      "category": "Mizahi ve felsefi deneme · Felsefe · Maneviyat · Psikoloji",
+      "summary": "Tam sırası gelince banko kapanan bir adamın şikâyetlerini dinliyoruz. Bir süre sonra adamın hesabı değişiyor. Kendi…",
+      "tags": [
+        "felsefe"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Bitsin Bu Çile",
@@ -555,6 +566,17 @@
     },
     {
       "source": "Üst Bilinç",
+      "title": "Çekiyorum Anlayacağın",
+      "link": "https://www.ustbilinc.com/post/cekiyorum-anlayacagin",
+      "dateTr": "31 Aralık 2026",
+      "category": "Yaşam ve Felsefe",
+      "summary": "Hep beni mi bulur? Anlamadım gitti. Sanki biri bir mıknatıs unutmuş üstümde. Nerede sorun var, nerede sıkıntı var…",
+      "tags": [
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Üst Bilinç",
       "title": "Garip Diyaloglar Sokağı",
       "link": "https://www.ustbilinc.com/post/garip-diyaloglar-sokagi",
       "dateTr": "25 Aralık 2026",
@@ -677,19 +699,6 @@
       "tags": [
         "sinirlar",
         "felsefe"
-      ]
-    },
-    {
-      "source": "Üst Bilinç",
-      "title": "İçin Huzur Bulmadıkça",
-      "link": "https://www.ustbilinc.com/post/icin-huzur-bulmadikca",
-      "dateTr": "27 Kasım 2026",
-      "category": "Basit Yazılar",
-      "summary": "Mustafa Özgür Kök’ün iç huzur üzerine şiiri. İçte kopan fırtına, söylenemeyen sözler, uzaklaşan umut ve açılmayı…",
-      "tags": [
-        "huzur",
-        "sinirlar",
-        "siir"
       ]
     },
     {
@@ -845,6 +854,17 @@
     },
     {
       "source": "Hayat ve Düşünce",
+      "title": "Hep Beni mi Bulur? Şanssızlık mı, Kad…",
+      "fullTitle": "Hep Beni mi Bulur? Şanssızlık mı, Kader mi? | Çekiyorum Anlayacağın",
+      "link": "https://www.youtube.com/watch?v=zHjcGkf5xX4",
+      "ytId": "zHjcGkf5xX4",
+      "dateTr": "31 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Şanssızlık dediğin şeyin de bir saati var galiba. Tam sıra bana gelince öğle paydosu başlıyor. Şemsiye…",
+      "tags": []
+    },
+    {
+      "source": "Hayat ve Düşünce",
       "title": "Dileği Kabul Oldu, Kâbusu Başladı! 😳…",
       "fullTitle": "Dileği Kabul Oldu, Kâbusu Başladı! 😳 #shorts",
       "link": "https://www.youtube.com/watch?v=ngJltDSCNIg",
@@ -973,16 +993,28 @@
       ]
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Ben de Öyle",
-      "fullTitle": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı ve Klip",
-      "link": "https://www.youtube.com/watch?v=VNcEWWqEIEc",
-      "ytId": "VNcEWWqEIEc",
-      "dateTr": "4 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Herkes aynı cevabı verirken sen ne diyecektin? “Ben de Öyle”, Mustafa Özgür Kök’ün “300 Ispartalı”…",
+      "source": "Üst Bilinç",
+      "title": "İçin Huzur Bulmadıkça",
+      "link": "https://www.ustbilinc.com/post/icin-huzur-bulmadikca",
+      "dateTr": "27 Kasım 2026",
+      "category": "Basit Yazılar",
+      "summary": "Mustafa Özgür Kök’ün iç huzur üzerine şiiri. İçte kopan fırtına, söylenemeyen sözler, uzaklaşan umut ve açılmayı…",
       "tags": [
+        "huzur",
         "sinirlar",
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı ve Klip",
+      "fullTitle": "Ben de Öyle | 300 Ispartalı’dan Bir Şarkı ve Klip",
+      "ytId": "VNcEWWqEIEc",
+      "link": "https://www.youtube.com/watch?v=VNcEWWqEIEc",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "300 Ispartalı",
+      "tags": [
         "muzik"
       ]
     },
@@ -1062,6 +1094,42 @@
       "dateTr": "",
       "category": "Video Anlatı",
       "summary": "İz Sürücü",
+      "tags": []
+    },
+    {
+      "source": "Aforizma",
+      "title": "Hep beni mi bulur?",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Çekiyorum Anlayacağın",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "source": "Aforizma",
+      "title": "İşte o bankonun önünde duran adam hep benim.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Çekiyorum Anlayacağın",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "source": "Aforizma",
+      "title": "Döviz alırım, düşer. Ülke kazanır, ben kaybederim.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Çekiyorum Anlayacağın",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "source": "Aforizma",
+      "title": "Ben su birikmiş çukurun yanına gelmeden oradan araba bile geçmez.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=cekiyorum-anlayacagin&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Çekiyorum Anlayacağın",
+      "summary": "",
       "tags": []
     },
     {
@@ -1197,49 +1265,6 @@
       "category": "Kaynak: Üç Beş Ahlat",
       "summary": "",
       "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Yollar giderdi de araçlar geçmezdi her istikamete.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Üç Beş Ahlat",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "İnsanın insana el verdiği yerlerdi küçük hayatlar.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Üç Beş Ahlat",
-      "summary": "",
-      "tags": [
-        "iliskiler",
-        "felsefe"
-      ]
-    },
-    {
-      "source": "Aforizma",
-      "title": "Havada kavisler çizerek düşen saç telindeki benler…",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Saç Telimde Kalan Ben",
-      "summary": "",
-      "tags": [
-        "ozdeger"
-      ]
-    },
-    {
-      "source": "Aforizma",
-      "title": "Bende birikip o saç teliyle benden gidenler.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=sac-telimde-kalan-ben&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Saç Telimde Kalan Ben",
-      "summary": "",
-      "tags": [
-        "ozdeger"
-      ]
     }
   ]
 }
