@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-31T14:36:44.708Z",
+  "updatedAt": "2027-01-01T15:00:01.913Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Herkese ve Kendime",
+      "link": "https://www.ustbilinc.com/post/herkese-ve-kendime",
+      "category": "Yaşam ve Felsefe",
+      "pubDate": "Fri, 01 Jan 2027 08:19:49 GMT",
+      "dateTr": "1 Ocak 2027",
+      "summary": "Güvenebileceğimiz insanları arayıp duruyoruz. Peki, bize güvenebilirler mi?"
+    },
     {
       "title": "Çekiyorum Anlayacağın",
       "link": "https://www.ustbilinc.com/post/cekiyorum-anlayacagin",
@@ -26,17 +34,18 @@
       "pubDate": "Wed, 23 Dec 2026 16:43:12 GMT",
       "dateTr": "23 Aralık 2026",
       "summary": "Kara sevdalar neden karadır, bilir misin?"
-    },
-    {
-      "title": "Üç Beş Ahlat",
-      "link": "https://www.ustbilinc.com/post/%C3%BC%C3%A7-be%C5%9F-ahlat",
-      "category": "Üst Bilinç",
-      "pubDate": "Mon, 21 Dec 2026 17:47:39 GMT",
-      "dateTr": "21 Aralık 2026",
-      "summary": "Buruş buruş, nasırlı elleriyle uzattı. Karadeniz gibi sarp ve engebeli yüzünde bir gülümseme… — Buyur yavrum, yoldan…"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "herkese-ve-kendime",
+      "title": "Herkese ve Kendime",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime",
+      "category": "Eleştirel deneme · Yaşam ve Felsefe · Birey ve toplum",
+      "dateTr": "31 Aralık 2026",
+      "summary": "Birinin yalan söylediğinden kuşkulanan insan, haklı çıkınca kimi kaybeder? Anlatıcı önce inanmak istediği insanları…",
+      "quote": "Güvenebileceğimiz insanları arayıp duruyoruz. Peki, bize güvenebilirler mi?"
+    },
     {
       "slug": "cekiyorum-anlayacagin",
       "title": "Çekiyorum Anlayacağın",
@@ -63,15 +72,6 @@
       "dateTr": "25 Aralık 2026",
       "summary": "Yavru kedileri korumak için köpekli bir gence seslenen anlatıcı, bisikletli bir kadın yanlarında durunca susup…",
       "quote": "Her yerin garibi bir garip oluyormuş."
-    },
-    {
-      "slug": "gecenin-besi",
-      "title": "Gecenin Beşi",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi",
-      "category": "Şiir · İlişkiler · Psikoloji",
-      "dateTr": "23 Aralık 2026",
-      "summary": "Şiir, kara sevdanın rengini sorarak açılır. Umutlar karanlıkta, hayaller gölgededir. Gecenin beşinde hâlâ ayakta…",
-      "quote": "Gecenin beşi kadar sakindir her şey."
     }
   ]
 }

@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-31T14:36:44.708Z",
+  "updatedAt": "2027-01-01T15:00:01.913Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "C3-zwvO5etg",
+      "title": "Duygusal farkındalık eğitimi yapan müzik kanalı",
+      "shortTitle": "Duygusal farkındalık eğitimi yapan mü…",
+      "published": "2027-01-01T08:47:00+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=C3-zwvO5etg",
+      "summary": "Sana inanmak için kendime yalan söyledim. Sen bir kere söyledin, ben her gün tekrarladım. İnsanın…"
+    },
     {
       "id": "B-Rl3wT6ikQ",
       "title": "Çocuğunuzu Seviyor musunuz, Sevildiğini Hissediyor mu?",
@@ -29,53 +38,44 @@
       "dateTr": "8 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=qlOTl4w487M",
       "summary": "Başkalarının yükünü ya da utancını ne zaman kendi omzunuzdan indirdiniz? — her satır üzerine birlikte…"
-    },
-    {
-      "id": "3ckIdu0kIPw",
-      "title": "Ne Gördüm, Ne Sandım? | Önyargı Üzerine Türkçe Şarkı",
-      "shortTitle": "Ne Gördüm, Ne Sandım?",
-      "published": "2026-12-06T07:53:55+00:00",
-      "dateTr": "6 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=3ckIdu0kIPw",
-      "summary": "Bu kanal, psikoloji ve kişisel gelişim konularını müzik, söz ve duygusal anlatımlarla aktaran bir…"
     }
   ],
   "main": [
     {
-      "id": "zHjcGkf5xX4",
-      "title": "Hep Beni mi Bulur? Şanssızlık mı, Kader mi? | Çekiyorum Anlayacağın",
-      "shortTitle": "Hep Beni mi Bulur? Şanssızlık mı, Kad…",
-      "published": "2026-12-31T12:13:07+00:00",
-      "dateTr": "31 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=zHjcGkf5xX4",
-      "summary": "Şanssızlık dediğin şeyin de bir saati var galiba. Tam sıra bana gelince öğle paydosu başlıyor. Şemsiye…"
+      "id": "yQN95O0Iawo",
+      "title": "Kime inansam kendini yalanlıyor… Peki ya bana inananlar?",
+      "shortTitle": "Kime inansam kendini yalanlıyor… Peki…",
+      "published": "2027-01-01T13:47:06+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=yQN95O0Iawo",
+      "summary": "Yazının tamamı Düşünce haritası ve aforizmalar"
     },
     {
-      "id": "ngJltDSCNIg",
-      "title": "Dileği Kabul Oldu, Kâbusu Başladı! 😳 #shorts",
-      "shortTitle": "Dileği Kabul Oldu, Kâbusu Başladı! 😳…",
-      "published": "2026-12-26T11:22:01+00:00",
-      "dateTr": "26 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=ngJltDSCNIg",
-      "summary": "Üç kez zamanı durdurmak istedi. Üçüncü dileğinde gözyaşı havada asılı kaldı. Artık hiçbir şey kötüye…"
+      "id": "jjBKuUI2fyo",
+      "title": "İnsanlara Güvenmek Neden Bu Kadar Zorlaştı? | Mustafa Özgür Kök",
+      "shortTitle": "İnsanlara Güvenmek Neden Bu Kadar Zor…",
+      "published": "2027-01-01T08:55:54+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=jjBKuUI2fyo",
+      "summary": "KEŞKE YANILSAYDIM! “Ne yapayım ben haklı çıkıp da? Ben o adama güvenmek istiyorum.” Hani birinden…"
     },
     {
-      "id": "tlJozYR7Esk",
-      "title": "Her Şey Ters Gidiyorsa… | Psikolojik ve Felsefi Hikâye",
-      "shortTitle": "Her Şey Ters Gidiyorsa…",
-      "published": "2026-12-26T08:58:13+00:00",
-      "dateTr": "26 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=tlJozYR7Esk",
-      "summary": "Ters giden şeyler yoktu, her şey tersti. Peki, bir sabah bütün sıkıntılarınızla birlikte zamanı da…"
+      "id": "qejaq5V5UFQ",
+      "title": "Başkaları Şanslı Olsun Diye Ben mi Çamurda Kalıyorum? #Shorts #farkındalık",
+      "shortTitle": "Başkaları Şanslı Olsun Diye Ben mi Ça…",
+      "published": "2027-01-01T08:12:48+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=qejaq5V5UFQ",
+      "summary": "“İyi de amca, başkaları şanslı olsun diye ben mi çamurda kalıyorum?” Selim’in sorusuna hemen cevap…"
     },
     {
-      "id": "nITsdlqzdbE",
-      "title": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
-      "shortTitle": "Garip diyaloglar sokağı - iletişim üz…",
-      "published": "2026-12-25T12:54:01+00:00",
-      "dateTr": "25 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
-      "summary": "Hayat ve Düşünce kanalından güncel anlatı."
+      "id": "bVrOxhWcK2o",
+      "title": "Otobüsü Kaçırdı. Sıradaki Aksiliği Saniyesine Kadar Biliyor! #Shorts",
+      "shortTitle": "Otobüsü Kaçırdı. Sıradaki Aksiliği Sa…",
+      "published": "2027-01-01T08:11:01+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=bVrOxhWcK2o",
+      "summary": "Selim otobüse yetişemedi. Ama birazdan geçecek arabayla buluşmasına tam vaktinde yetişti. 😄 Üç… İki……"
     }
   ]
 }

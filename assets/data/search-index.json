@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-31T14:36:44.708Z",
-  "total": 103,
+  "updatedAt": "2027-01-01T15:00:01.913Z",
+  "total": 109,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Herkese ve Kendime",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime",
+      "dateTr": "31 Aralık 2026",
+      "category": "Eleştirel deneme · Yaşam ve Felsefe · Birey ve toplum",
+      "summary": "Birinin yalan söylediğinden kuşkulanan insan, haklı çıkınca kimi kaybeder? Anlatıcı önce inanmak istediği insanları…",
+      "tags": [
+        "ozdeger",
+        "iliskiler",
+        "felsefe"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Çekiyorum Anlayacağın",
@@ -566,6 +579,19 @@
     },
     {
       "source": "Üst Bilinç",
+      "title": "Herkese ve Kendime",
+      "link": "https://www.ustbilinc.com/post/herkese-ve-kendime",
+      "dateTr": "1 Ocak 2027",
+      "category": "Yaşam ve Felsefe",
+      "summary": "Güvenebileceğimiz insanları arayıp duruyoruz. Peki, bize güvenebilirler mi?",
+      "tags": [
+        "ozdeger",
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Üst Bilinç",
       "title": "Çekiyorum Anlayacağın",
       "link": "https://www.ustbilinc.com/post/cekiyorum-anlayacagin",
       "dateTr": "31 Aralık 2026",
@@ -690,15 +716,17 @@
       ]
     },
     {
-      "source": "Üst Bilinç",
-      "title": "Düzen",
-      "link": "https://www.ustbilinc.com/post/duzen",
-      "dateTr": "28 Kasım 2026",
-      "category": "Yaşam ve Felsefe",
-      "summary": "Mustafa Özgür Kök’ün Düzen denemesi, alıştığımız çarpıklıkları nasıl savunduğumuzu ve sorgulamakla değiştirmek…",
+      "source": "Özgür Ruh Müzik",
+      "title": "Duygusal farkındalık eğitimi yapan mü…",
+      "fullTitle": "Duygusal farkındalık eğitimi yapan müzik kanalı",
+      "link": "https://www.youtube.com/watch?v=C3-zwvO5etg",
+      "ytId": "C3-zwvO5etg",
+      "dateTr": "1 Ocak 2027",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "Sana inanmak için kendime yalan söyledim. Sen bir kere söyledin, ben her gün tekrarladım. İnsanın…",
       "tags": [
-        "sinirlar",
-        "felsefe"
+        "muzik",
+        "iliskiler"
       ]
     },
     {
@@ -837,19 +865,69 @@
       ]
     },
     {
-      "source": "Özgür Ruh Müzik",
-      "title": "İç Dünyanı Korumak Mümkün mü?",
-      "fullTitle": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
-      "link": "https://www.youtube.com/watch?v=-7FkZhqTMmM",
-      "ytId": "-7FkZhqTMmM",
-      "dateTr": "19 Eylül 2026",
-      "category": "Müzik & Sesli Kayıt",
-      "summary": "Dar bir dünyam var. Ben ve dünyamdan oluşan. Dünyamın içine koyduklarım kadar bir alanda yaşıyorum…",
+      "source": "Hayat ve Düşünce",
+      "title": "Kime inansam kendini yalanlıyor… Peki…",
+      "fullTitle": "Kime inansam kendini yalanlıyor… Peki ya bana inananlar?",
+      "link": "https://www.youtube.com/watch?v=yQN95O0Iawo",
+      "ytId": "yQN95O0Iawo",
+      "dateTr": "1 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "Yazının tamamı Düşünce haritası ve aforizmalar",
       "tags": [
-        "muzik",
-        "huzur",
-        "sinirlar",
+        "ozdeger",
         "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "İnsanlara Güvenmek Neden Bu Kadar Zor…",
+      "fullTitle": "İnsanlara Güvenmek Neden Bu Kadar Zorlaştı? | Mustafa Özgür Kök",
+      "link": "https://www.youtube.com/watch?v=jjBKuUI2fyo",
+      "ytId": "jjBKuUI2fyo",
+      "dateTr": "1 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "KEŞKE YANILSAYDIM! “Ne yapayım ben haklı çıkıp da? Ben o adama güvenmek istiyorum.” Hani birinden…",
+      "tags": [
+        "sinirlar",
+        "ozdeger",
+        "iliskiler"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Başkaları Şanslı Olsun Diye Ben mi Ça…",
+      "fullTitle": "Başkaları Şanslı Olsun Diye Ben mi Çamurda Kalıyorum? #Shorts #farkındalık",
+      "link": "https://www.youtube.com/watch?v=qejaq5V5UFQ",
+      "ytId": "qejaq5V5UFQ",
+      "dateTr": "1 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "“İyi de amca, başkaları şanslı olsun diye ben mi çamurda kalıyorum?” Selim’in sorusuna hemen cevap…",
+      "tags": []
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Otobüsü Kaçırdı. Sıradaki Aksiliği Sa…",
+      "fullTitle": "Otobüsü Kaçırdı. Sıradaki Aksiliği Saniyesine Kadar Biliyor! #Shorts",
+      "link": "https://www.youtube.com/watch?v=bVrOxhWcK2o",
+      "ytId": "bVrOxhWcK2o",
+      "dateTr": "1 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "Selim otobüse yetişemedi. Ama birazdan geçecek arabayla buluşmasına tam vaktinde yetişti. 😄 Üç… İki……",
+      "tags": [
+        "sinirlar"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Hep beni mi bulur? #mustafaözgürkök #…",
+      "fullTitle": "Hep beni mi bulur? #mustafaözgürkök #farkındalık",
+      "link": "https://www.youtube.com/watch?v=qMkVvH3jw0Q",
+      "ytId": "qMkVvH3jw0Q",
+      "dateTr": "31 Aralık 2026",
+      "category": "Video Anlatı",
+      "summary": "Hava durumuna bakmana gerek yok. Bana sor, bugün şemsiyemi aldım mı? 😂 “Çekiyorum Anlayacağın”dan…",
+      "tags": [
+        "sinirlar"
       ]
     },
     {
@@ -921,74 +999,14 @@
       ]
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Garip Diyaloglar Sokağı - Psikoloji",
-      "fullTitle": "Garip Diyaloglar Sokağı - Psikoloji| Sosyal Yaşam | İletişim & İlişkiler versiyon 1",
-      "link": "https://www.youtube.com/watch?v=yQ9YNk9PP1U",
-      "ytId": "yQ9YNk9PP1U",
-      "dateTr": "25 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Garip Diyaloglar Sokağı | Üç Sesli Radyo Oyunu • Mustafa Özgür Kök “Burada mı aradınız?” “Burada…",
+      "source": "Üst Bilinç",
+      "title": "Düzen",
+      "link": "https://www.ustbilinc.com/post/duzen",
+      "dateTr": "28 Kasım 2026",
+      "category": "Yaşam ve Felsefe",
+      "summary": "Mustafa Özgür Kök’ün Düzen denemesi, alıştığımız çarpıklıkları nasıl savunduğumuzu ve sorgulamakla değiştirmek…",
       "tags": [
         "sinirlar",
-        "iliskiler",
-        "felsefe",
-        "muzik"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Gecenin Beşinde",
-      "fullTitle": "Gecenin Beşinde",
-      "link": "https://www.youtube.com/watch?v=-LmVZhyg1CE",
-      "ytId": "-LmVZhyg1CE",
-      "dateTr": "23 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Kara sevdalar neden karadır, bilir misin? 🕯️ Bazı duygular en çok gece sustuğunda konuşur. Kendi…",
-      "tags": []
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Üç Beş Ahlat",
-      "fullTitle": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
-      "link": "https://www.youtube.com/watch?v=867F8eXNkdU",
-      "ytId": "867F8eXNkdU",
-      "dateTr": "21 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Yollar giderdi de araçlar geçmezdi her istikamete. O yolun geri kalanında kimi zaman bir selam, kimi…",
-      "tags": [
-        "sinirlar",
-        "iliskiler",
-        "felsefe"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Saç Telimde Kalan Ben",
-      "fullTitle": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
-      "link": "https://www.youtube.com/watch?v=sP7xDI3uQDI",
-      "ytId": "sP7xDI3uQDI",
-      "dateTr": "16 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Bir saç teli düşüyor. Yıllar sonra, bir top sahasında yere düşen çocuk da o telin ucunda. Mustafa…",
-      "tags": [
-        "sinirlar",
-        "ozdeger",
-        "iliskiler",
-        "siir"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Hayatı Kazanmak mı, Yaşamak mı?",
-      "fullTitle": "Hayatı Kazanmak mı, Yaşamak mı? | Henüz Yapım Aşamasındayım",
-      "link": "https://www.youtube.com/watch?v=v8gD9-A-r-E",
-      "ytId": "v8gD9-A-r-E",
-      "dateTr": "11 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Biz hayatı kazanmaya mı çalışıyoruz, yoksa hayatı yaşamaya mı? Bir konuşmayı “hı, hı…” diyerek…",
-      "tags": [
-        "ozdeger",
         "felsefe"
       ]
     },
@@ -1003,6 +1021,36 @@
         "huzur",
         "sinirlar",
         "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
+      "fullTitle": "Saç Telimde Kalan Ben | Mustafa Özgür Kök • Şiir Dinletisi",
+      "ytId": "sP7xDI3uQDI",
+      "link": "https://www.youtube.com/watch?v=sP7xDI3uQDI",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Saç Telimde Kalan Ben",
+      "tags": [
+        "sinirlar",
+        "ozdeger",
+        "iliskiler",
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Hayatı Kazanmak mı, Yaşamak mı? | Henüz Yapım Aşamasındayım",
+      "fullTitle": "Hayatı Kazanmak mı, Yaşamak mı? | Henüz Yapım Aşamasındayım",
+      "ytId": "v8gD9-A-r-E",
+      "link": "https://www.youtube.com/watch?v=v8gD9-A-r-E",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Henüz Yapım Aşamasındayım",
+      "tags": [
+        "ozdeger",
+        "felsefe"
       ]
     },
     {
@@ -1095,6 +1143,79 @@
       "category": "Video Anlatı",
       "summary": "İz Sürücü",
       "tags": []
+    },
+    {
+      "source": "Özgür Ruh Müzik",
+      "title": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
+      "fullTitle": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
+      "ytId": "-7FkZhqTMmM",
+      "link": "https://www.youtube.com/watch?v=-7FkZhqTMmM",
+      "dateTr": "",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "Dar Bir Dünyam Var",
+      "tags": [
+        "muzik",
+        "huzur",
+        "sinirlar",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
+      "fullTitle": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
+      "ytId": "867F8eXNkdU",
+      "link": "https://www.youtube.com/watch?v=867F8eXNkdU",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Üç Beş Ahlat",
+      "tags": [
+        "sinirlar",
+        "iliskiler"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Kime inansam kendini yalanlıyor.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Herkese ve Kendime",
+      "summary": "",
+      "tags": [
+        "ozdeger"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Yine de inanmak istiyoruz.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Herkese ve Kendime",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "source": "Aforizma",
+      "title": "Artık haklı çıkmaktan bile mutlu olamıyoruz.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Herkese ve Kendime",
+      "summary": "",
+      "tags": [
+        "huzur"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Özgürlüğünü kaybeden vicdan ise giderek köreliyor.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=herkese-ve-kendime&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Herkese ve Kendime",
+      "summary": "",
+      "tags": [
+        "sinirlar",
+        "felsefe"
+      ]
     },
     {
       "source": "Aforizma",
@@ -1227,44 +1348,6 @@
       "tags": [
         "huzur"
       ]
-    },
-    {
-      "source": "Aforizma",
-      "title": "Hayallerin üstüne gölge düşmüştür.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Gecenin Beşi",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Gecenin beşi kadar sakindir her şey.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Gecenin Beşi",
-      "summary": "",
-      "tags": [
-        "huzur"
-      ]
-    },
-    {
-      "source": "Aforizma",
-      "title": "Buruş buruş, nasırlı elleriyle uzattı.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Üç Beş Ahlat",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "— Buyur yavrum, yoldan geldin. Susamışsındır, bundan ye.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=uc-bes-ahlat&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Üç Beş Ahlat",
-      "summary": "",
-      "tags": []
     }
   ]
 }
