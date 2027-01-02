@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T15:00:01.913Z",
-  "total": 109,
+  "updatedAt": "2027-01-02T13:47:07.175Z",
+  "total": 115,
   "items": [
+    {
+      "source": "Yazı Atlası",
+      "title": "Nelerin Peşinden Koşar İnsanlar?",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar",
+      "dateTr": "2 Ocak 2027",
+      "category": "Aforistik deneme · Birey ve toplum · Psikoloji",
+      "summary": "Altı ünlü ismin arkasından gelen “Lütfen dikkate almayın.” sözü bütün dikkati üzerine çekiyor. Deneme, bir cümlenin…",
+      "tags": [
+        "iliskiler",
+        "felsefe"
+      ]
+    },
     {
       "source": "Yazı Atlası",
       "title": "Herkese ve Kendime",
@@ -579,6 +591,18 @@
     },
     {
       "source": "Üst Bilinç",
+      "title": "Nelerin Peşinden Koşar İnsanlar?",
+      "link": "https://www.ustbilinc.com/post/nelerin-pesinden-kosar-insanlar",
+      "dateTr": "2 Ocak 2027",
+      "category": "Üst Bilinç",
+      "summary": "İmaj dünyayı döndürür. Dünya ise imajı parlatır.",
+      "tags": [
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Üst Bilinç",
       "title": "Herkese ve Kendime",
       "link": "https://www.ustbilinc.com/post/herkese-ve-kendime",
       "dateTr": "1 Ocak 2027",
@@ -704,15 +728,34 @@
       ]
     },
     {
-      "source": "Üst Bilinç",
-      "title": "Yer İtimi",
-      "link": "https://www.ustbilinc.com/post/yer-itimi",
-      "dateTr": "30 Kasım 2026",
-      "category": "Basit Yazılar",
-      "summary": "Yerin çekmediği bir dünyada Zeynep, halatların bittiği yerden sonra da yürümek ister. Bir gece rüya perisi ona…",
+      "source": "Özgür Ruh Müzik",
+      "title": "Yaldızlı Ayna - Duygusal farkındalık …",
+      "fullTitle": "Yaldızlı Ayna - Duygusal farkındalık eğitimi yapan müzik kanalı",
+      "link": "https://www.youtube.com/watch?v=oTMFyglNwSM",
+      "ytId": "oTMFyglNwSM",
+      "dateTr": "2 Ocak 2027",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "ANLAMADIM. ÇOK DERİN! “Anlamadıklarını, anlayamadıkları için derin zannederler.” Peki, anlamadığımız…",
       "tags": [
-        "sinirlar",
+        "muzik",
+        "ozdeger",
+        "iliskiler",
         "felsefe"
+      ]
+    },
+    {
+      "source": "Özgür Ruh Müzik",
+      "title": "Kendi Adımın Sesi – Mustafa Özgür Kök",
+      "fullTitle": "Kendi Adımın Sesi – Mustafa Özgür Kök | Türkçe Şarkı Klibi",
+      "link": "https://www.youtube.com/watch?v=zmC84NI8KCc",
+      "ytId": "zmC84NI8KCc",
+      "dateTr": "2 Ocak 2027",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "Ben ne dedim, ne yaptım? İkisini yan yana yazdım. Birine imzamı attım, öbüründen utandım. “Kendi…",
+      "tags": [
+        "muzik",
+        "sinirlar",
+        "ozdeger"
       ]
     },
     {
@@ -835,34 +878,42 @@
       ]
     },
     {
-      "source": "Özgür Ruh Müzik",
-      "title": "İçin Huzur Bulmadıkça",
-      "fullTitle": "İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök",
-      "link": "https://www.youtube.com/watch?v=SoBcFBIcp6U",
-      "ytId": "SoBcFBIcp6U",
-      "dateTr": "27 Kasım 2026",
-      "category": "Müzik & Sesli Kayıt",
-      "summary": "İçin Huzur Bulmadıkça Fırtınalar kopuyor belki içinde. Birikiyor yağmur bulutları başında. Çakmak…",
+      "source": "Hayat ve Düşünce",
+      "title": "Nelerin Peşinden Koşar İnsanlar?",
+      "fullTitle": "Nelerin Peşinden Koşar İnsanlar? | İmaj Dünyayı Döndürür, Dünya İmajı Parlatır",
+      "link": "https://www.youtube.com/watch?v=Focjd0HhHF8",
+      "ytId": "Focjd0HhHF8",
+      "dateTr": "2 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "Altı ünlü ismin arkasından “Lütfen dikkate almayın.” denince siz de daha dikkatli dinlediniz mi? Bir…",
       "tags": [
-        "muzik",
-        "huzur",
-        "sinirlar",
-        "siir"
+        "iliskiler",
+        "felsefe"
       ]
     },
     {
-      "source": "Özgür Ruh Müzik",
-      "title": "Acziyet Gösteren Kalabalıklar #kişise…",
-      "fullTitle": "Acziyet Gösteren Kalabalıklar #kişiselgelişim",
-      "link": "https://www.youtube.com/watch?v=C1Aoj1028OE",
-      "ytId": "C1Aoj1028OE",
-      "dateTr": "13 Ekim 2026",
-      "category": "Müzik & Sesli Kayıt",
-      "summary": "Çiçekleri severiz ama koparırız. Hayvanları severiz ama terk edebiliriz. Doğayı severiz, insanları…",
+      "source": "Hayat ve Düşünce",
+      "title": "Keşke bu kez yanılsaydım",
+      "fullTitle": "Keşke bu kez yanılsaydım | Herkese ve Kendime",
+      "link": "https://www.youtube.com/watch?v=xD22M5mVqJ4",
+      "ytId": "xD22M5mVqJ4",
+      "dateTr": "2 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "“Ne yapayım ben haklı çıkıp da? Ben o adama güvenmek istiyorum.” Birinden şüphelendiğinizde içinizden…",
       "tags": [
-        "muzik",
-        "iliskiler"
+        "ozdeger"
       ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Bir çekmecenin tamir borcu nasıl öden…",
+      "fullTitle": "Bir çekmecenin tamir borcu nasıl ödenir? | Eğri Cetvel, Doğru Çizgi",
+      "link": "https://www.youtube.com/watch?v=HuePFHWHYJA",
+      "ytId": "HuePFHWHYJA",
+      "dateTr": "1 Ocak 2027",
+      "category": "Video Anlatı",
+      "summary": "Selim’in çekmecesi artık takılmıyor. Tam çıkacak, dönüp soruyor. “Borcum ne?” Mustafa Usta’nın…",
+      "tags": []
     },
     {
       "source": "Hayat ve Düşünce",
@@ -956,46 +1007,15 @@
       ]
     },
     {
-      "source": "Hayat ve Düşünce",
-      "title": "Her Şey Ters Gidiyorsa…",
-      "fullTitle": "Her Şey Ters Gidiyorsa… | Psikolojik ve Felsefi Hikâye",
-      "link": "https://www.youtube.com/watch?v=tlJozYR7Esk",
-      "ytId": "tlJozYR7Esk",
-      "dateTr": "26 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Ters giden şeyler yoktu, her şey tersti. Peki, bir sabah bütün sıkıntılarınızla birlikte zamanı da…",
-      "tags": [
-        "felsefe",
-        "siir"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Garip diyaloglar sokağı - iletişim üz…",
-      "fullTitle": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
-      "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
-      "ytId": "nITsdlqzdbE",
-      "dateTr": "25 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Hayat ve Düşünce kanalından güncel anlatı.",
+      "source": "Üst Bilinç",
+      "title": "Yer İtimi",
+      "link": "https://www.ustbilinc.com/post/yer-itimi",
+      "dateTr": "30 Kasım 2026",
+      "category": "Basit Yazılar",
+      "summary": "Yerin çekmediği bir dünyada Zeynep, halatların bittiği yerden sonra da yürümek ister. Bir gece rüya perisi ona…",
       "tags": [
         "sinirlar",
-        "felsefe",
-        "siir"
-      ]
-    },
-    {
-      "source": "Hayat ve Düşünce",
-      "title": "Garip Diyaloglar Sokağı 2. alternatif…",
-      "fullTitle": "Garip Diyaloglar Sokağı 2. alternatif görsel tasarımı",
-      "link": "https://www.youtube.com/watch?v=Et5meP6Uf9s",
-      "ytId": "Et5meP6Uf9s",
-      "dateTr": "25 Aralık 2026",
-      "category": "Video Anlatı",
-      "summary": "Garip Diyaloglar Sokağı | Üç Sesli Radyo Oyunu • Mustafa Özgür Kök “Burada mı aradınız?” “Burada…",
-      "tags": [
-        "sinirlar",
-        "muzik"
+        "felsefe"
       ]
     },
     {
@@ -1094,6 +1114,22 @@
       ]
     },
     {
+      "source": "Özgür Ruh Müzik",
+      "title": "İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök",
+      "fullTitle": "İçin Huzur Bulmadıkça | Sesli Şiir – Mustafa Özgür Kök",
+      "ytId": "SoBcFBIcp6U",
+      "link": "https://www.youtube.com/watch?v=SoBcFBIcp6U",
+      "dateTr": "",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "İçin Huzur Bulmadıkça",
+      "tags": [
+        "muzik",
+        "huzur",
+        "sinirlar",
+        "siir"
+      ]
+    },
+    {
       "source": "Hayat ve Düşünce",
       "title": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
       "fullTitle": "Parçalanmışlık | Bizi Koruyan Roller Ne Zaman Dar Gelir?",
@@ -1146,6 +1182,20 @@
     },
     {
       "source": "Özgür Ruh Müzik",
+      "title": "Acziyet Gösteren Kalabalıklar #kişiselgelişim",
+      "fullTitle": "Acziyet Gösteren Kalabalıklar #kişiselgelişim",
+      "ytId": "C1Aoj1028OE",
+      "link": "https://www.youtube.com/watch?v=C1Aoj1028OE",
+      "dateTr": "",
+      "category": "Müzik & Sesli Kayıt",
+      "summary": "Acziyet Gösteren Kalabalıklar",
+      "tags": [
+        "muzik",
+        "iliskiler"
+      ]
+    },
+    {
+      "source": "Özgür Ruh Müzik",
       "title": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
       "fullTitle": "İç Dünyanı Korumak Mümkün mü? | Dar Bir Dünyam Var",
       "ytId": "-7FkZhqTMmM",
@@ -1162,6 +1212,33 @@
     },
     {
       "source": "Hayat ve Düşünce",
+      "title": "Her Şey Ters Gidiyorsa… | Psikolojik ve Felsefi Hikâye",
+      "fullTitle": "Her Şey Ters Gidiyorsa… | Psikolojik ve Felsefi Hikâye",
+      "ytId": "tlJozYR7Esk",
+      "link": "https://www.youtube.com/watch?v=tlJozYR7Esk",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Bitsin Bu Çile",
+      "tags": [
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
+      "title": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
+      "fullTitle": "Garip diyaloglar sokağı - iletişim üzerine bir hikaye #farkındalık #mustafaözgürkök #podcast",
+      "ytId": "nITsdlqzdbE",
+      "link": "https://www.youtube.com/watch?v=nITsdlqzdbE",
+      "dateTr": "",
+      "category": "Video Anlatı",
+      "summary": "Garip Diyaloglar Sokağı",
+      "tags": [
+        "sinirlar",
+        "siir"
+      ]
+    },
+    {
+      "source": "Hayat ve Düşünce",
       "title": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
       "fullTitle": "Üç Beş Ahlat | Fakirlik mi Acıtır İnsanın Canını? • Mustafa Özgür Kök",
       "ytId": "867F8eXNkdU",
@@ -1171,6 +1248,55 @@
       "summary": "Üç Beş Ahlat",
       "tags": [
         "sinirlar",
+        "iliskiler"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Samimiyet, modern dünyanın prim yapmayan değerlerinden biridir.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Nelerin Peşinden Koşar İnsanlar?",
+      "summary": "",
+      "tags": [
+        "ozdeger",
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "İmaj dünyayı döndürür.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Nelerin Peşinden Koşar İnsanlar?",
+      "summary": "",
+      "tags": [
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Dünya ise imajı parlatır.",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Nelerin Peşinden Koşar İnsanlar?",
+      "summary": "",
+      "tags": [
+        "iliskiler",
+        "felsefe"
+      ]
+    },
+    {
+      "source": "Aforizma",
+      "title": "Ne kadar da dikkate değer bir cümle, değil mi?",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar&bolum=aphorisms",
+      "dateTr": "",
+      "category": "Kaynak: Nelerin Peşinden Koşar İnsanlar?",
+      "summary": "",
+      "tags": [
+        "ozdeger",
         "iliskiler"
       ]
     },
@@ -1310,44 +1436,6 @@
       "category": "Kaynak: Garip Diyaloglar Sokağı",
       "summary": "",
       "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Ben Rus sanıyorum.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Garip Diyaloglar Sokağı",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Burada mı aradınız?",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Garip Diyaloglar Sokağı",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Kara sevdalar neden karadır, bilir misin?",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Gecenin Beşi",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "source": "Aforizma",
-      "title": "Karanlıkta kalmıştır umutlar.",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=gecenin-besi&bolum=aphorisms",
-      "dateTr": "",
-      "category": "Kaynak: Gecenin Beşi",
-      "summary": "",
-      "tags": [
-        "huzur"
-      ]
     }
   ]
 }

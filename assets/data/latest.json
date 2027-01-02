@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2027-01-01T15:00:01.913Z",
+  "updatedAt": "2027-01-02T13:47:07.175Z",
   "source": "https://www.ustbilinc.com/blog-feed.xml",
   "atlasSource": "https://yazi-atlasi.ozgurkok.chatgpt.site/",
   "items": [
+    {
+      "title": "Nelerin Peşinden Koşar İnsanlar?",
+      "link": "https://www.ustbilinc.com/post/nelerin-pesinden-kosar-insanlar",
+      "category": "Üst Bilinç",
+      "pubDate": "Sat, 02 Jan 2027 11:00:06 GMT",
+      "dateTr": "2 Ocak 2027",
+      "summary": "İmaj dünyayı döndürür. Dünya ise imajı parlatır."
+    },
     {
       "title": "Herkese ve Kendime",
       "link": "https://www.ustbilinc.com/post/herkese-ve-kendime",
@@ -26,17 +34,18 @@
       "pubDate": "Fri, 25 Dec 2026 06:43:17 GMT",
       "dateTr": "25 Aralık 2026",
       "summary": "Birinin köpeği kayıp, ötekinin köpeği eğitimde. Benimse tek derdim yavru kedilerdi."
-    },
-    {
-      "title": "Gecenin Beşi",
-      "link": "https://www.ustbilinc.com/post/gecenin-be%C5%9Fi",
-      "category": "şiirsel anlatım",
-      "pubDate": "Wed, 23 Dec 2026 16:43:12 GMT",
-      "dateTr": "23 Aralık 2026",
-      "summary": "Kara sevdalar neden karadır, bilir misin?"
     }
   ],
   "atlasItems": [
+    {
+      "slug": "nelerin-pesinden-kosar-insanlar",
+      "title": "Nelerin Peşinden Koşar İnsanlar?",
+      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=nelerin-pesinden-kosar-insanlar",
+      "category": "Aforistik deneme · Birey ve toplum · Psikoloji",
+      "dateTr": "2 Ocak 2027",
+      "summary": "Altı ünlü ismin arkasından gelen “Lütfen dikkate almayın.” sözü bütün dikkati üzerine çekiyor. Deneme, bir cümlenin…",
+      "quote": "İmaj dünyayı döndürür. Dünya ise imajı parlatır."
+    },
     {
       "slug": "herkese-ve-kendime",
       "title": "Herkese ve Kendime",
@@ -63,15 +72,6 @@
       "dateTr": "25 Aralık 2026",
       "summary": "Üçüncü dileğinde zaman durur. Bir damla yaş havada asılı kalır. Kadın, çalışmayan arabaya da tadını alamadığı…",
       "quote": "Bir gözyaşı yere düşene kadar ne kadar zaman geçebilir?"
-    },
-    {
-      "slug": "garip-diyaloglar-sokagi",
-      "title": "Garip Diyaloglar Sokağı",
-      "link": "https://yazi-atlasi.ozgurkok.chatgpt.site/?yazi=garip-diyaloglar-sokagi",
-      "category": "Kısa hikâye · Toplum · Mizah · Gündelik iletişim",
-      "dateTr": "25 Aralık 2026",
-      "summary": "Yavru kedileri korumak için köpekli bir gence seslenen anlatıcı, bisikletli bir kadın yanlarında durunca susup…",
-      "quote": "Her yerin garibi bir garip oluyormuş."
     }
   ]
 }

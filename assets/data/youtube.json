@@ -1,8 +1,26 @@
 {
-  "updatedAt": "2027-01-01T15:00:01.913Z",
+  "updatedAt": "2027-01-02T13:47:07.175Z",
   "musicChannel": "UCAtbXM3EoV5FvA06Y3TrHdQ",
   "mainChannel": "UCwO3S4qUQTkqRu7siFxqSlw",
   "music": [
+    {
+      "id": "oTMFyglNwSM",
+      "title": "Yaldızlı Ayna - Duygusal farkındalık eğitimi yapan müzik kanalı",
+      "shortTitle": "Yaldızlı Ayna - Duygusal farkındalık …",
+      "published": "2027-01-02T11:01:53+00:00",
+      "dateTr": "2 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=oTMFyglNwSM",
+      "summary": "ANLAMADIM. ÇOK DERİN! “Anlamadıklarını, anlayamadıkları için derin zannederler.” Peki, anlamadığımız…"
+    },
+    {
+      "id": "zmC84NI8KCc",
+      "title": "Kendi Adımın Sesi – Mustafa Özgür Kök | Türkçe Şarkı Klibi",
+      "shortTitle": "Kendi Adımın Sesi – Mustafa Özgür Kök",
+      "published": "2027-01-02T08:12:27+00:00",
+      "dateTr": "2 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=zmC84NI8KCc",
+      "summary": "Ben ne dedim, ne yaptım? İkisini yan yana yazdım. Birine imzamı attım, öbüründen utandım. “Kendi…"
+    },
     {
       "id": "C3-zwvO5etg",
       "title": "Duygusal farkındalık eğitimi yapan müzik kanalı",
@@ -20,27 +38,36 @@
       "dateTr": "14 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=B-Rl3wT6ikQ",
       "summary": "Mustafa Özgür Kök’ün Kucakla denemesi, sevgi, aidiyet ve örnek alma arasındaki bağı sorguluyor…"
-    },
-    {
-      "id": "MTqaAgibGSg",
-      "title": "Anlatılanların Sorgusu | Kendi Söylediğimiz Yalana İnanır mıyız? • Podcast",
-      "shortTitle": "Anlatılanların Sorgusu",
-      "published": "2026-12-13T07:56:51+00:00",
-      "dateTr": "13 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=MTqaAgibGSg",
-      "summary": "Birinin anlattıklarını kendi hayatında da uyguladığını gördük. İçimiz biraz rahatladı. Peki, onun…"
-    },
-    {
-      "id": "qlOTl4w487M",
-      "title": "Bu Utanç Benim Değil",
-      "shortTitle": "Bu Utanç Benim Değil",
-      "published": "2026-12-08T10:48:35+00:00",
-      "dateTr": "8 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=qlOTl4w487M",
-      "summary": "Başkalarının yükünü ya da utancını ne zaman kendi omzunuzdan indirdiniz? — her satır üzerine birlikte…"
     }
   ],
   "main": [
+    {
+      "id": "Focjd0HhHF8",
+      "title": "Nelerin Peşinden Koşar İnsanlar? | İmaj Dünyayı Döndürür, Dünya İmajı Parlatır",
+      "shortTitle": "Nelerin Peşinden Koşar İnsanlar?",
+      "published": "2027-01-02T10:55:14+00:00",
+      "dateTr": "2 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=Focjd0HhHF8",
+      "summary": "Altı ünlü ismin arkasından “Lütfen dikkate almayın.” denince siz de daha dikkatli dinlediniz mi? Bir…"
+    },
+    {
+      "id": "xD22M5mVqJ4",
+      "title": "Keşke bu kez yanılsaydım | Herkese ve Kendime",
+      "shortTitle": "Keşke bu kez yanılsaydım",
+      "published": "2027-01-02T08:09:12+00:00",
+      "dateTr": "2 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=xD22M5mVqJ4",
+      "summary": "“Ne yapayım ben haklı çıkıp da? Ben o adama güvenmek istiyorum.” Birinden şüphelendiğinizde içinizden…"
+    },
+    {
+      "id": "HuePFHWHYJA",
+      "title": "Bir çekmecenin tamir borcu nasıl ödenir? | Eğri Cetvel, Doğru Çizgi",
+      "shortTitle": "Bir çekmecenin tamir borcu nasıl öden…",
+      "published": "2027-01-01T17:40:51+00:00",
+      "dateTr": "1 Ocak 2027",
+      "link": "https://www.youtube.com/watch?v=HuePFHWHYJA",
+      "summary": "Selim’in çekmecesi artık takılmıyor. Tam çıkacak, dönüp soruyor. “Borcum ne?” Mustafa Usta’nın…"
+    },
     {
       "id": "yQN95O0Iawo",
       "title": "Kime inansam kendini yalanlıyor… Peki ya bana inananlar?",
@@ -49,33 +76,6 @@
       "dateTr": "1 Ocak 2027",
       "link": "https://www.youtube.com/watch?v=yQN95O0Iawo",
       "summary": "Yazının tamamı Düşünce haritası ve aforizmalar"
-    },
-    {
-      "id": "jjBKuUI2fyo",
-      "title": "İnsanlara Güvenmek Neden Bu Kadar Zorlaştı? | Mustafa Özgür Kök",
-      "shortTitle": "İnsanlara Güvenmek Neden Bu Kadar Zor…",
-      "published": "2027-01-01T08:55:54+00:00",
-      "dateTr": "1 Ocak 2027",
-      "link": "https://www.youtube.com/watch?v=jjBKuUI2fyo",
-      "summary": "KEŞKE YANILSAYDIM! “Ne yapayım ben haklı çıkıp da? Ben o adama güvenmek istiyorum.” Hani birinden…"
-    },
-    {
-      "id": "qejaq5V5UFQ",
-      "title": "Başkaları Şanslı Olsun Diye Ben mi Çamurda Kalıyorum? #Shorts #farkındalık",
-      "shortTitle": "Başkaları Şanslı Olsun Diye Ben mi Ça…",
-      "published": "2027-01-01T08:12:48+00:00",
-      "dateTr": "1 Ocak 2027",
-      "link": "https://www.youtube.com/watch?v=qejaq5V5UFQ",
-      "summary": "“İyi de amca, başkaları şanslı olsun diye ben mi çamurda kalıyorum?” Selim’in sorusuna hemen cevap…"
-    },
-    {
-      "id": "bVrOxhWcK2o",
-      "title": "Otobüsü Kaçırdı. Sıradaki Aksiliği Saniyesine Kadar Biliyor! #Shorts",
-      "shortTitle": "Otobüsü Kaçırdı. Sıradaki Aksiliği Sa…",
-      "published": "2027-01-01T08:11:01+00:00",
-      "dateTr": "1 Ocak 2027",
-      "link": "https://www.youtube.com/watch?v=bVrOxhWcK2o",
-      "summary": "Selim otobüse yetişemedi. Ama birazdan geçecek arabayla buluşmasına tam vaktinde yetişti. 😄 Üç… İki……"
     }
   ]
 }
